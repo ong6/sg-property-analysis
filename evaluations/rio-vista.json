@@ -168,6 +168,88 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-rio-vista-500074517",
         "review_file": "top200_reviewed.json"
       }
+    },
+    {
+      "evaluated_at": "2026-10-20",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "A 1,238 sqft 3BR at Rio Vista (D19 Hougang, 716 units, TOP 2004, lease from 2001 → ~74 yrs left) asking $1.55M / $1,252 psf. That is the cheapest 3BR ask in the project's live book, but it is not cheap for this layout: the 1,238 sqft variant has printed $1.43–1.47M ($1,155–1,188 psf) in the last 12 months, about $100k below the more common 1,249 sqft 3BR (median $1.565M). The fundamentals are sound: OCR, very deep resale market, CRL Defu ~500m away opening 2030, 84% of 690 resales profitable. The price is what holds it back.",
+      "rating_rationale": "The project is fine; this price is a little rich for this layout. (1) Own-layout prints: in the last 12 months, the three 1,238 sqft sales were $1.47M (Dec-25, fl 11-15), $1.46M (Mar-26, fl 11-15) and $1.43M (Sep-26, fl 11-15), a median of ~$1,179 psf. The ask of $1,252 psf is ~6% above them. The negotiation module's expected close of $1.52M (−2%) is still ~4% over this layout's prints. The strong close ($1.487M) would only just reach the Dec-25 print. Against the 1,249 sqft 3BR (13 prints in 12 months, median $1.565M / $1,253 psf) the ask is at market, but this is not that unit. The two prints at 1,238 sqft and 1,249 sqft have consistently split ~$70–100k apart, which points to a different, less-favoured layout or stack. One 1,238 print reached $1.60M (Jul-25), so the gap is not absolute, and n=3 is thin. (2) Value vs district: −14.7% vs the age-adjusted D19 median looks good. But Upper Serangoon View is ~1km from Hougang MRT, and that discount is largely a permanent sub-market level, not a dislocation, so I credit it lightly. (3) Trend: the 1,249 3BR went from ~$950 psf (2022) to ~$1,250 psf (2026) and has flattened through 2026 (Mar–Sep prints $1.45–1.59M, momentum −0.33). Trailing CAGR of 5.6% is story, not forecast. (4) Lease: 2001 commencement, ~67 yrs left at a 7-year exit (2033). The 1999–2001 OCR lease cohort has not stalled (Rio Vista's 3BR rose ~15% from 2023 to 2026). Still, the exit buyer is closer to the 60-year CPF/loan line, which is a modest liquidity drag late in the hold. (5) Downside record: REALSCORE 3.9, 84.0% profitable on 690 matched resale pairs, avg annualized 5.3%. That is a deep book, but 16% unprofitable is a real minority of loss-making exits, not a clean record. (6) Carry: $4,150/mo on 43 contracts (3.2% gross, ~1.9% net), which is adequate. (7) Catalyst: CRL Defu (CR7) at ~514m, opening 2030, falls inside the hold and should improve the location's main weakness (MRT distance). Future-infra has no measured forward power, so I treat it as narrative. Floor is unknown (not in the feed). At $1.43M (~$1,155 psf, at/below the layout's recent prints with a margin for an unknown floor) it becomes a Buy: OCR, deep buyer pool, CRL coming. At $1.55M you pay a 1,249-unit price for a 1,238 unit.",
+      "red_flags": [
+        "1,238 sqft layout prints ~$70-100k below the 1,249 sqft 3BR; last 3 prints $1.43-1.47M vs a $1.55M ask (~+6%)",
+        "Floor level unknown (not in the feed); the 12-month 1,238 prints are all floors 11-15, so a low floor would deserve less",
+        "Lease from 2001: ~67 yrs left at a 7-yr exit, edging toward the 60-yr CPF/financing line",
+        "~1km to Hougang MRT today; the sub-market discount vs D19 is a location level, not value",
+        "16% of 690 resales were unprofitable (REALSCORE 3.9), a real minority of losing exits",
+        "Price path flat through 2026 after the 2022-24 run (momentum -0.33)",
+        "22-yr-old estate: dated facilities, rising sinking-fund needs"
+      ],
+      "catalysts": [
+        "CRL Defu station (CR7) ~500m, opening 2030, within a 5-7yr hold; fixes the main MRT-distance weakness",
+        "OCR region tilt (realized fwd OCR +3.7%/yr in the backtest panel)",
+        "Very deep resale book: 716 units, 129 URA prints in 5 yrs, ~80 at the 3BR size, so the exit is liquid",
+        "Low family-3BR quantum for HDB upgraders in Hougang/Serangoon"
+      ],
+      "as_of": {
+        "price": 1550000,
+        "psf": 1252.02,
+        "beds": 3,
+        "sqft": 1238.0
+      },
+      "key_facts": {
+        "appreciation_pct": 5.64,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 3.21,
+        "nearest_mrt": "Hougang",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 74,
+        "negotiation": {
+          "ask_vs_own_prints_pct": 2.2,
+          "expected_discount_pct": 2.0,
+          "expected_close_price": 1520000,
+          "strong_discount_pct": 4.1,
+          "strong_close_price": 1487000,
+          "basis": "80 sales whose ask sat +1% to +4% vs own prints",
+          "calibration": "610 matched sales, 2026-06 to 2026-09, built 2026-10-06",
+          "expected_discount_psf": 25,
+          "strong_discount_psf": 51
+        }
+      },
+      "agent_evaluation": {
+        "summary": "A 1,238 sqft 3BR at Rio Vista (D19 Hougang, 716 units, TOP 2004, lease from 2001 → ~74 yrs left) asking $1.55M / $1,252 psf. That is the cheapest 3BR ask in the project's live book, but it is not cheap for this layout: the 1,238 sqft variant has printed $1.43–1.47M ($1,155–1,188 psf) in the last 12 months, about $100k below the more common 1,249 sqft 3BR (median $1.565M). The fundamentals are sound: OCR, very deep resale market, CRL Defu ~500m away opening 2030, 84% of 690 resales profitable. The price is what holds it back.",
+        "rating": "Neutral",
+        "rating_rationale": "The project is fine; this price is a little rich for this layout. (1) Own-layout prints: in the last 12 months, the three 1,238 sqft sales were $1.47M (Dec-25, fl 11-15), $1.46M (Mar-26, fl 11-15) and $1.43M (Sep-26, fl 11-15), a median of ~$1,179 psf. The ask of $1,252 psf is ~6% above them. The negotiation module's expected close of $1.52M (−2%) is still ~4% over this layout's prints. The strong close ($1.487M) would only just reach the Dec-25 print. Against the 1,249 sqft 3BR (13 prints in 12 months, median $1.565M / $1,253 psf) the ask is at market, but this is not that unit. The two prints at 1,238 sqft and 1,249 sqft have consistently split ~$70–100k apart, which points to a different, less-favoured layout or stack. One 1,238 print reached $1.60M (Jul-25), so the gap is not absolute, and n=3 is thin. (2) Value vs district: −14.7% vs the age-adjusted D19 median looks good. But Upper Serangoon View is ~1km from Hougang MRT, and that discount is largely a permanent sub-market level, not a dislocation, so I credit it lightly. (3) Trend: the 1,249 3BR went from ~$950 psf (2022) to ~$1,250 psf (2026) and has flattened through 2026 (Mar–Sep prints $1.45–1.59M, momentum −0.33). Trailing CAGR of 5.6% is story, not forecast. (4) Lease: 2001 commencement, ~67 yrs left at a 7-year exit (2033). The 1999–2001 OCR lease cohort has not stalled (Rio Vista's 3BR rose ~15% from 2023 to 2026). Still, the exit buyer is closer to the 60-year CPF/loan line, which is a modest liquidity drag late in the hold. (5) Downside record: REALSCORE 3.9, 84.0% profitable on 690 matched resale pairs, avg annualized 5.3%. That is a deep book, but 16% unprofitable is a real minority of loss-making exits, not a clean record. (6) Carry: $4,150/mo on 43 contracts (3.2% gross, ~1.9% net), which is adequate. (7) Catalyst: CRL Defu (CR7) at ~514m, opening 2030, falls inside the hold and should improve the location's main weakness (MRT distance). Future-infra has no measured forward power, so I treat it as narrative. Floor is unknown (not in the feed). At $1.43M (~$1,155 psf, at/below the layout's recent prints with a margin for an unknown floor) it becomes a Buy: OCR, deep buyer pool, CRL coming. At $1.55M you pay a 1,249-unit price for a 1,238 unit.",
+        "red_flags": [
+          "1,238 sqft layout prints ~$70-100k below the 1,249 sqft 3BR; last 3 prints $1.43-1.47M vs a $1.55M ask (~+6%)",
+          "Floor level unknown (not in the feed); the 12-month 1,238 prints are all floors 11-15, so a low floor would deserve less",
+          "Lease from 2001: ~67 yrs left at a 7-yr exit, edging toward the 60-yr CPF/financing line",
+          "~1km to Hougang MRT today; the sub-market discount vs D19 is a location level, not value",
+          "16% of 690 resales were unprofitable (REALSCORE 3.9), a real minority of losing exits",
+          "Price path flat through 2026 after the 2022-24 run (momentum -0.33)",
+          "22-yr-old estate: dated facilities, rising sinking-fund needs"
+        ],
+        "catalysts": [
+          "CRL Defu station (CR7) ~500m, opening 2030, within a 5-7yr hold; fixes the main MRT-distance weakness",
+          "OCR region tilt (realized fwd OCR +3.7%/yr in the backtest panel)",
+          "Very deep resale book: 716 units, 129 URA prints in 5 yrs, ~80 at the 3BR size, so the exit is liquid",
+          "Low family-3BR quantum for HDB upgraders in Hougang/Serangoon"
+        ],
+        "rental_assessment": "URA project-level 3BR rent of ~$4,150/mo on 43 contracts (12mo) gives 3.2% gross / ~1.9% net. That is steady OCR family-tenant demand, enough to carry but not a return driver.",
+        "appreciation_assessment": "The 5-yr URA CAGR of 5.64% is mostly the 2022-24 post-COVID run. 2026 prints are flat at ~$1,200-1,280 psf for the 1,249 3BR. On a forward view use the OCR baseline of ~3-3.7%/yr, with possible support from the 2030 CRL opening and modest late-hold lease drag. No override.",
+        "stack_notes": "No profile; floor and stack not in the feed. Rio Vista has two near-identical 3BR sizes: 1,249 sqft (61 prints, the common type; listings describe a corner unit with helper room) and 1,238 sqft (19 prints). The 1,238 consistently prints lower, which suggests a less-favoured layout or stack, unverified. Verify the floor and the floor plan before offering; a high-floor, pool-facing 1,238 near $1.47M would be fair.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": null,
+        "appreciation_rate_source": null,
+        "realscore": 3.9,
+        "realsmart_pct_profitable": 84.0,
+        "realsmart_annual_return_pct": 5.3,
+        "max_buy_price": 1430000
+      },
+      "source": {
+        "run_dir": "output/run_136_500285574",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-rio-vista-500285574",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
