@@ -80,6 +80,92 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-east-meadows-500217611",
         "review_file": "raw_analysis.json"
       }
+    },
+    {
+      "evaluated_at": "2026-10-20",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "A ground-floor patio unit at a good address. The listing calls it 4BR, but its own text says '3BR & Study, ground-floor patio access, 1,475 sqft'. That is very likely the project's 1,356 sqft 3BR+1 layout plus ~119 sqft of strata patio. On internal area the $1.918M ask is ~$1,414 psf, versus $1,217-1,298 psf for the 1,356 layout's 2026 prints. The expected close of $1.884M sits at the top of fair value (~$1.82-1.88M). That makes it a fair price, not value, with thin carry and a lease that will have ~64 years left at exit.",
+      "rating_rationale": "My view: East Meadows has real strengths. It is Far East-built, has 482 units, sits ~300-550m from Tanah Merah EW4/CG, and has a deep upgrader buyer pool (969 lifetime txns, 45% HDB buyers). Its exit record is solid but not spotless: REALSCORE 3.3, with 81.8% of 489 matched resale pairs profitable at 3.8%/yr. Roughly 1 in 5 sellers lost money, so the downside tail is real. The question is this unit's price. FORMAT: PropertyGuru's own page indexes it as '3BR & Study | Ground-floor patio access | 1475sqft'. 1,475 ≈ 1,356 (the 3BR+1 layout, 13 URA prints) + ~119 sqft (11 sqm) of patio. The project's other patio format behaves the same way: 1,292 sqft = the 1,195 3BR + 97 sqft of patio, all prints on floors 01-05. That patio format printed $1.53M in Aug-25 against $1.46-1.52M for the base layout, so the patio added only ~2-4%. The listing's '4BR' is the study counted as a bedroom. bed_bands says 'ok', but its 4BR band (9 contracts at 1,400-1,500) is most likely these same patio units filed as 4BR, which is the PES-fakes-a-bigger-bed-band pattern. VALUE: on gross sqft the ask looks cheap ($1,300 psf; -8.3% vs the age-adjusted D16 1,400-1,800 band). That discount is a strata artifact: on internal area it is ~$1,414 psf, roughly level with the age-adjusted peer median. The base layout's 2026 prints are $1.76M (Feb, 01-05), $1.75M (Sep, 01-05) and $1.65M (Sep, 11-15). Adding a modest patio premium gives fair value of ~$1.82-1.88M. One supportive print exists: 1,464 sqft on 01-05 at $2.05M (Apr-26), probably the same patio-type stock. It is a single print with unknown condition, so it widens the range rather than setting it. The expected close of $1.884M (strong $1.84M) is therefore at the top of fair, and two live 1,356 units ask $1.80M. CARRY: the 4BR rentals at 1,400-1,500 sqft run ~$4,800-5,000 (recent $4,799 and $4,999). The model's $5,487 is ~10% high, so gross yield is ~3.1%, not 3.43%. LEASE: 99 years from 1998, so ~71 years are left now and ~64-65 at a 7-year exit. Buyers will face tighter CPF and loan limits, and the measured lag for ≤70yr-left OCR stock is ~1.5%/yr. ALGO: score_1000 698 comes from MRT (+5.1), dev size, buyer pool and age_value (+6.5). The value signal itself is slightly negative (psf_value -1.1), and age_value is inflated by the gross-sqft artifact. Not an Avoid: the ask sits below the one like-for-like print and only ~+3% over own prints, and the location is durable. Not a Buy: there is no value edge after correcting for the patio, carry is ~3%, and lease runway is shrinking. It becomes a Buy at about $1.75M, the base layout's 2026 low-floor prints plus a small allowance for the patio.",
+      "red_flags": [
+        "Format: listing text says '3BR & Study, ground-floor patio access'. 1,475 sqft ≈ the 1,356 3BR+1 layout + ~119 sqft strata patio, and the '4BR' label counts the study",
+        "Gross-sqft PSF ($1,300) flatters the unit: ~$1,414 psf on internal area vs $1,217-1,298 for the 1,356 layout's 2026 prints",
+        "Thin cohort: psf_cohort_txns = 1. The only close comp is a single 1,464 sqft 01-05 print at $2.05M (Apr-26), condition unknown",
+        "Rent overstated: 1,400-1,500 sqft 4BR contracts run ~$4,800-5,000/mo vs the model's $5,487, so gross yield is ~3.1%",
+        "Lease from 1998: ~71 yrs left, ~64-65 at a 7-yr exit, with buyer CPF/loan limits tightening (≤70yr-left OCR stock lags ~1.5%/yr)",
+        "18% of resale pairs lost money (90 of 489, per realsmart). Entering at the top of fair value leaves little cushion",
+        "Competing live supply: two 1,356 sqft units at $1.80M, plus 12+ other East Meadows listings on the book",
+        "Ground floor in a 15-storey project: patio is a plus for families, but noise, privacy and insects narrow the resale audience",
+        "The search index showed this listing at $1,888,000 (listed 9 Oct); the DB shows $1,918,000 (listed 17 Oct). The ask may have been raised. Unverified"
+      ],
+      "catalysts": [
+        "Tanah Merah MRT (EW/CG interchange) within ~300-550m: a durable location asset",
+        "Deep exit market: 482 units, 969 lifetime transactions, 45% HDB-upgrader buyers, buyer_pool_depth 'deep'",
+        "Patio/garden ground-floor 3BR+study is rare stock (few prints) that can draw family buyers. The $2.05M Apr-26 print shows that demand exists",
+        "OCR region, 3BR+1 quantum under $2M sits in the deepest D16 buyer band"
+      ],
+      "as_of": {
+        "price": 1918000,
+        "psf": 1300.34,
+        "beds": 4,
+        "sqft": 1475.0
+      },
+      "key_facts": {
+        "appreciation_pct": 4.56,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 3.43,
+        "nearest_mrt": "Tanah Merah",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 71,
+        "negotiation": {
+          "ask_vs_own_prints_pct": 2.7,
+          "expected_discount_pct": 1.8,
+          "expected_close_price": 1884000,
+          "strong_discount_pct": 4.1,
+          "strong_close_price": 1840000,
+          "basis": "80 sales whose ask sat +2% to +4% vs own prints",
+          "calibration": "610 matched sales, 2026-06 to 2026-09, built 2026-10-06",
+          "expected_discount_psf": 23,
+          "strong_discount_psf": 53
+        }
+      },
+      "agent_evaluation": {
+        "summary": "A ground-floor patio unit at a good address. The listing calls it 4BR, but its own text says '3BR & Study, ground-floor patio access, 1,475 sqft'. That is very likely the project's 1,356 sqft 3BR+1 layout plus ~119 sqft of strata patio. On internal area the $1.918M ask is ~$1,414 psf, versus $1,217-1,298 psf for the 1,356 layout's 2026 prints. The expected close of $1.884M sits at the top of fair value (~$1.82-1.88M). That makes it a fair price, not value, with thin carry and a lease that will have ~64 years left at exit.",
+        "rating": "Neutral",
+        "rating_rationale": "My view: East Meadows has real strengths. It is Far East-built, has 482 units, sits ~300-550m from Tanah Merah EW4/CG, and has a deep upgrader buyer pool (969 lifetime txns, 45% HDB buyers). Its exit record is solid but not spotless: REALSCORE 3.3, with 81.8% of 489 matched resale pairs profitable at 3.8%/yr. Roughly 1 in 5 sellers lost money, so the downside tail is real. The question is this unit's price. FORMAT: PropertyGuru's own page indexes it as '3BR & Study | Ground-floor patio access | 1475sqft'. 1,475 ≈ 1,356 (the 3BR+1 layout, 13 URA prints) + ~119 sqft (11 sqm) of patio. The project's other patio format behaves the same way: 1,292 sqft = the 1,195 3BR + 97 sqft of patio, all prints on floors 01-05. That patio format printed $1.53M in Aug-25 against $1.46-1.52M for the base layout, so the patio added only ~2-4%. The listing's '4BR' is the study counted as a bedroom. bed_bands says 'ok', but its 4BR band (9 contracts at 1,400-1,500) is most likely these same patio units filed as 4BR, which is the PES-fakes-a-bigger-bed-band pattern. VALUE: on gross sqft the ask looks cheap ($1,300 psf; -8.3% vs the age-adjusted D16 1,400-1,800 band). That discount is a strata artifact: on internal area it is ~$1,414 psf, roughly level with the age-adjusted peer median. The base layout's 2026 prints are $1.76M (Feb, 01-05), $1.75M (Sep, 01-05) and $1.65M (Sep, 11-15). Adding a modest patio premium gives fair value of ~$1.82-1.88M. One supportive print exists: 1,464 sqft on 01-05 at $2.05M (Apr-26), probably the same patio-type stock. It is a single print with unknown condition, so it widens the range rather than setting it. The expected close of $1.884M (strong $1.84M) is therefore at the top of fair, and two live 1,356 units ask $1.80M. CARRY: the 4BR rentals at 1,400-1,500 sqft run ~$4,800-5,000 (recent $4,799 and $4,999). The model's $5,487 is ~10% high, so gross yield is ~3.1%, not 3.43%. LEASE: 99 years from 1998, so ~71 years are left now and ~64-65 at a 7-year exit. Buyers will face tighter CPF and loan limits, and the measured lag for ≤70yr-left OCR stock is ~1.5%/yr. ALGO: score_1000 698 comes from MRT (+5.1), dev size, buyer pool and age_value (+6.5). The value signal itself is slightly negative (psf_value -1.1), and age_value is inflated by the gross-sqft artifact. Not an Avoid: the ask sits below the one like-for-like print and only ~+3% over own prints, and the location is durable. Not a Buy: there is no value edge after correcting for the patio, carry is ~3%, and lease runway is shrinking. It becomes a Buy at about $1.75M, the base layout's 2026 low-floor prints plus a small allowance for the patio.",
+        "red_flags": [
+          "Format: listing text says '3BR & Study, ground-floor patio access'. 1,475 sqft ≈ the 1,356 3BR+1 layout + ~119 sqft strata patio, and the '4BR' label counts the study",
+          "Gross-sqft PSF ($1,300) flatters the unit: ~$1,414 psf on internal area vs $1,217-1,298 for the 1,356 layout's 2026 prints",
+          "Thin cohort: psf_cohort_txns = 1. The only close comp is a single 1,464 sqft 01-05 print at $2.05M (Apr-26), condition unknown",
+          "Rent overstated: 1,400-1,500 sqft 4BR contracts run ~$4,800-5,000/mo vs the model's $5,487, so gross yield is ~3.1%",
+          "Lease from 1998: ~71 yrs left, ~64-65 at a 7-yr exit, with buyer CPF/loan limits tightening (≤70yr-left OCR stock lags ~1.5%/yr)",
+          "18% of resale pairs lost money (90 of 489, per realsmart). Entering at the top of fair value leaves little cushion",
+          "Competing live supply: two 1,356 sqft units at $1.80M, plus 12+ other East Meadows listings on the book",
+          "Ground floor in a 15-storey project: patio is a plus for families, but noise, privacy and insects narrow the resale audience",
+          "The search index showed this listing at $1,888,000 (listed 9 Oct); the DB shows $1,918,000 (listed 17 Oct). The ask may have been raised. Unverified"
+        ],
+        "catalysts": [
+          "Tanah Merah MRT (EW/CG interchange) within ~300-550m: a durable location asset",
+          "Deep exit market: 482 units, 969 lifetime transactions, 45% HDB-upgrader buyers, buyer_pool_depth 'deep'",
+          "Patio/garden ground-floor 3BR+study is rare stock (few prints) that can draw family buyers. The $2.05M Apr-26 print shows that demand exists",
+          "OCR region, 3BR+1 quantum under $2M sits in the deepest D16 buyer band"
+        ],
+        "rental_assessment": "URA 4BR contracts at 1,400-1,500 sqft: 7 filings, recent $4,799 (Jul-26) and $4,999 (May-26), with older outliers at $6,000-6,300. Realistic rent is ~$4,900/mo, ~3.1% gross and ~1.6-1.7% net. The model's $5,487 (3.43%) is optimistic. Treat this as carry only, not part of the return.",
+        "appreciation_assessment": "Trailing ura_5yr_cagr is 4.56% on 80 txns, with realsmart's lifetime figure at 3.8%/yr on 489 pairs. That is story, not signal. The 1,356 layout went from ~$1.50M (2022) to ~$1.70-1.76M (2026), ~4%/yr through a bull market. Expect less ahead: lease decay toward ~64 yrs at exit plus a softer 2026 project median. 2.5-3.5%/yr is a reasonable central case. No override applied.",
+        "stack_notes": "No profile. PropertyGuru gives the floor as 'Ground Floor', and the listing text confirms patio access to the pool deck. Block 32 (address) may be the project default and is not evidence of the actual block. Facing is unknown. Ground-floor patio units are a separate tier: value them as the base 1,356 layout × a modest patio premium (~2-6% here), not on gross sqft.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": null,
+        "appreciation_rate_source": null,
+        "realscore": 3.3,
+        "realsmart_pct_profitable": 81.8,
+        "realsmart_annual_return_pct": 3.8,
+        "max_buy_price": 1750000
+      },
+      "source": {
+        "run_dir": "output/run_140_500288420",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-east-meadows-500288420",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
