@@ -296,6 +296,98 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-palm-gardens-500138545",
         "review_file": "raw_analysis.json"
       }
+    },
+    {
+      "evaluated_at": "2026-10-20",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "Palm Gardens true 4BR (1,346 sqft, 3 bath, private lift), LOW floor, asking $1,488,000 ($1,106 psf) after two $50k cuts on one listing id ($1.588M Jun -> $1.538M Jul -> $1.488M Oct). Keppel Land 694-unit 99LH (lease from Aug-1996, ~69 yrs left), completed 2000, Choa Chu Kang D23, Keat Hong LRT ~220m, CCK NSL/JRL 817m. Priced at, not below, its own prints.",
+      "rating_rationale": "The algo's 738 rests on age_value (+11.8) from a -15.7% age-adjusted DISTRICT discount — the known Choa Chu Kang location level, not unit value. Against the project's own same-size prints the ask is full: the three 1,346 sqft resales in the last 24 months closed $1,409k (Jun-25, 06-10), $1,430k (Apr-25, 01-05) and $1,475k (Jan-25, 11-15), median $1,430k / $1,063 psf; the only same-size LOW-floor prints are $1,400k (May-24) and $1,430k (Apr-25). The ask is +4% over both. Time-adjusting for the 4BR segment's modest drift (1,432 sqft low-floor $1,083 -> $1,104 psf Apr-24 -> Dec-25) puts a fair low-floor 1,346 today at ~$1.44-1.46M; the model's expected close $1,456k (strong $1,430k) lands exactly there — a fair deal, no edge. For a 5-7yr resale-profit hold that is not enough: the 1996 lease reaches ~62-63 yrs at exit (near the 60-yr financing/CPF cliff where OCR leases have lagged ~1.5%/yr), the project's 3BR core has been flat since 2023 while D23 peers rose, carry is 3.6% gross / 2.0% net on 8 contracts, and the gross yield adds nothing to appreciation. What keeps it from Avoid: the 4BR segment has held up better than the 3BRs (~+2-4%/yr 2023-26), this is the cheapest 1,346 sqft 4BR ask on the market (others $1.60M/$1.70M), the seller is visibly motivated, quantum $1.49M keeps a very deep HDB-upgrader exit pool, and the downside record is strong (REALSCORE 3.8, 81.4% of 869 resales profitable). Buy needs a real margin to its own prints: <= ~$1.37M ($1,018 psf, ~4% under the low-floor prints and ~6% under today's fair close).",
+      "red_flags": [
+        "NO DISCOUNT vs OWN PRINTS — ask $1,488k / $1,106 psf is +4.1% over the 24mo same-size (1,346 sqft) median $1,430k / $1,063 psf (n=3: $1,409k, $1,430k, $1,475k) and +4% over the latest same-size low-floor print ($1,430k Apr-25); the -15.7% age-adjusted discount is vs D23 peers and is the persistent Choa Chu Kang location level, not value",
+        "LOW FLOOR — listing states Low Floor; same-size low-floor prints $1,310k (May-23), $1,360k (Oct-23), $1,400k (May-24), $1,430k (Apr-25); the high-floor print ($1,475k Jan-25) is the only one near this ask",
+        "THIN SAME-SIZE COMP SET — only 11 lifetime and 3 x 24mo prints at 1,346 sqft, none in 2026; fair value leans on the 1,432 sqft sister layout ($1,580k Dec-25 low floor, $1,650k Apr-26 mid) — psf_cohort_txns 8",
+        "LEASE FROM AUG-1996 — ~69 yrs left today, ~62-63 at a 5-7yr exit, approaching the 60-yr CPF/financing threshold where OCR leases have lagged ~1.5%/yr; MMR lease -4.0",
+        "PROJECT LAGS ITS DISTRICT — 3BR core (1,206/1,216 sqft, 90 of 129 prints) flat ~+0.5%/yr since 2023 while D23 same-size 99LH peers rose ~+5.6%; the 5.7% ura_5yr_cagr is 2021-23 catch-up and momentum is flagged -1.0",
+        "MODEST CARRY — $4,475/mo on 8 URA 4BR contracts = 3.61% gross, 1.99% net; carry, not appreciation",
+        "SLOW SALE — same listing id unsold since 2026-06-08 (4.5 months) through two cuts; also seen on SRX at $1,538k ('rare 4-bedder with junior ensuite and private lift'); motivation but also evidence the market won't pay the ask",
+        "STACK / FACING UNKNOWN — no researched profile (stack_profile not_researched) and PropertyGuru serves no facing; PG/LRT-line and pool-facing stacks can't be distinguished",
+        "LRT not MRT at the doorstep (Keat Hong ~220m); CCK NSL/JRL interchange 817m; Tengah new-town supply competes for the same west-side upgrader"
+      ],
+      "catalysts": [
+        "Strong downside record — realsmart REALSCORE 3.8/5, 81.4% of 869 matched resale pairs profitable, avg annualized 4.5% (backward-looking; deep enough to be real evidence owners rarely lose money here)",
+        "4BR segment has outperformed the 3BR core — 1,432 sqft psf ~$1,004 (2023) -> ~$1,087 (2024) -> ~$1,100-1,118 (2025) -> $1,153 (Apr-26); 1,346 sqft ~$1,016 -> $1,041 -> ~$1,069 (2023-25)",
+        "Cheapest 1,346 sqft 4BR ask in the project (others $1.60M, $1.70M); visibly motivated seller ($100k cut in 4.5 months); expected close $1,456k, strong close $1,430k = at the low-floor prints",
+        "Deep exit pool — 694 units, 1,560+ lifetime transactions, ~70% HDB-upgrader buyers; a $1.4-1.5M true 4BR is a scarce product in CCK",
+        "Choa Chu Kang becomes an NSL x Jurong Region Line interchange (JRL Stage 1 ~2028) inside the hold — though future-infra has no measured forward power",
+        "OCR is the backtested-favoured forward region (+3.7%/yr realized vs RCR +3.1, CCR +1.9)",
+        "Keppel Land build with private lift lobbies, full facilities (pool, tennis, bowling); well regarded for a 2000-vintage OCR condo"
+      ],
+      "as_of": {
+        "price": 1488000,
+        "psf": 1105.5,
+        "beds": 4,
+        "sqft": 1346.0
+      },
+      "key_facts": {
+        "appreciation_pct": 5.7,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 3.61,
+        "nearest_mrt": "Choa Chu Kang",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 70,
+        "negotiation": {
+          "ask_vs_own_prints_pct": 1.3,
+          "expected_discount_pct": 2.2,
+          "expected_close_price": 1456000,
+          "strong_discount_pct": 3.9,
+          "strong_close_price": 1430000,
+          "basis": "80 sales whose ask sat -0% to +3% vs own prints",
+          "calibration": "610 matched sales, 2026-06 to 2026-09, built 2026-10-06",
+          "expected_discount_psf": 24,
+          "strong_discount_psf": 43
+        }
+      },
+      "agent_evaluation": {
+        "summary": "Palm Gardens true 4BR (1,346 sqft, 3 bath, private lift), LOW floor, asking $1,488,000 ($1,106 psf) after two $50k cuts on one listing id ($1.588M Jun -> $1.538M Jul -> $1.488M Oct). Keppel Land 694-unit 99LH (lease from Aug-1996, ~69 yrs left), completed 2000, Choa Chu Kang D23, Keat Hong LRT ~220m, CCK NSL/JRL 817m. Priced at, not below, its own prints.",
+        "rating": "Neutral",
+        "rating_rationale": "The algo's 738 rests on age_value (+11.8) from a -15.7% age-adjusted DISTRICT discount — the known Choa Chu Kang location level, not unit value. Against the project's own same-size prints the ask is full: the three 1,346 sqft resales in the last 24 months closed $1,409k (Jun-25, 06-10), $1,430k (Apr-25, 01-05) and $1,475k (Jan-25, 11-15), median $1,430k / $1,063 psf; the only same-size LOW-floor prints are $1,400k (May-24) and $1,430k (Apr-25). The ask is +4% over both. Time-adjusting for the 4BR segment's modest drift (1,432 sqft low-floor $1,083 -> $1,104 psf Apr-24 -> Dec-25) puts a fair low-floor 1,346 today at ~$1.44-1.46M; the model's expected close $1,456k (strong $1,430k) lands exactly there — a fair deal, no edge. For a 5-7yr resale-profit hold that is not enough: the 1996 lease reaches ~62-63 yrs at exit (near the 60-yr financing/CPF cliff where OCR leases have lagged ~1.5%/yr), the project's 3BR core has been flat since 2023 while D23 peers rose, carry is 3.6% gross / 2.0% net on 8 contracts, and the gross yield adds nothing to appreciation. What keeps it from Avoid: the 4BR segment has held up better than the 3BRs (~+2-4%/yr 2023-26), this is the cheapest 1,346 sqft 4BR ask on the market (others $1.60M/$1.70M), the seller is visibly motivated, quantum $1.49M keeps a very deep HDB-upgrader exit pool, and the downside record is strong (REALSCORE 3.8, 81.4% of 869 resales profitable). Buy needs a real margin to its own prints: <= ~$1.37M ($1,018 psf, ~4% under the low-floor prints and ~6% under today's fair close).",
+        "red_flags": [
+          "NO DISCOUNT vs OWN PRINTS — ask $1,488k / $1,106 psf is +4.1% over the 24mo same-size (1,346 sqft) median $1,430k / $1,063 psf (n=3: $1,409k, $1,430k, $1,475k) and +4% over the latest same-size low-floor print ($1,430k Apr-25); the -15.7% age-adjusted discount is vs D23 peers and is the persistent Choa Chu Kang location level, not value",
+          "LOW FLOOR — listing states Low Floor; same-size low-floor prints $1,310k (May-23), $1,360k (Oct-23), $1,400k (May-24), $1,430k (Apr-25); the high-floor print ($1,475k Jan-25) is the only one near this ask",
+          "THIN SAME-SIZE COMP SET — only 11 lifetime and 3 x 24mo prints at 1,346 sqft, none in 2026; fair value leans on the 1,432 sqft sister layout ($1,580k Dec-25 low floor, $1,650k Apr-26 mid) — psf_cohort_txns 8",
+          "LEASE FROM AUG-1996 — ~69 yrs left today, ~62-63 at a 5-7yr exit, approaching the 60-yr CPF/financing threshold where OCR leases have lagged ~1.5%/yr; MMR lease -4.0",
+          "PROJECT LAGS ITS DISTRICT — 3BR core (1,206/1,216 sqft, 90 of 129 prints) flat ~+0.5%/yr since 2023 while D23 same-size 99LH peers rose ~+5.6%; the 5.7% ura_5yr_cagr is 2021-23 catch-up and momentum is flagged -1.0",
+          "MODEST CARRY — $4,475/mo on 8 URA 4BR contracts = 3.61% gross, 1.99% net; carry, not appreciation",
+          "SLOW SALE — same listing id unsold since 2026-06-08 (4.5 months) through two cuts; also seen on SRX at $1,538k ('rare 4-bedder with junior ensuite and private lift'); motivation but also evidence the market won't pay the ask",
+          "STACK / FACING UNKNOWN — no researched profile (stack_profile not_researched) and PropertyGuru serves no facing; PG/LRT-line and pool-facing stacks can't be distinguished",
+          "LRT not MRT at the doorstep (Keat Hong ~220m); CCK NSL/JRL interchange 817m; Tengah new-town supply competes for the same west-side upgrader"
+        ],
+        "catalysts": [
+          "Strong downside record — realsmart REALSCORE 3.8/5, 81.4% of 869 matched resale pairs profitable, avg annualized 4.5% (backward-looking; deep enough to be real evidence owners rarely lose money here)",
+          "4BR segment has outperformed the 3BR core — 1,432 sqft psf ~$1,004 (2023) -> ~$1,087 (2024) -> ~$1,100-1,118 (2025) -> $1,153 (Apr-26); 1,346 sqft ~$1,016 -> $1,041 -> ~$1,069 (2023-25)",
+          "Cheapest 1,346 sqft 4BR ask in the project (others $1.60M, $1.70M); visibly motivated seller ($100k cut in 4.5 months); expected close $1,456k, strong close $1,430k = at the low-floor prints",
+          "Deep exit pool — 694 units, 1,560+ lifetime transactions, ~70% HDB-upgrader buyers; a $1.4-1.5M true 4BR is a scarce product in CCK",
+          "Choa Chu Kang becomes an NSL x Jurong Region Line interchange (JRL Stage 1 ~2028) inside the hold — though future-infra has no measured forward power",
+          "OCR is the backtested-favoured forward region (+3.7%/yr realized vs RCR +3.1, CCR +1.9)",
+          "Keppel Land build with private lift lobbies, full facilities (pool, tennis, bowling); well regarded for a 2000-vintage OCR condo"
+        ],
+        "rental_assessment": "URA project-bed rent $4,475/mo on 8 contracts (12mo, conf 0.86) — plausible for a 1,346 sqft CCK 4BR. 3.61% gross / 1.99% net at the ask; ~3.7% gross at the expected close. Carry, not a return driver.",
+        "appreciation_assessment": "Headline 5.7% ura_5yr_cagr is 2021-23 catch-up; de-weight. Segment-level: 4BR prints ~+2-4%/yr 2023-26 vs ~+0.5%/yr for the 3BR core. With the lease approaching 60 yrs at exit, a 2-3%/yr forward rate is the realistic central case — below the 5.66%/yr ROI projection.",
+        "stack_notes": "Low floor per listing; stack and facing unknown, no profile researched (not run in this unattended pass — would not change a verdict that turns on price vs prints). Floor premium within 1,346 sqft: low ~$1.40-1.43M vs high $1.475M (2024-25).",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": 2.5,
+        "appreciation_rate_source": "Palm Gardens own 1,346/1,432 sqft resale prints 2023-26 (4BR segment ~+2-4%/yr), haircut for lease reaching ~62 yrs at exit",
+        "realscore": 3.8,
+        "realsmart_pct_profitable": 81.4,
+        "realsmart_annual_return_pct": 4.5,
+        "max_buy_price": 1370000
+      },
+      "source": {
+        "run_dir": "output/run_130_60086248",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-palm-gardens-60086248",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
