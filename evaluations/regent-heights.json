@@ -58,6 +58,96 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-regent-heights-500122033",
         "review_file": "cov_batch_05.json"
       }
+    },
+    {
+      "evaluated_at": "2026-10-20",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "A 1,173 sqft 3BR at Regent Heights (Bukit Batok East Ave 5, 645 units, 99yr from 1995) asking $1.30M / $1,108 psf, floor undisclosed. Against the project's own 1,163-1,173 sqft prints since 2025 (median ~$1,129, n=12; 2026 prints $1,075-$1,161) the ask is ~2% under and the expected close (~$1.279M, ~$1,090 psf) ~3-4% under. That is a fair price, not a discount, and four other 3BR asks in the same stack sizes are live at $1.30-1.34M. The MMR's 736 comes mostly from a -15.5% gap to the age-adjusted D23 median, which is the permanent Bukit Batok East price level, not a mispricing. A 67-year lease, a flat project median since 2025 and a 31% loss rate in realsmart's 892 resale pairs keep it at Neutral.",
+      "rating_rationale": "Fairly priced at its own prints, with real offsets. FOR: OCR region (URA Market Segment confirms OCR), the best realized forward region. Deep liquidity and buyer pool: 645 units, 128 URA resales in 5yrs, 51 same-format 3BR prints. Low $1.3M quantum suits HDB upgraders. Verified carry: $4,200 rent on 27 contracts gives a 3.88% gross yield (carry, not appreciation). Age 27 sits inside the return plateau. AGAINST: (1) No unit-level value. The 3BR cohort's 2025-26 prints have a ~$1,129 median, and the expected close of ~$1,090 psf is only ~3.5% under that. With the floor unknown, the honest comp could be the low-floor prints ($1,075 in Jun-26, $1,131 in Apr-25), which makes it fair. (2) The -15.5% gap vs the age-adjusted D23 median, which drives the MMR's age_value +11.65 and the 736 score, is the Bukit Batok East sub-market level, the same level Hillview Regency sits at. It is not a gap that closes. (3) Lease: 99yr from 1995 means ~67 years left now and ~61-62 at a 5-6yr exit. ≤70yr-left OCR leases have lagged ~1.5%/yr (1995-and-earlier leases +9.0% vs +13.5% for 1999-2001, 2023-26), and the next buyer's CPF/financing runway keeps shrinking. (4) Momentum has stalled. The project median went 2024 $1,046, 2025 $1,088, 2026 $1,054 (all sizes), and the 3BR cohort has been flat at ~$1,100-1,160 since mid-2025. The 4.14% trailing CAGR is the spent 2021-23 re-rating ($840 to $1,100 psf), so the ROI table's $1.57M 5yr exit is not a base case. (5) realsmart: 69.3% profitable on 892 pairs means about 31% of resales lost money on a deep sample, which is weak downside evidence (REALSCORE 3.7, 3.9%/yr average). (6) Supply: the Tengah new town plus a heavy D23 launch pipeline compete for the same upgrader pool. A Buy needs a real discount to own prints: ~$1,020-1,025 psf ($1.20M), about 9% under the cohort median and ~5% under even the low-floor prints. That covers the unknown floor and the lease drag. It is ~7.7% off the ask, beyond the strong-negotiation close of $1.25M.",
+      "red_flags": [
+        "No discount to own prints: $1,108 psf ask vs ~$1,129 median of 12 same-format 3BR prints since Jan-2025. Expected close ~$1,090 psf is ~3.5% under, which is fair value, not a dislocation",
+        "MMR 736 is driven by age_value +11.65 from a -15.5% gap to the age-adjusted D23 median. That gap is the permanent Bukit Batok East sub-market level (D23 is bifurcated), not mispricing",
+        "Lease 99yr from 1995 (URA): ~67yrs left now, ~61-62 at exit. ≤70yr-left OCR leases have lagged ~1.5%/yr, and exit buyers' CPF/loan runway is shrinking",
+        "Project price stalled: median psf 2024 $1,046, 2025 $1,088, 2026 $1,054. 3BR cohort flat at $1,075-1,166 since 2025. Trailing 4.14% CAGR is the spent 2021-23 re-rating",
+        "realsmart: only 69.3% profitable on 892 resale pairs, so ~31% of exits lost money on a deep sample",
+        "Floor undisclosed. PG address block 56 is likely the project default and not evidence of the actual block. Low-floor 3BR prints run ~$1,075-1,131",
+        "Crowded exit queue: at least four other 3BR asks (1,163-1,173 sqft) are live at $1.30-1.34M. This listing's price history ($1.35M to $1.289M to $1.30M) is chained across agents' unit groups, so it is not a reliable cut signal",
+        "Tengah new-town and D23 launch supply compete for the same HDB-upgrader buyer pool",
+        "27-year-old estate: sinking-fund and maintenance risk, dated facilities vs newer D23 stock"
+      ],
+      "catalysts": [
+        "OCR region (URA Market Segment confirms), the best realized forward region in the panel",
+        "Deep liquidity: 645 units, 128 resales in 5yrs, 51 same-format 3BR prints, so exit is not the risk",
+        "Verified rent: $4,200 on 27 contracts in 12 months, 3.88% gross / 2.33% net carry",
+        "Low $1.3M quantum suits HDB upgraders, the widest local buyer band",
+        "781m to Bukit Batok NS-line MRT, near Bukit Batok Central amenities",
+        "Age 27 sits inside the 7-30yr forward-return plateau"
+      ],
+      "as_of": {
+        "price": 1300000,
+        "psf": 1108.27,
+        "beds": 3,
+        "sqft": 1173.0
+      },
+      "key_facts": {
+        "appreciation_pct": 4.14,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 3.88,
+        "nearest_mrt": "Bukit Batok",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 69,
+        "negotiation": {
+          "ask_vs_own_prints_pct": -0.9,
+          "expected_discount_pct": 1.6,
+          "expected_close_price": 1279000,
+          "strong_discount_pct": 3.9,
+          "strong_close_price": 1250000,
+          "basis": "80 sales whose ask sat -3% to +2% vs own prints",
+          "calibration": "610 matched sales, 2026-06 to 2026-09, built 2026-10-06",
+          "expected_discount_psf": 18,
+          "strong_discount_psf": 43
+        }
+      },
+      "agent_evaluation": {
+        "summary": "A 1,173 sqft 3BR at Regent Heights (Bukit Batok East Ave 5, 645 units, 99yr from 1995) asking $1.30M / $1,108 psf, floor undisclosed. Against the project's own 1,163-1,173 sqft prints since 2025 (median ~$1,129, n=12; 2026 prints $1,075-$1,161) the ask is ~2% under and the expected close (~$1.279M, ~$1,090 psf) ~3-4% under. That is a fair price, not a discount, and four other 3BR asks in the same stack sizes are live at $1.30-1.34M. The MMR's 736 comes mostly from a -15.5% gap to the age-adjusted D23 median, which is the permanent Bukit Batok East price level, not a mispricing. A 67-year lease, a flat project median since 2025 and a 31% loss rate in realsmart's 892 resale pairs keep it at Neutral.",
+        "rating": "Neutral",
+        "rating_rationale": "Fairly priced at its own prints, with real offsets. FOR: OCR region (URA Market Segment confirms OCR), the best realized forward region. Deep liquidity and buyer pool: 645 units, 128 URA resales in 5yrs, 51 same-format 3BR prints. Low $1.3M quantum suits HDB upgraders. Verified carry: $4,200 rent on 27 contracts gives a 3.88% gross yield (carry, not appreciation). Age 27 sits inside the return plateau. AGAINST: (1) No unit-level value. The 3BR cohort's 2025-26 prints have a ~$1,129 median, and the expected close of ~$1,090 psf is only ~3.5% under that. With the floor unknown, the honest comp could be the low-floor prints ($1,075 in Jun-26, $1,131 in Apr-25), which makes it fair. (2) The -15.5% gap vs the age-adjusted D23 median, which drives the MMR's age_value +11.65 and the 736 score, is the Bukit Batok East sub-market level, the same level Hillview Regency sits at. It is not a gap that closes. (3) Lease: 99yr from 1995 means ~67 years left now and ~61-62 at a 5-6yr exit. ≤70yr-left OCR leases have lagged ~1.5%/yr (1995-and-earlier leases +9.0% vs +13.5% for 1999-2001, 2023-26), and the next buyer's CPF/financing runway keeps shrinking. (4) Momentum has stalled. The project median went 2024 $1,046, 2025 $1,088, 2026 $1,054 (all sizes), and the 3BR cohort has been flat at ~$1,100-1,160 since mid-2025. The 4.14% trailing CAGR is the spent 2021-23 re-rating ($840 to $1,100 psf), so the ROI table's $1.57M 5yr exit is not a base case. (5) realsmart: 69.3% profitable on 892 pairs means about 31% of resales lost money on a deep sample, which is weak downside evidence (REALSCORE 3.7, 3.9%/yr average). (6) Supply: the Tengah new town plus a heavy D23 launch pipeline compete for the same upgrader pool. A Buy needs a real discount to own prints: ~$1,020-1,025 psf ($1.20M), about 9% under the cohort median and ~5% under even the low-floor prints. That covers the unknown floor and the lease drag. It is ~7.7% off the ask, beyond the strong-negotiation close of $1.25M.",
+        "red_flags": [
+          "No discount to own prints: $1,108 psf ask vs ~$1,129 median of 12 same-format 3BR prints since Jan-2025. Expected close ~$1,090 psf is ~3.5% under, which is fair value, not a dislocation",
+          "MMR 736 is driven by age_value +11.65 from a -15.5% gap to the age-adjusted D23 median. That gap is the permanent Bukit Batok East sub-market level (D23 is bifurcated), not mispricing",
+          "Lease 99yr from 1995 (URA): ~67yrs left now, ~61-62 at exit. ≤70yr-left OCR leases have lagged ~1.5%/yr, and exit buyers' CPF/loan runway is shrinking",
+          "Project price stalled: median psf 2024 $1,046, 2025 $1,088, 2026 $1,054. 3BR cohort flat at $1,075-1,166 since 2025. Trailing 4.14% CAGR is the spent 2021-23 re-rating",
+          "realsmart: only 69.3% profitable on 892 resale pairs, so ~31% of exits lost money on a deep sample",
+          "Floor undisclosed. PG address block 56 is likely the project default and not evidence of the actual block. Low-floor 3BR prints run ~$1,075-1,131",
+          "Crowded exit queue: at least four other 3BR asks (1,163-1,173 sqft) are live at $1.30-1.34M. This listing's price history ($1.35M to $1.289M to $1.30M) is chained across agents' unit groups, so it is not a reliable cut signal",
+          "Tengah new-town and D23 launch supply compete for the same HDB-upgrader buyer pool",
+          "27-year-old estate: sinking-fund and maintenance risk, dated facilities vs newer D23 stock"
+        ],
+        "catalysts": [
+          "OCR region (URA Market Segment confirms), the best realized forward region in the panel",
+          "Deep liquidity: 645 units, 128 resales in 5yrs, 51 same-format 3BR prints, so exit is not the risk",
+          "Verified rent: $4,200 on 27 contracts in 12 months, 3.88% gross / 2.33% net carry",
+          "Low $1.3M quantum suits HDB upgraders, the widest local buyer band",
+          "781m to Bukit Batok NS-line MRT, near Bukit Batok Central amenities",
+          "Age 27 sits inside the 7-30yr forward-return plateau"
+        ],
+        "rental_assessment": "$4,200/month from URA project-bed rentals (27 contracts, 12mo, confidence 0.95) gives a 3.88% gross / 2.33% net yield, which is credible and in line with EdgeProp's 3.94%. Treat it as carry only: high gross yield predicts lower forward price growth.",
+        "appreciation_assessment": "The 4.14% URA 5yr CAGR is mostly the 2021-23 OCR re-rating (3BR cohort $840 in 2021 to ~$1,100 by 2024). Since 2025 the cohort has moved sideways ($1,075-1,166) and the 2026 all-size median slipped to $1,054. With a 1995 lease heading below 62 years at exit, the forward base case is ~2-3%/yr, below the OCR config baseline and well under the ROI table's 4.1%.",
+        "stack_notes": "No profile has been researched, and the floor and stack are undisclosed. The PG address block (56) is likely the project default. 1,163 and 1,173 sqft are the two 3BR formats (51 prints combined). In 24 months, high floors (16-25) printed ~$1,064-1,166 and low floors (01-05) ~$1,075-1,131. That spread is small, so the floor matters less than the lease here.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": 2.5,
+        "appreciation_rate_source": "Agent judgement: Regent Heights' own 3BR resale prints flat since 2025 (median ~$1,129 psf, n=12) plus the ≤70yr-lease OCR lag (~1.5%/yr vs younger leases, 2023-26). Resale-to-resale evidence only.",
+        "realscore": 3.7,
+        "realsmart_pct_profitable": 69.3,
+        "realsmart_annual_return_pct": 3.9,
+        "max_buy_price": 1200000
+      },
+      "source": {
+        "run_dir": "output/run_133_500203113",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-regent-heights-500203113",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
