@@ -292,6 +292,96 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-the-palette-500221257",
         "review_file": "raw_analysis.json"
       }
+    },
+    {
+      "evaluated_at": "2026-10-20",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "A 1,378 sqft 4-bed/4-bath tower unit (the D1 layout) on a 'Low Floor' at The Palette (CDL/Hong Realty, TOP 2016, 892 units), asking $2.15M / $1,560 psf. This is the honest market price for the format. Over the last 16 months the same layout printed $2.23M (Mar-25, fl 6-10), $2.25M (Jun-26, fl 6-10) and $2.20M (Aug-26, fl 1-5). The expected close of ~$2.10M is about 4% under the latest low-floor print. That is a fair intra-project entry, but not value: the ask is +4.7% over age-adjusted D18 peers, the project's prices have been flat since early 2025, and carry is under 3%.",
+      "rating_rationale": "Priced right for the project, not cheap for the district. Intra-project, the ask is fair to slightly good. $2.15M is below all three D1 4BR prints of the last 16 months ($2.20-2.25M). The expected close ($2.104M, per negotiation.py: an ask at its own prints closes ~2.2% under) is ~4.4% below the Aug-26 floor 1-5 print of $2.20M, and the strong close ($2.067M) is ~6% below it. At $1,560 psf it is also the cheapest psf 4BR in the live book, against the compact 4BR asks at $1,565-1,720 psf for 1,152-1,173 sqft. But the backtest's lead forward lever, cheapness vs district peers, points the other way: +4.7% over the age-adjusted D18 median ($1,490 psf), and only -6.8% vs the new-launch-implied fair value. The format's tape is flat: $2.23M in Mar-25 vs $2.20-2.25M in 2026, momentum -0.9. The 6.7%/yr 5yr CAGR behind MMR's largest component (+8.07) was earned in 2023-24 ($1.82-1.98M to $2.2M) and has no measured forward power. Strong downside record and deep liquidity make this a safe, unexciting hold, not an edge. Floor 'Low Floor' is unverified within 1-5, and block, facing and TPE exposure are unknown, so that margin goes into the walk-away price. Buy at ≤ $2.06M ($1,495 psf). That is at the district age-adjusted median and ~6.4% under the latest own low-floor print, just past the strong-negotiation close.",
+      "red_flags": [
+        "Not cheap vs district peers: +4.7% over the age-adjusted D18 median ($1,490 psf, 26 same-size-band peers), the strongest backtested forward lever. The discount is intra-project only (~2-4% vs own prints at the ask).",
+        "Flat project tape for the format: D1 1,378 sqft printed $2.23M (Mar-25), $2.25M (Jun-26) and $2.20M (Aug-26, fl 1-5); the 1,399 sqft variant $2.18M (Jan-25) and $2.20M (Nov-25). Momentum -0.92. The +6.7%/yr 5yr CAGR is the 2023-24 step-up ($1.82-1.98M to $2.2M), not a current trend.",
+        "'Low Floor' is unverified within the 01-05 band. Historically the low-floor discount on this layout ran ~7% (Feb-24 fl 1-5 $1.83M vs Jan-24 fl 11-15 $1.975M), though the Aug-26 fl 1-5 print at $2.20M shows it has narrowed. Block, facing and pool/carpark/TPE-facing exposure are unknown. PG facing is unobtainable, there is no profile for The Palette, and the '103 Pasir Ris Grove' address may be the portal default.",
+        "Price 'drop' from $2.30M is a unit_group chain (relisted_from 60241964, a June listing), not verified as this unit's own repricing. If it is the same unit, it failed to sell at $2.30M for ~4 months, which is evidence the market will not pay above the prints.",
+        "Thin carry: $5,325/mo (6 URA 4BR contracts, 12mo) gives 2.97% gross / 1.63% net. realsmart's project-wide est. yield is 3.3%, but that includes smaller units with higher rent psf. High yield predicts lower growth anyway; count this as carry only.",
+        "MRT is weaker than marketed: 514m straight line in the DB and '750m' per PG, but prior-eval OSRM routing gave 962-1,064m (~13-14 min) unsheltered to Pasir Ris MRT. The TPE runs ~95m from blk 111.",
+        "Competing inventory: 7-8 other live 4BR asks in the project ($1.82-2.33M) and ~20 3BR asks, against ~5-6 4BR-size prints per year. Pasir Ris 8 new launch ($1,934-3,728 psf) and further GLS/EC supply compete for the same HDB-upgrader pool.",
+        "Age 10, within the PSF plateau (10-15yr) and fine for forward returns. 86 years left on the lease is not a concern for a 5-7yr hold."
+      ],
+      "catalysts": [
+        "Ask below every recent same-layout print: $2.15M vs $2.20M / $2.25M / $2.23M, with the expected close ~$2.10M on a 6-print psf cohort (194 project prints). This is a real, if modest, intra-project head start.",
+        "Excellent downside record on a deep sample: REALSCORE 4.2/5, 98.6% of 440 resale pairs profitable (433 vs 7), average annualised 5.3%, average hold 7.6 yrs, 58% HDB-upgrader buyers. Well above the 150-resale trust bar.",
+        "Deep, liquid project: 892 units, 194 URA prints in ~5 yrs, $1.3B+ transacted, 1,311 total transactions. Buyer-pool depth survives clustering in the backtest.",
+        "OCR region, the strongest realised forward region in the full-panel backtest (+3.7%/yr vs RCR +3.1%, CCR +1.9%).",
+        "Real 4-bed/4-bath tower format (bed_bands 'ok': the 1,350-1,650 band on 35 rental contracts). It suits the 'hers' 3-4BR mandate (~$2.5M) with ~$350k headroom, and is the best use of a 4BR budget in this project per the 2026-10-06 eval.",
+        "Gap to the new launch: Pasir Ris 8 at ~$1,934+ psf vs $1,560 here, with a new-launch-implied fair value of $1,674 psf (-6.8%). Cross Island Line CR5 Pasir Ris is due ~2030. Both are narrative; the future-infra score has no measured forward power.",
+        "Reputable build (CDL / Hong Realty, Architects 61) with no defect or MCST dispute history found in prior research."
+      ],
+      "as_of": {
+        "price": 2150000,
+        "psf": 1560.23,
+        "beds": 4,
+        "sqft": 1378.0
+      },
+      "key_facts": {
+        "appreciation_pct": 6.69,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 2.97,
+        "nearest_mrt": "Pasir Ris",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 86,
+        "negotiation": {
+          "ask_vs_own_prints_pct": 1.2,
+          "expected_discount_pct": 2.2,
+          "expected_close_price": 2104000,
+          "strong_discount_pct": 3.9,
+          "strong_close_price": 2067000,
+          "basis": "80 sales whose ask sat -0% to +3% vs own prints",
+          "calibration": "610 matched sales, 2026-06 to 2026-09, built 2026-10-06",
+          "expected_discount_psf": 34,
+          "strong_discount_psf": 60
+        }
+      },
+      "agent_evaluation": {
+        "summary": "A 1,378 sqft 4-bed/4-bath tower unit (the D1 layout) on a 'Low Floor' at The Palette (CDL/Hong Realty, TOP 2016, 892 units), asking $2.15M / $1,560 psf. This is the honest market price for the format. Over the last 16 months the same layout printed $2.23M (Mar-25, fl 6-10), $2.25M (Jun-26, fl 6-10) and $2.20M (Aug-26, fl 1-5). The expected close of ~$2.10M is about 4% under the latest low-floor print. That is a fair intra-project entry, but not value: the ask is +4.7% over age-adjusted D18 peers, the project's prices have been flat since early 2025, and carry is under 3%.",
+        "rating": "Neutral",
+        "rating_rationale": "Priced right for the project, not cheap for the district. Intra-project, the ask is fair to slightly good. $2.15M is below all three D1 4BR prints of the last 16 months ($2.20-2.25M). The expected close ($2.104M, per negotiation.py: an ask at its own prints closes ~2.2% under) is ~4.4% below the Aug-26 floor 1-5 print of $2.20M, and the strong close ($2.067M) is ~6% below it. At $1,560 psf it is also the cheapest psf 4BR in the live book, against the compact 4BR asks at $1,565-1,720 psf for 1,152-1,173 sqft. But the backtest's lead forward lever, cheapness vs district peers, points the other way: +4.7% over the age-adjusted D18 median ($1,490 psf), and only -6.8% vs the new-launch-implied fair value. The format's tape is flat: $2.23M in Mar-25 vs $2.20-2.25M in 2026, momentum -0.9. The 6.7%/yr 5yr CAGR behind MMR's largest component (+8.07) was earned in 2023-24 ($1.82-1.98M to $2.2M) and has no measured forward power. Strong downside record and deep liquidity make this a safe, unexciting hold, not an edge. Floor 'Low Floor' is unverified within 1-5, and block, facing and TPE exposure are unknown, so that margin goes into the walk-away price. Buy at ≤ $2.06M ($1,495 psf). That is at the district age-adjusted median and ~6.4% under the latest own low-floor print, just past the strong-negotiation close.",
+        "red_flags": [
+          "Not cheap vs district peers: +4.7% over the age-adjusted D18 median ($1,490 psf, 26 same-size-band peers), the strongest backtested forward lever. The discount is intra-project only (~2-4% vs own prints at the ask).",
+          "Flat project tape for the format: D1 1,378 sqft printed $2.23M (Mar-25), $2.25M (Jun-26) and $2.20M (Aug-26, fl 1-5); the 1,399 sqft variant $2.18M (Jan-25) and $2.20M (Nov-25). Momentum -0.92. The +6.7%/yr 5yr CAGR is the 2023-24 step-up ($1.82-1.98M to $2.2M), not a current trend.",
+          "'Low Floor' is unverified within the 01-05 band. Historically the low-floor discount on this layout ran ~7% (Feb-24 fl 1-5 $1.83M vs Jan-24 fl 11-15 $1.975M), though the Aug-26 fl 1-5 print at $2.20M shows it has narrowed. Block, facing and pool/carpark/TPE-facing exposure are unknown. PG facing is unobtainable, there is no profile for The Palette, and the '103 Pasir Ris Grove' address may be the portal default.",
+          "Price 'drop' from $2.30M is a unit_group chain (relisted_from 60241964, a June listing), not verified as this unit's own repricing. If it is the same unit, it failed to sell at $2.30M for ~4 months, which is evidence the market will not pay above the prints.",
+          "Thin carry: $5,325/mo (6 URA 4BR contracts, 12mo) gives 2.97% gross / 1.63% net. realsmart's project-wide est. yield is 3.3%, but that includes smaller units with higher rent psf. High yield predicts lower growth anyway; count this as carry only.",
+          "MRT is weaker than marketed: 514m straight line in the DB and '750m' per PG, but prior-eval OSRM routing gave 962-1,064m (~13-14 min) unsheltered to Pasir Ris MRT. The TPE runs ~95m from blk 111.",
+          "Competing inventory: 7-8 other live 4BR asks in the project ($1.82-2.33M) and ~20 3BR asks, against ~5-6 4BR-size prints per year. Pasir Ris 8 new launch ($1,934-3,728 psf) and further GLS/EC supply compete for the same HDB-upgrader pool.",
+          "Age 10, within the PSF plateau (10-15yr) and fine for forward returns. 86 years left on the lease is not a concern for a 5-7yr hold."
+        ],
+        "catalysts": [
+          "Ask below every recent same-layout print: $2.15M vs $2.20M / $2.25M / $2.23M, with the expected close ~$2.10M on a 6-print psf cohort (194 project prints). This is a real, if modest, intra-project head start.",
+          "Excellent downside record on a deep sample: REALSCORE 4.2/5, 98.6% of 440 resale pairs profitable (433 vs 7), average annualised 5.3%, average hold 7.6 yrs, 58% HDB-upgrader buyers. Well above the 150-resale trust bar.",
+          "Deep, liquid project: 892 units, 194 URA prints in ~5 yrs, $1.3B+ transacted, 1,311 total transactions. Buyer-pool depth survives clustering in the backtest.",
+          "OCR region, the strongest realised forward region in the full-panel backtest (+3.7%/yr vs RCR +3.1%, CCR +1.9%).",
+          "Real 4-bed/4-bath tower format (bed_bands 'ok': the 1,350-1,650 band on 35 rental contracts). It suits the 'hers' 3-4BR mandate (~$2.5M) with ~$350k headroom, and is the best use of a 4BR budget in this project per the 2026-10-06 eval.",
+          "Gap to the new launch: Pasir Ris 8 at ~$1,934+ psf vs $1,560 here, with a new-launch-implied fair value of $1,674 psf (-6.8%). Cross Island Line CR5 Pasir Ris is due ~2030. Both are narrative; the future-infra score has no measured forward power.",
+          "Reputable build (CDL / Hong Realty, Architects 61) with no defect or MCST dispute history found in prior research."
+        ],
+        "rental_assessment": "$5,325/mo from 6 URA 4BR contracts in 12 months (conf 0.76), giving 2.97% gross and 1.63% net. The 4BR rental pool is thin but steady in a family/expat-light estate. Expect $5.0-5.6k. Carry is adequate but not a return driver.",
+        "appreciation_assessment": "Format prices stepped up from $1.82-1.98M (2023-24) to $2.18-2.25M (2025-26) and have been flat for ~18 months. Forward return is best anchored on the OCR baseline (~3-4%/yr), not the 6.7% trailing CAGR. There is no override: no resale-to-resale evidence supports a higher rate.",
+        "stack_notes": "D1 1,378 sqft 4BR tower layout (4 baths), not a PES/ground strata variant: those print at 1,410-1,690 sqft. 'Low Floor' per the PG listing, which most likely means floors 2-5. Block, stack and facing are unverified (no profile; PG does not serve facing). Before an offer, confirm the block is not TPE-facing (blk 111 side) or facing the pool or carpark, and confirm the exact floor. The low-floor discount on this layout ranged 2-7% historically.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": null,
+        "appreciation_rate_source": null,
+        "realscore": 4.2,
+        "realsmart_pct_profitable": 98.6,
+        "realsmart_annual_return_pct": 5.3,
+        "max_buy_price": 2060000
+      },
+      "source": {
+        "run_dir": "output/run_139_500298684",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-the-palette-500298684",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }

@@ -154,6 +154,94 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-the-rivervale-25408471",
         "review_file": "raw_analysis.json"
       }
+    },
+    {
+      "evaluated_at": "2026-10-20",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "A genuine 1,302 sqft 3BR/3-bath at The Rivervale, a 671-unit ex-EC (99 yrs from 18 Dec 1997, privatised) at Rivervale Link in Sengkang, ~630m from Buangkok MRT on the NEL. The ask is $1.52M / $1,167 psf, and the expected close is ~$1.473M ($1,131 psf). That sits right on the project's trailing-12-month print median of ~$1,130 psf, so there is no value edge, and the floor is unknown. The 719 score is mostly an EC artifact. URA carries no EC prints, so the scorer benchmarked an ex-EC against private D19 peers and credited a -20% 'discount' that isn't real: it actually trades ~10% above its same-vintage private neighbour, Rivervale Crest.",
+      "rating_rationale": "Fairly priced, not cheap, and the scored edge is an artifact. (1) The real comp set is the project's own SLA caveats (propertyforsale.com.sg, 197 resales 2017-Jul 2026), because URA excludes ECs. Over the last 12 months the 1,250-1,370 sqft prints have a median of ~$1,130 psf. The exact 1,302 sqft line printed at $1,097-1,124 psf on low floors (4 prints, Oct-25 to Jun-26) and $1,190 psf / $1.55M on 11-15 (Dec-25), the type's all-time high. The ask of $1,167 psf is ~3% over the median and ~2% under that record. The expected close of $1.473M lands at fair value for a mid floor and ~1-3% over the low-floor prints, and the floor is unobserved. (2) The algo's -20.3% vs age-adjusted D19 peers is the known EC blindspot (ura_transaction_count=0, regional_baseline appreciation, age_value +14.6 carrying the score). Rivervale Crest is the private condo next door with the same 1997 lease, and its URA 2026 median is $1,046 psf, so this project trades ABOVE its closest true comp. (3) Momentum has stalled. The project median went +12.6% from 2023 to 2026, in line with the OCR 1996-98 lease cohort, but only +1.7% from 2025 to 2026 YTD. Rivervale Crest slipped from $1,067 to $1,046. There is a visible overhang: ~15 live 3BR asks in the DB since June, most of them at $1.55-1.63M, sitting unsold above every print. (4) The lease is ~71 years today, ~65 at a 5-year exit and ~63 at a 7-year exit, inside the <=70-year band where OCR resale has lagged younger leases by ~1.5%/yr. (5) Carry is thin. URA/SLA 3BR rental filings (1,300-1,400 sqft, ~20 in 12 months) center on ~$4,100/mo, a 3.2% gross yield. The run's $5,273 district_bedroom rent and 4.16% yield are overstated by ~28%. In its favour: a real MRT within walking distance, a big 3-bath 3BR at an HDB-upgrader quantum (68% of buyers are HDB upgraders, per realsmart), a deep resale market of ~20-28 caveats a year, and OCR region. Those support an exit but don't create an entry edge. It becomes a Buy at <= ~$1.40M ($1,075 psf), below every 1,302 sqft print since 2024 bar one outlier, which prices in an unknown or low floor and the lease drift. That is ~7.9% under the ask, beyond even a strong negotiation ($1.435M).",
+      "red_flags": [
+        "Ex-EC with no URA prints: score_1000 719 rests on age_value +14.6, computed against PRIVATE D19 peers. An ex-EC trades structurally below private stock, so the -20.3% 'cheap for its age' read is an artifact. Rivervale Crest, the private neighbour with the same 1997 lease, prints a 2026 median of $1,046 psf vs ~$1,146 here.",
+        "Lease: 99 yrs from 18 Dec 1997 leaves ~71.0 yrs now, ~65 at a 5yr exit and ~63 at a 7yr exit. That is inside the <=70yr band where OCR resale has lagged ~1.5%/yr vs younger leases. The listing's built_year of 2001 understates the lease age, because the lease started at land award.",
+        "Floor level unknown. Low-floor 1,302 sqft prints run $1,097-1,124 psf ($1.43-1.465M), and the only 11-15 print is $1,190 psf ($1.55M, the type's all-time high). A low-floor unit's expected close ($1.473M) would sit above all of its own floor tier's prints.",
+        "Price stall: project median +1.7% from 2025 ($1,126) to 2026 YTD ($1,146, n=6), after +11%/yr from 2021 to 2025. Rivervale Crest fell ~2% over the same window, and only 6 caveats are lodged Jan-Jul 2026 vs 24 in 2025.",
+        "Supply overhang: ~15 distinct 3BR asks in the DB since June 2026. Most sit at $1.55-1.63M ($1,190-1,303 psf), above every print, and several have been unsold since July. The cheapest live ask is $1.35M / $1,063 psf (id 25238835, 1,270 sqft).",
+        "Thin carry: 3BR rents on 1,300-1,400 sqft are $3,700-4,650, median ~$4,100 (SLA filings via propertyforsale, ~20 contracts in 12 months), a ~3.2% gross yield at the ask. The run's $5,273 district_bedroom estimate overstates rent by ~28%.",
+        "realsmart: 102 of 557 resale pairs (18%) were sold at a LOSS. That is a real downside record, and the 81.8% profitable figure is flattered by first owners' subsidised EC launch prices.",
+        "25-year-old estate, with maintenance and sinking-fund risk. PropertyGuru reviews score it lowest on peace and quiet."
+      ],
+      "catalysts": [
+        "Buangkok MRT (NE15, North East Line) ~630m straight-line, a genuine heavy-rail station rather than LRT-only. Ranggung LRT is ~610m.",
+        "Large 1,302 sqft 3BR with 3 baths at a ~$1.45-1.5M quantum, in the heart of the HDB-upgrader band. realsmart: 68% of buyers are HDB upgraders, so the exit buyer pool is deep.",
+        "Liquid resale market: 671 units, 1,224 lifetime transactions, 557 resale pairs, ~20-28 resales/yr (2017-2025).",
+        "Big, uniform 3BR stock: the 1,248-1,367 sqft lines make up ~95% of prints, so the comp set is clean and the exit is predictable.",
+        "OCR region, the strongest measured forward-region prior, though it is generic to any OCR asset. Punggol Park adjacency and family estate appeal.",
+        "Lease-cliff drag not yet visible: 2023 to 2026 median +12.6%, in line with the OCR 1996-98 lease cohort (+12.6%)."
+      ],
+      "as_of": {
+        "price": 1520000,
+        "psf": 1167.43,
+        "beds": 3,
+        "sqft": 1302.0
+      },
+      "key_facts": {
+        "appreciation_pct": 4.2,
+        "appreciation_source": "regional_baseline",
+        "gross_yield_pct": 4.16,
+        "nearest_mrt": "Buangkok",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 71,
+        "negotiation": {
+          "ask_vs_own_prints_pct": null,
+          "expected_discount_pct": 3.1,
+          "expected_close_price": 1473000,
+          "strong_discount_pct": 5.6,
+          "strong_close_price": 1435000,
+          "basis": "all matched sales (no own-print benchmark)",
+          "calibration": "610 matched sales, 2026-06 to 2026-09, built 2026-10-06",
+          "expected_discount_psf": 36,
+          "strong_discount_psf": 65
+        }
+      },
+      "agent_evaluation": {
+        "summary": "A genuine 1,302 sqft 3BR/3-bath at The Rivervale, a 671-unit ex-EC (99 yrs from 18 Dec 1997, privatised) at Rivervale Link in Sengkang, ~630m from Buangkok MRT on the NEL. The ask is $1.52M / $1,167 psf, and the expected close is ~$1.473M ($1,131 psf). That sits right on the project's trailing-12-month print median of ~$1,130 psf, so there is no value edge, and the floor is unknown. The 719 score is mostly an EC artifact. URA carries no EC prints, so the scorer benchmarked an ex-EC against private D19 peers and credited a -20% 'discount' that isn't real: it actually trades ~10% above its same-vintage private neighbour, Rivervale Crest.",
+        "rating": "Neutral",
+        "rating_rationale": "Fairly priced, not cheap, and the scored edge is an artifact. (1) The real comp set is the project's own SLA caveats (propertyforsale.com.sg, 197 resales 2017-Jul 2026), because URA excludes ECs. Over the last 12 months the 1,250-1,370 sqft prints have a median of ~$1,130 psf. The exact 1,302 sqft line printed at $1,097-1,124 psf on low floors (4 prints, Oct-25 to Jun-26) and $1,190 psf / $1.55M on 11-15 (Dec-25), the type's all-time high. The ask of $1,167 psf is ~3% over the median and ~2% under that record. The expected close of $1.473M lands at fair value for a mid floor and ~1-3% over the low-floor prints, and the floor is unobserved. (2) The algo's -20.3% vs age-adjusted D19 peers is the known EC blindspot (ura_transaction_count=0, regional_baseline appreciation, age_value +14.6 carrying the score). Rivervale Crest is the private condo next door with the same 1997 lease, and its URA 2026 median is $1,046 psf, so this project trades ABOVE its closest true comp. (3) Momentum has stalled. The project median went +12.6% from 2023 to 2026, in line with the OCR 1996-98 lease cohort, but only +1.7% from 2025 to 2026 YTD. Rivervale Crest slipped from $1,067 to $1,046. There is a visible overhang: ~15 live 3BR asks in the DB since June, most of them at $1.55-1.63M, sitting unsold above every print. (4) The lease is ~71 years today, ~65 at a 5-year exit and ~63 at a 7-year exit, inside the <=70-year band where OCR resale has lagged younger leases by ~1.5%/yr. (5) Carry is thin. URA/SLA 3BR rental filings (1,300-1,400 sqft, ~20 in 12 months) center on ~$4,100/mo, a 3.2% gross yield. The run's $5,273 district_bedroom rent and 4.16% yield are overstated by ~28%. In its favour: a real MRT within walking distance, a big 3-bath 3BR at an HDB-upgrader quantum (68% of buyers are HDB upgraders, per realsmart), a deep resale market of ~20-28 caveats a year, and OCR region. Those support an exit but don't create an entry edge. It becomes a Buy at <= ~$1.40M ($1,075 psf), below every 1,302 sqft print since 2024 bar one outlier, which prices in an unknown or low floor and the lease drift. That is ~7.9% under the ask, beyond even a strong negotiation ($1.435M).",
+        "red_flags": [
+          "Ex-EC with no URA prints: score_1000 719 rests on age_value +14.6, computed against PRIVATE D19 peers. An ex-EC trades structurally below private stock, so the -20.3% 'cheap for its age' read is an artifact. Rivervale Crest, the private neighbour with the same 1997 lease, prints a 2026 median of $1,046 psf vs ~$1,146 here.",
+          "Lease: 99 yrs from 18 Dec 1997 leaves ~71.0 yrs now, ~65 at a 5yr exit and ~63 at a 7yr exit. That is inside the <=70yr band where OCR resale has lagged ~1.5%/yr vs younger leases. The listing's built_year of 2001 understates the lease age, because the lease started at land award.",
+          "Floor level unknown. Low-floor 1,302 sqft prints run $1,097-1,124 psf ($1.43-1.465M), and the only 11-15 print is $1,190 psf ($1.55M, the type's all-time high). A low-floor unit's expected close ($1.473M) would sit above all of its own floor tier's prints.",
+          "Price stall: project median +1.7% from 2025 ($1,126) to 2026 YTD ($1,146, n=6), after +11%/yr from 2021 to 2025. Rivervale Crest fell ~2% over the same window, and only 6 caveats are lodged Jan-Jul 2026 vs 24 in 2025.",
+          "Supply overhang: ~15 distinct 3BR asks in the DB since June 2026. Most sit at $1.55-1.63M ($1,190-1,303 psf), above every print, and several have been unsold since July. The cheapest live ask is $1.35M / $1,063 psf (id 25238835, 1,270 sqft).",
+          "Thin carry: 3BR rents on 1,300-1,400 sqft are $3,700-4,650, median ~$4,100 (SLA filings via propertyforsale, ~20 contracts in 12 months), a ~3.2% gross yield at the ask. The run's $5,273 district_bedroom estimate overstates rent by ~28%.",
+          "realsmart: 102 of 557 resale pairs (18%) were sold at a LOSS. That is a real downside record, and the 81.8% profitable figure is flattered by first owners' subsidised EC launch prices.",
+          "25-year-old estate, with maintenance and sinking-fund risk. PropertyGuru reviews score it lowest on peace and quiet."
+        ],
+        "catalysts": [
+          "Buangkok MRT (NE15, North East Line) ~630m straight-line, a genuine heavy-rail station rather than LRT-only. Ranggung LRT is ~610m.",
+          "Large 1,302 sqft 3BR with 3 baths at a ~$1.45-1.5M quantum, in the heart of the HDB-upgrader band. realsmart: 68% of buyers are HDB upgraders, so the exit buyer pool is deep.",
+          "Liquid resale market: 671 units, 1,224 lifetime transactions, 557 resale pairs, ~20-28 resales/yr (2017-2025).",
+          "Big, uniform 3BR stock: the 1,248-1,367 sqft lines make up ~95% of prints, so the comp set is clean and the exit is predictable.",
+          "OCR region, the strongest measured forward-region prior, though it is generic to any OCR asset. Punggol Park adjacency and family estate appeal.",
+          "Lease-cliff drag not yet visible: 2023 to 2026 median +12.6%, in line with the OCR 1996-98 lease cohort (+12.6%)."
+        ],
+        "rental_assessment": "Steady but low. SLA rental filings for 3BR 1,300-1,400 sqft cluster at $4,000-4,300/mo, median ~$4,100, with roughly 20 contracts in the 12 months to Sep 2026 and essentially flat rents since 2025. realsmart likewise shows a median of $4,000 and a 3.2% estimated yield. At the $1.52M ask that is ~3.2% gross / ~1.9% net, or ~3.3% at the expected close. The engine's $5,273 district_bedroom figure (conf 0.55) is overstated. Rentable but carry-light, and yield predicts lower forward price growth anyway.",
+        "appreciation_assessment": "Resale-to-resale, the 1,250-1,370 sqft band went $742 psf (2021) -> $951 (2022) -> $1,018 (2023) -> $1,072 (2024) -> $1,127 (2025) -> $1,146 (2026 YTD, n=6). The +11%/yr run was the 2021-23 HDB-upgrader re-rating, and it has flattened to ~+2%. Expect something below the 4.2% OCR baseline the run used over a 5-7yr hold, since the lease crosses ~63-65 yrs at exit and the private neighbour Rivervale Crest is already slipping. Roughly ~2.5-3.5%/yr is a fair central case. No override set, because the evidence argues the baseline is generous, not that a specific rate is proven. The 5.4% realsmart annualized figure is backward-looking and flattered by the EC launch subsidy.",
+        "stack_notes": "The floor is not disclosed in the listing data (floor_level null) and no stack profile exists. The blocks run mostly to 15 storeys: only 6 of 197 prints are in the 16-20 band. Floor sets the price inside this line. The 1,302 sqft prints split cleanly, with 01-05 at $1,097-1,124 psf (2025-26) and 11-15 at $1,190 psf. The ask of $1,167 psf prices it as a mid-to-high floor. Reviews mention units facing Punggol Park as the quiet side. Verify the floor and facing before any offer. A low-floor unit is worth ~$1.43-1.46M at most.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": null,
+        "appreciation_rate_source": null,
+        "realscore": 3.9,
+        "realsmart_pct_profitable": 81.8,
+        "realsmart_annual_return_pct": 5.4,
+        "max_buy_price": 1400000
+      },
+      "source": {
+        "run_dir": "output/run_137_500290124",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-the-rivervale-500290124",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
