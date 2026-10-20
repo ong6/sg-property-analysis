@@ -437,6 +437,96 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-flo-residence-500188441",
         "review_file": "raw_analysis.json"
       }
+    },
+    {
+      "evaluated_at": "2026-10-20",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "A 1,313 sqft '3BR' (3 baths) at FLO Residence (Punggol, D19 OCR, 99yr from Dec-2011, 530 units) asking $1,919,191 / $1,462 psf. The size sits squarely in the project's 4BR family. URA rental filings band 4BRs at 1,250-1,350 sqft (30 contracts), and the 3BR band tops out at 1,150. No 1,313 sqft (122 sqm) strata size has ever resold here; the nearest formats are 1,227 sqft (114 sqm) and 1,345 sqft (125 sqm). Against those prints the ask is at fair value or slightly over it. The latest 1,345 sqft print is $1.90M (Oct-26, fl 11-15, $1,412 psf), with $1.908M in Sep-25 (fl 06-10). The latest 1,227 sqft print is $1.80M (Jul-26, $1,467 psf). Interpolated to 1,313 sqft, fair is about $1.86-1.88M, so the ask is roughly 2-3% over it. The model's expected close of $1.884M lands on fair, not under it. The same-size 3BR/3-bath unit is also on 99.co at $1,888,118 through another agent, which anchors the real opening. The project's downside record is deep (REALSCORE 3.8, 98.2% of 275 resale pairs profitable). But the carry is thin (~2.6-3.0% gross), floor and facing are undisclosed, and the unit type is ambiguous. That makes this an at-market Neutral with no margin of safety.",
+      "rating_rationale": "The unit is fairly priced, not cheap, so it is Neutral at the ask. At $1,919,191 the ask is about 1% above the two latest prints for the LARGER 1,345 sqft 4BR ($1.90M Oct-26, $1.908M Sep-25). It is 2-3% above an interpolated fair value of $1.86-1.88M for 1,313 sqft. The expected close ($1.884M, -1.8%) only brings it back to fair. The 769 score overstates the case. The +4.62 MRT credit is really Coral Edge LRT, 360m away; the nearest MRT, Punggol NEL, is about 1.9km. Correcting that is a ~13-point MMR swing, taking score_1000 to roughly 670. The +11 appreciation component rests on a trailing 7.7% CAGR, a de-weighted signal that is decelerating (momentum -0.71). The algo's own psf_value is negative (-1.63). relative_value's -5.8% is the D19 geography artifact (Serangoon/Kovan in the median), not Punggol value. The genuine positives are OCR region, a deep downside record on 275 resale pairs, a 10-year age inside the return plateau, and 86 years of lease. They make this a safe hold at fair value, not a Buy. It becomes a Buy at or below ~$1.78M (~$1,355 psf). That is 7% under the ask, beyond a typical negotiation, and still above the 2024-25 1,345 sqft prints at $1,308-1,356 psf once indexed.",
+      "red_flags": [
+        "Ask is above the latest prints of a BIGGER unit. The 1,345 sqft (125 sqm) 4BR printed $1,900,000 in Oct-26 (fl 11-15, $1,412 psf) and $1,908,000 in Sep-25 (fl 06-10, $1,418 psf). This 1,313 sqft unit asks $1,919,191, about 1% more for 2.4% less space.",
+        "Interpolated fair value for 1,313 sqft is about $1.86-1.88M. The 1,227 sqft type printed $1.80M / $1,467 psf in Jul-26, and the 1,345 sqft type $1.90M / $1,412 psf in Oct-26. The ask is ~2-3% over that, and the expected close ($1,884,000) only reaches fair. There is no margin of safety.",
+        "Unit type is ambiguous. The listing says 3BR with 3 baths, but 1,313 sqft is outside the 3BR rental band (950-1,150 sqft, 224 contracts; bed_bands 'oversize') and inside the 4BR band (1,250-1,350, 30 contracts). No 122 sqm strata size appears in any FLO resale since 2021. It is either a 4BR marketed as 3BR (converted or mis-labelled) or a quoted sqft that differs from the strata area. Verify the strata area and layout before paying a 4BR price. If it is a converted 4BR, the exit pool is narrower.",
+        "The same size is listed at a lower ask elsewhere. A 99.co listing (agent Charlotte Ang) offers a 1,313 sqft, 3-bed / 3-bath FLO unit at $1,888,118 ($1,438 psf). It is likely the same unit or an identical stack, so $1,919,191 is the high end of the seller's own marketing. The odd $1,919,191 'lucky number' ask is a marketing price, not a reservation price.",
+        "MRT credit is wrong in the scored record. nearest_mrt_distance_m=360 is PE3 Coral Edge LRT, as the DB's mrt_info says verbatim; the nearest MRT, Punggol NEL, is about 1.9km. MMR mrt +4.62 should be about -8.7, so score_1000 falls from 769 to roughly 670.",
+        "Thin carry. The DB's $4,200/mo is the project's 3BR rent (ura_project_bed). A 1,313 sqft 4BR-format unit should let at roughly $4,600-5,000; realsmart's latest 12 contracts top out at $5,500 and median $4,250. That gives about 2.6-3.1% gross and ~1.6-2.0% net, with rents flat since 2023.",
+        "Trailing appreciation is de-weighted and decelerating. The 7.67% 5yr CAGR behind the +11 appreciation component is the 2021-26 Punggol repricing off a ~$1,000 psf base (momentum -0.714). Like-for-like, the 1,345 sqft type's best print is now flat for a year: $1,418 psf Sep-25, then $1,412 psf Oct-26.",
+        "Floor and facing are undisclosed, and there is no stack profile (not_researched). Floor moves price materially in the large-unit cohort: 1,345 sqft printed $1,249 psf (fl 01-05), $1,301-1,418 psf (fl 06-10) and $1,289-1,356 psf (fl 16-20). Resident reviews on EdgeProp report severe traffic noise, so facing is a material, unverified risk.",
+        "Heavy competing supply. Other active FLO listings include a 1,346 sqft unit at $1.999M (EdgeProp), a 1,183 sqft unit at $1.60M and a 1,151 sqft unit at $1.59M. The buyer has alternatives in the same estate."
+      ],
+      "catalysts": [
+        "Deep downside record at the project level: REALSCORE 3.8/5 and 98.2% profitable across 275 matched resale pairs (270 profitable vs 5 unprofitable). Average holding is 7.5 years and average annualized return 5.5%, across 796 total transactions. That is far past the 150-pair trust threshold. It is backward-looking: prior cohorts entered well, but it does not make this ask cheap.",
+        "OCR / D19 is the strongest forward region in the backtest (realized forward OCR +3.7%/yr, RCR +3.1%, CCR +1.9%). Buyer pool is very_deep, and FLO's buyer base is 66% HDB upgraders. A sub-$2M large unit in Punggol has a broad exit market.",
+        "The 1,345 sqft 4BR is a reasonably liquid large format: 15 resale prints since 2021, most recently Oct-26. That gives a real comp set for the 4BR family, unlike the 1,227 sqft type.",
+        "Age 10 sits inside the 7-30yr forward-return plateau, and 86 years of lease remain. There is no age or lease-decay drag over a 5-7yr hold.",
+        "The negotiation path is visible. The strong close is $1,835,000 (-4.4%), and the 99.co ask for the same size is $1,888,118. A price near $1.78-1.80M would put this at the 1,227 sqft type's July print in absolute dollars, which is real value per sqft.",
+        "Punggol Digital District and the schools nearby (Greendale Primary, Mee Toh, Horizon Primary) support family-tenant demand. This is narrative only: future infrastructure has no measured forward power."
+      ],
+      "as_of": {
+        "price": 1919191,
+        "psf": 1461.68,
+        "beds": 3,
+        "sqft": 1313.0
+      },
+      "key_facts": {
+        "appreciation_pct": 7.67,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 2.63,
+        "nearest_mrt": null,
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 86,
+        "negotiation": {
+          "ask_vs_own_prints_pct": 3.5,
+          "expected_discount_pct": 1.8,
+          "expected_close_price": 1884000,
+          "strong_discount_pct": 4.4,
+          "strong_close_price": 1835000,
+          "basis": "80 sales whose ask sat +2% to +5% vs own prints",
+          "calibration": "610 matched sales, 2026-06 to 2026-09, built 2026-10-06",
+          "expected_discount_psf": 27,
+          "strong_discount_psf": 64
+        }
+      },
+      "agent_evaluation": {
+        "summary": "A 1,313 sqft '3BR' (3 baths) at FLO Residence (Punggol, D19 OCR, 99yr from Dec-2011, 530 units) asking $1,919,191 / $1,462 psf. The size sits squarely in the project's 4BR family. URA rental filings band 4BRs at 1,250-1,350 sqft (30 contracts), and the 3BR band tops out at 1,150. No 1,313 sqft (122 sqm) strata size has ever resold here; the nearest formats are 1,227 sqft (114 sqm) and 1,345 sqft (125 sqm). Against those prints the ask is at fair value or slightly over it. The latest 1,345 sqft print is $1.90M (Oct-26, fl 11-15, $1,412 psf), with $1.908M in Sep-25 (fl 06-10). The latest 1,227 sqft print is $1.80M (Jul-26, $1,467 psf). Interpolated to 1,313 sqft, fair is about $1.86-1.88M, so the ask is roughly 2-3% over it. The model's expected close of $1.884M lands on fair, not under it. The same-size 3BR/3-bath unit is also on 99.co at $1,888,118 through another agent, which anchors the real opening. The project's downside record is deep (REALSCORE 3.8, 98.2% of 275 resale pairs profitable). But the carry is thin (~2.6-3.0% gross), floor and facing are undisclosed, and the unit type is ambiguous. That makes this an at-market Neutral with no margin of safety.",
+        "rating": "Neutral",
+        "confidence": "medium",
+        "rating_rationale": "The unit is fairly priced, not cheap, so it is Neutral at the ask. At $1,919,191 the ask is about 1% above the two latest prints for the LARGER 1,345 sqft 4BR ($1.90M Oct-26, $1.908M Sep-25). It is 2-3% above an interpolated fair value of $1.86-1.88M for 1,313 sqft. The expected close ($1.884M, -1.8%) only brings it back to fair. The 769 score overstates the case. The +4.62 MRT credit is really Coral Edge LRT, 360m away; the nearest MRT, Punggol NEL, is about 1.9km. Correcting that is a ~13-point MMR swing, taking score_1000 to roughly 670. The +11 appreciation component rests on a trailing 7.7% CAGR, a de-weighted signal that is decelerating (momentum -0.71). The algo's own psf_value is negative (-1.63). relative_value's -5.8% is the D19 geography artifact (Serangoon/Kovan in the median), not Punggol value. The genuine positives are OCR region, a deep downside record on 275 resale pairs, a 10-year age inside the return plateau, and 86 years of lease. They make this a safe hold at fair value, not a Buy. It becomes a Buy at or below ~$1.78M (~$1,355 psf). That is 7% under the ask, beyond a typical negotiation, and still above the 2024-25 1,345 sqft prints at $1,308-1,356 psf once indexed.",
+        "red_flags": [
+          "Ask is above the latest prints of a BIGGER unit. The 1,345 sqft (125 sqm) 4BR printed $1,900,000 in Oct-26 (fl 11-15, $1,412 psf) and $1,908,000 in Sep-25 (fl 06-10, $1,418 psf). This 1,313 sqft unit asks $1,919,191, about 1% more for 2.4% less space.",
+          "Interpolated fair value for 1,313 sqft is about $1.86-1.88M. The 1,227 sqft type printed $1.80M / $1,467 psf in Jul-26, and the 1,345 sqft type $1.90M / $1,412 psf in Oct-26. The ask is ~2-3% over that, and the expected close ($1,884,000) only reaches fair. There is no margin of safety.",
+          "Unit type is ambiguous. The listing says 3BR with 3 baths, but 1,313 sqft is outside the 3BR rental band (950-1,150 sqft, 224 contracts; bed_bands 'oversize') and inside the 4BR band (1,250-1,350, 30 contracts). No 122 sqm strata size appears in any FLO resale since 2021. It is either a 4BR marketed as 3BR (converted or mis-labelled) or a quoted sqft that differs from the strata area. Verify the strata area and layout before paying a 4BR price. If it is a converted 4BR, the exit pool is narrower.",
+          "The same size is listed at a lower ask elsewhere. A 99.co listing (agent Charlotte Ang) offers a 1,313 sqft, 3-bed / 3-bath FLO unit at $1,888,118 ($1,438 psf). It is likely the same unit or an identical stack, so $1,919,191 is the high end of the seller's own marketing. The odd $1,919,191 'lucky number' ask is a marketing price, not a reservation price.",
+          "MRT credit is wrong in the scored record. nearest_mrt_distance_m=360 is PE3 Coral Edge LRT, as the DB's mrt_info says verbatim; the nearest MRT, Punggol NEL, is about 1.9km. MMR mrt +4.62 should be about -8.7, so score_1000 falls from 769 to roughly 670.",
+          "Thin carry. The DB's $4,200/mo is the project's 3BR rent (ura_project_bed). A 1,313 sqft 4BR-format unit should let at roughly $4,600-5,000; realsmart's latest 12 contracts top out at $5,500 and median $4,250. That gives about 2.6-3.1% gross and ~1.6-2.0% net, with rents flat since 2023.",
+          "Trailing appreciation is de-weighted and decelerating. The 7.67% 5yr CAGR behind the +11 appreciation component is the 2021-26 Punggol repricing off a ~$1,000 psf base (momentum -0.714). Like-for-like, the 1,345 sqft type's best print is now flat for a year: $1,418 psf Sep-25, then $1,412 psf Oct-26.",
+          "Floor and facing are undisclosed, and there is no stack profile (not_researched). Floor moves price materially in the large-unit cohort: 1,345 sqft printed $1,249 psf (fl 01-05), $1,301-1,418 psf (fl 06-10) and $1,289-1,356 psf (fl 16-20). Resident reviews on EdgeProp report severe traffic noise, so facing is a material, unverified risk.",
+          "Heavy competing supply. Other active FLO listings include a 1,346 sqft unit at $1.999M (EdgeProp), a 1,183 sqft unit at $1.60M and a 1,151 sqft unit at $1.59M. The buyer has alternatives in the same estate."
+        ],
+        "catalysts": [
+          "Deep downside record at the project level: REALSCORE 3.8/5 and 98.2% profitable across 275 matched resale pairs (270 profitable vs 5 unprofitable). Average holding is 7.5 years and average annualized return 5.5%, across 796 total transactions. That is far past the 150-pair trust threshold. It is backward-looking: prior cohorts entered well, but it does not make this ask cheap.",
+          "OCR / D19 is the strongest forward region in the backtest (realized forward OCR +3.7%/yr, RCR +3.1%, CCR +1.9%). Buyer pool is very_deep, and FLO's buyer base is 66% HDB upgraders. A sub-$2M large unit in Punggol has a broad exit market.",
+          "The 1,345 sqft 4BR is a reasonably liquid large format: 15 resale prints since 2021, most recently Oct-26. That gives a real comp set for the 4BR family, unlike the 1,227 sqft type.",
+          "Age 10 sits inside the 7-30yr forward-return plateau, and 86 years of lease remain. There is no age or lease-decay drag over a 5-7yr hold.",
+          "The negotiation path is visible. The strong close is $1,835,000 (-4.4%), and the 99.co ask for the same size is $1,888,118. A price near $1.78-1.80M would put this at the 1,227 sqft type's July print in absolute dollars, which is real value per sqft.",
+          "Punggol Digital District and the schools nearby (Greendale Primary, Mee Toh, Horizon Primary) support family-tenant demand. This is narrative only: future infrastructure has no measured forward power."
+        ],
+        "rental_assessment": "The DB's $4,200/mo (ura_project_bed, 53 contracts, conf 0.95) is the 3BR rent and understates a 1,313 sqft 4BR-format unit. A 1,345 sqft 4BR was advertised at about $5,500, and realsmart's latest contracts range $3,500-5,500 with a $4,250 median. A realistic $4,600-5,000 gives 2.9-3.1% gross and ~1.8-2.0% net at the ask. That is carry only, and negative on leverage at current mortgage rates.",
+        "appreciation_assessment": "The trailing 7.67% 5yr CAGR (126 URA prints) is the one-off 2021-26 Punggol repricing and is decelerating (momentum -0.714). Same-format 1,345 sqft prints are flat year-on-year ($1,418 psf Sep-25, $1,412 psf Oct-26). Forward, use the OCR region baseline of ~3-4%/yr, not the trailing figure. No override applied.",
+        "stack_notes": "There is no FLO Residence profile (not_researched), and floor and facing are undisclosed. Block 5 (5 Punggol Field Walk) is the PG default address and is not evidence of the actual block. 1,313 sqft is not a recorded strata size, so ask the agent for the strata area, layout (4BR vs converted 3BR) and floor before an offer. A low floor would cut fair value by ~5-8%; the 1,345 sqft type printed $1,249 psf at fl 01-05.",
+        "appreciation_rate_override_pct": null,
+        "appreciation_rate_source": null,
+        "realscore": 3.8,
+        "realsmart_pct_profitable": 98.2,
+        "realsmart_annual_return_pct": 5.5,
+        "max_buy_price": 1780000
+      },
+      "source": {
+        "run_dir": "output/run_132_25564563",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-flo-residence-25564563",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
