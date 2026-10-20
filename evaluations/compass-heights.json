@@ -266,6 +266,96 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-compass-heights-500212275",
         "review_file": "raw_analysis.json"
       }
+    },
+    {
+      "evaluated_at": "2026-10-20",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "1,550 sqft 4BR (3 bath), 'High Floor', partially furnished, at Compass Heights (Frasers, 536 units, TOP 2002, 99-LH from 30/04/2000, ~73.5 yrs left), asking $2,300,000 / $1,484 psf. The location is the project's whole case: sheltered link to Compass One, Sengkang MRT/LRT and the bus interchange, OCR/D19. The price is the problem. The same 1,550 sqft layout has printed 5 times: $1,077 (May-23, fl 01-05), $1,342 (Mar-25, 11-15), $1,329 (Sep-25, 06-10), $1,274 (Dec-25, 01-05) and $1,361 (Apr-26, 06-10, $2,108,888, the record). Trend-adjusted to today plus a high-floor premium, fair is ~$1,400-1,420 psf, or $2.17-2.20M. The ask is +9% over the best print and would beat the record quantum by ~$190k. The expected close ($2.20M, -4.4%) lands at the top of fair, with no cushion.",
+      "rating_rationale": "Neutral at $2.30M. This is a fundamentally sound, liquid project in the strongest region, but the ask is ~9% over its own layout's prints. Compass Heights earns its place on location: about 100-240m to the Sengkang MRT/LRT interchange with sheltered access to Compass One, 536 units, 80 URA prints in 5 years. Its exit record is deep: REALSCORE 3.4, 85.9% of 620 matched resale pairs profitable, avg annualized 4.4%, 58% HDB-upgrader buyers. The 2000 lease is not stalling either: the 1,250-1,550 sqft formats rose ~+15% from 2023 to 2025-26, in line with the OCR 1999-2001 lease cohort (+13.5%). Against the prints, though, $1,484 psf is +9% over the layout's record ($1,361, Apr-26) and the quantum would be a new high by ~$190k. Trend-adjusting the last four 1,550 sqft prints (median ~$1,335) by ~6 months and adding ~2-3% for a high floor gives ~$1,400-1,420 psf, i.e. $2.17-2.20M. The model's expected close ($2.20M) and strong close ($2.15M) are both at or just under that fair value, so even a good negotiation buys at market rather than below it. Carry is thin (URA 4BR $5,300/mo on only 3 contracts = 2.8% gross / 1.5% net). The lease leaves ~66.5 yrs at a 7-yr exit, close enough to the 60-yr CPF/loan line that the next buyer will price it. The 705 score leans on an 8.1-point appreciation term from a 6.71% trailing CAGR, which has no forward power, and its psf_value term is negative (-4.0). A Buy needs the price at or below the layout's record print: max $2.10M (~$1,355 psf).",
+      "red_flags": [
+        "Ask is +9% over the same-layout record: $1,484 psf vs 1,550 sqft prints of $1,361 (Apr-26, fl 06-10), $1,274 (Dec-25, 01-05), $1,329 (Sep-25, 06-10), $1,342 (Mar-25, 11-15). psf_premium_vs_ura_median_pct +8.8% on psf_cohort_txns=5",
+        "Quantum $2.30M would set a new record for the 1,550 sqft layout by ~$190k (high $2,108,888, Apr-26). Only one large unit ever printed higher: a 2,347 sqft penthouse at $2.50M (Aug-25)",
+        "Negotiation gives no cushion: expected close $2.20M (-4.4%) and strong close $2.15M (-6.5%) land at or below a trend- and floor-adjusted fair of ~$2.17-2.20M, not under it",
+        "Thin format: only 5 prints of this layout since 2021 (4 in the last 19 months). The project's liquidity sits in the 1,250-1,324 sqft 3BR, where 3BR asks also run ~5-8% over prints ($1,344-1,440 psf ask vs $1,283-1,337 printed)",
+        "99-LH from 30/04/2000: ~73.5 yrs left now, ~68.5 at a 5-yr exit and ~66.5 at a 7-yr exit. Not stalling yet (formats +~15% from 2023 to 2025/26), but the next buyer will price the approaching 60-yr CPF/loan line",
+        "Weak carry: URA 4BR rent $5,300/mo on only 3 contracts (12mo) = 2.77% gross / 1.49% net. Yield counts as carry only",
+        "score_1000 705 is propped by trailing CAGR: appreciation contributes +8.1 MMR from a 6.71%/yr 5-yr CAGR (forward power ~0), and psf_value is negative (-4.0). Age-adjusted the unit is +0.9% vs D19 1,400-1,800 sqft peers: fairly priced for its district, not cheap",
+        "Floor is the portal's 'High Floor' bucket, not a registry figure. URA prints for the project top out in the 11-15 band, so this is likely 11-15; a 06-10 reality would cut fair to ~$2.12-2.15M. Stack and facing not researched (no profile)",
+        "realsmart: 88 of 620 matched resale pairs (14.1%) exited at a loss, a higher loss rate than younger OCR peers, mostly from the pre-2010 cycle; REALSCORE 3.4 is middling"
+      ],
+      "catalysts": [
+        "Transit and retail at the door: sheltered access to Compass One mall and the Sengkang MRT (NE16) / LRT / bus interchange, ~100-240m. MRT proximity is the project's real, durable edge (mrt +6.9 MMR)",
+        "OCR / D19, the region with the strongest realized forward drift in the backtest (OCR +3.7%/yr vs CCR +1.9%). URA confirms 'Outside Central Region'",
+        "Deep exit record: 1,156 lifetime transactions, 85.9% of 620 matched resale pairs profitable, avg holding 7.9 yrs, 58% HDB-upgrader buyers, an owner-occupier floor in an HDB-dense town",
+        "Prints are still rising: the 1,324 sqft layout printed $1,337 psf on a 01-05 floor in Jul-26 (vs $1,283 on 11-15 in Aug-25), and the 1,550 sqft layout set its record in Apr-26",
+        "Large unit (1,550 sqft, 4BR + 3 baths) with bed label confirmed: bed_bands 'ok', 16 URA rental contracts in the 1,550-2,350 sqft 4BR band",
+        "Brand-new listing (first seen 2026-10-20): no price history yet, so there is room for the seller to move toward the prints"
+      ],
+      "as_of": {
+        "price": 2300000,
+        "psf": 1483.87,
+        "beds": 4,
+        "sqft": 1550.0
+      },
+      "key_facts": {
+        "appreciation_pct": 6.71,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 2.77,
+        "nearest_mrt": "Sengkang",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 73,
+        "negotiation": {
+          "ask_vs_own_prints_pct": 8.8,
+          "expected_discount_pct": 4.4,
+          "expected_close_price": 2200000,
+          "strong_discount_pct": 6.5,
+          "strong_close_price": 2150000,
+          "basis": "80 sales whose ask sat +7% to +10% vs own prints",
+          "calibration": "610 matched sales, 2026-06 to 2026-09, built 2026-10-06",
+          "expected_discount_psf": 65,
+          "strong_discount_psf": 97
+        }
+      },
+      "agent_evaluation": {
+        "summary": "1,550 sqft 4BR (3 bath), 'High Floor', partially furnished, at Compass Heights (Frasers, 536 units, TOP 2002, 99-LH from 30/04/2000, ~73.5 yrs left), asking $2,300,000 / $1,484 psf. The location is the project's whole case: sheltered link to Compass One, Sengkang MRT/LRT and the bus interchange, OCR/D19. The price is the problem. The same 1,550 sqft layout has printed 5 times: $1,077 (May-23, fl 01-05), $1,342 (Mar-25, 11-15), $1,329 (Sep-25, 06-10), $1,274 (Dec-25, 01-05) and $1,361 (Apr-26, 06-10, $2,108,888, the record). Trend-adjusted to today plus a high-floor premium, fair is ~$1,400-1,420 psf, or $2.17-2.20M. The ask is +9% over the best print and would beat the record quantum by ~$190k. The expected close ($2.20M, -4.4%) lands at the top of fair, with no cushion.",
+        "rating": "Neutral",
+        "rating_rationale": "Neutral at $2.30M. This is a fundamentally sound, liquid project in the strongest region, but the ask is ~9% over its own layout's prints. Compass Heights earns its place on location: about 100-240m to the Sengkang MRT/LRT interchange with sheltered access to Compass One, 536 units, 80 URA prints in 5 years. Its exit record is deep: REALSCORE 3.4, 85.9% of 620 matched resale pairs profitable, avg annualized 4.4%, 58% HDB-upgrader buyers. The 2000 lease is not stalling either: the 1,250-1,550 sqft formats rose ~+15% from 2023 to 2025-26, in line with the OCR 1999-2001 lease cohort (+13.5%). Against the prints, though, $1,484 psf is +9% over the layout's record ($1,361, Apr-26) and the quantum would be a new high by ~$190k. Trend-adjusting the last four 1,550 sqft prints (median ~$1,335) by ~6 months and adding ~2-3% for a high floor gives ~$1,400-1,420 psf, i.e. $2.17-2.20M. The model's expected close ($2.20M) and strong close ($2.15M) are both at or just under that fair value, so even a good negotiation buys at market rather than below it. Carry is thin (URA 4BR $5,300/mo on only 3 contracts = 2.8% gross / 1.5% net). The lease leaves ~66.5 yrs at a 7-yr exit, close enough to the 60-yr CPF/loan line that the next buyer will price it. The 705 score leans on an 8.1-point appreciation term from a 6.71% trailing CAGR, which has no forward power, and its psf_value term is negative (-4.0). A Buy needs the price at or below the layout's record print: max $2.10M (~$1,355 psf).",
+        "red_flags": [
+          "Ask is +9% over the same-layout record: $1,484 psf vs 1,550 sqft prints of $1,361 (Apr-26, fl 06-10), $1,274 (Dec-25, 01-05), $1,329 (Sep-25, 06-10), $1,342 (Mar-25, 11-15). psf_premium_vs_ura_median_pct +8.8% on psf_cohort_txns=5",
+          "Quantum $2.30M would set a new record for the 1,550 sqft layout by ~$190k (high $2,108,888, Apr-26). Only one large unit ever printed higher: a 2,347 sqft penthouse at $2.50M (Aug-25)",
+          "Negotiation gives no cushion: expected close $2.20M (-4.4%) and strong close $2.15M (-6.5%) land at or below a trend- and floor-adjusted fair of ~$2.17-2.20M, not under it",
+          "Thin format: only 5 prints of this layout since 2021 (4 in the last 19 months). The project's liquidity sits in the 1,250-1,324 sqft 3BR, where 3BR asks also run ~5-8% over prints ($1,344-1,440 psf ask vs $1,283-1,337 printed)",
+          "99-LH from 30/04/2000: ~73.5 yrs left now, ~68.5 at a 5-yr exit and ~66.5 at a 7-yr exit. Not stalling yet (formats +~15% from 2023 to 2025/26), but the next buyer will price the approaching 60-yr CPF/loan line",
+          "Weak carry: URA 4BR rent $5,300/mo on only 3 contracts (12mo) = 2.77% gross / 1.49% net. Yield counts as carry only",
+          "score_1000 705 is propped by trailing CAGR: appreciation contributes +8.1 MMR from a 6.71%/yr 5-yr CAGR (forward power ~0), and psf_value is negative (-4.0). Age-adjusted the unit is +0.9% vs D19 1,400-1,800 sqft peers: fairly priced for its district, not cheap",
+          "Floor is the portal's 'High Floor' bucket, not a registry figure. URA prints for the project top out in the 11-15 band, so this is likely 11-15; a 06-10 reality would cut fair to ~$2.12-2.15M. Stack and facing not researched (no profile)",
+          "realsmart: 88 of 620 matched resale pairs (14.1%) exited at a loss, a higher loss rate than younger OCR peers, mostly from the pre-2010 cycle; REALSCORE 3.4 is middling"
+        ],
+        "catalysts": [
+          "Transit and retail at the door: sheltered access to Compass One mall and the Sengkang MRT (NE16) / LRT / bus interchange, ~100-240m. MRT proximity is the project's real, durable edge (mrt +6.9 MMR)",
+          "OCR / D19, the region with the strongest realized forward drift in the backtest (OCR +3.7%/yr vs CCR +1.9%). URA confirms 'Outside Central Region'",
+          "Deep exit record: 1,156 lifetime transactions, 85.9% of 620 matched resale pairs profitable, avg holding 7.9 yrs, 58% HDB-upgrader buyers, an owner-occupier floor in an HDB-dense town",
+          "Prints are still rising: the 1,324 sqft layout printed $1,337 psf on a 01-05 floor in Jul-26 (vs $1,283 on 11-15 in Aug-25), and the 1,550 sqft layout set its record in Apr-26",
+          "Large unit (1,550 sqft, 4BR + 3 baths) with bed label confirmed: bed_bands 'ok', 16 URA rental contracts in the 1,550-2,350 sqft 4BR band",
+          "Brand-new listing (first seen 2026-10-20): no price history yet, so there is room for the seller to move toward the prints"
+        ],
+        "rental_assessment": "URA project 4BR rent $5,300/mo on only 3 contracts in 12 months (confidence 0.62). realsmart quotes a project median of $3,600 across all sizes (range $3,000-4,550) and an est. yield of 3.5%, but that is weighted to smaller units. A realistic 1,550 sqft 4BR rent is ~$5,000-5,500/mo, or 2.6-2.9% gross / ~1.5% net at $2.30M. That is carry only, typical for a large OCR family unit, and gives no support to the ask.",
+        "appreciation_assessment": "The 6.71%/yr URA 5-yr CAGR (80 txns) is a 2021-base bull-run read with ~0 forward power, so I don't use it. Forward expectation is the OCR baseline (~3-4%/yr), slightly dragged as the lease approaches ~66 yrs at exit. On the evidence of the post-2023 path (~+15% for the 1,250-1,550 sqft formats, in line with the 1999-2001 lease cohort), the 2000 lease has not stalled. The return here is decided at entry: buying at ~$2.10M (the record print) keeps the 5-7yr hold at market. Buying at $2.30M pre-spends ~2 years of baseline growth.",
+        "stack_notes": "No profile. The listing serves only 'High Floor' (likely the 11-15 band, the project's highest in URA prints). Facing and stack are unknown. /research-development was skipped in this unattended run: the verdict hinges on price vs the layout's own prints, not stack. Confirm the floor and facing (pool vs Sengkang Square / MRT noise) from the floor plan before any offer.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": null,
+        "appreciation_rate_source": null,
+        "realscore": 3.4,
+        "realsmart_pct_profitable": 85.9,
+        "realsmart_annual_return_pct": 4.4,
+        "max_buy_price": 2100000
+      },
+      "source": {
+        "run_dir": "output/run_138_500286690",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-compass-heights-500286690",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
