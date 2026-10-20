@@ -110,6 +110,88 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-kingsford-waterbay-60133845",
         "review_file": "top200_reviewed.json"
       }
+    },
+    {
+      "evaluated_at": "2026-10-20",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "A compact 893 sqft 3BR (2 bath) at Kingsford Waterbay (TOP 2018, 99yr, OCR D19) asking $1.25M / $1,400 psf. The ask sits ~2-3% under the stack-size's own 24-month prints (median $1.288M / $1,450 psf, n=13) and the expected close (~$1.231M) lands at the low edge of them. That is fair pricing, not value: the project's 'cheap vs D19 peers' gap (-11.8% age-adjusted) is a persistent location level that has widened, not closed, and 3BR prints have been flat since 2025.",
+      "rating_rationale": "Neutral at the ask. (1) Price vs own prints: 883-893 sqft 3BRs printed $1.235M-$1.31M over 24mo (median $1.288M, $1,450 psf; last 12mo median $1.27M). Expected close $1.231M (~$1,378 psf) is ~3-4% under the 24mo median but only in line with the most recent low/mid-floor prints ($1.235M Oct-26 L01-05, $1.248M Jun-26 L06-10); floor is unknown, so the 'discount' may just be the floor. (2) The algo's value credit (age_value +9.1, psf_value) comes from -11.8% vs age-adjusted D19 peers — but this is a persistent sub-market level (Upper Serangoon View, 1.15km to Kangkar LRT, no MRT), and the project's PSF CAGR (~2.6%/yr 2022-26) has trailed the district (~4.2%), so the gap is widening, not mean-reverting. Project PSF has plateaued since 2024 ($1,452 -> $1,467) and 3BR-band median since 2025 ($1,438 -> $1,435); momentum -0.35. (3) Exit: 1,165 units and ~20 competing 3BR listings in the live book at $1.20-1.35M (incl. one ~850 sqft at $1.20M) — the next seller faces the same queue, and the exit_demand lens ranks this in the bottom 15%. (4) Downside is well covered: REALSCORE 3.4 / 91.3% of 462 resale pairs profitable, but only ~2.3%/yr average — owners rarely lose, rarely do well. Gross yield 3.65% on 37 project-bed rental contracts is solid carry. OCR region is the right bucket. Net: a safe, liquid-ish, fairly priced unit with no edge; a Buy needs a price clearly below the low-floor prints (~$1.19M, ~$1,333 psf), which is past even a strong negotiation ($1.202M).",
+      "red_flags": [
+        "Persistent sub-market discount: the -11.8% gap to age-adjusted D19 peers has widened since 2022 (project ~2.6%/yr vs district ~4.2%) — location level, not dislocation",
+        "Flat prices: project PSF plateaued 2024-26; 3BR band median $1,438 (2025) -> $1,435 (2026); momentum -0.35",
+        "Deep in-project competition: 1,165 units, ~20 active 3BR asks at $1.20-1.35M in the DB; exit_demand lens bottom ~15%",
+        "Transit: nearest rail is Kangkar LRT 1.15km (14 min walk) — no MRT today; MMR mrt component already negative",
+        "Floor/stack unknown (not in listing; no profile) — the ask is only fair if mid-floor or better",
+        "Developer reputation (Kingsford) cited in prior evals: 2017 BCA stop-work order at this project, resident defect complaints — largely priced in after 8 years but worth a defect inspection",
+        "price_history chains across the unit_group (relisted_from 500234844) — the $1.35M->$1.25M 'drop' is not one seller's cut"
+      ],
+      "catalysts": [
+        "Cross Island Line Defu station ~724m (CRL Phase 1, ~2030) — would give the project its first MRT within walking range; narrative, no measured forward power",
+        "Punggol Digital District / NE employment growth supports the tenant pool",
+        "OCR region carries the strongest realized forward return in the backtest (+3.7%/yr)",
+        "Compact 3BR at ~$1.25M quantum is the deepest HDB-upgrader price point in the area"
+      ],
+      "as_of": {
+        "price": 1249999,
+        "psf": 1399.77,
+        "beds": 3,
+        "sqft": 893.0
+      },
+      "key_facts": {
+        "appreciation_pct": 2.81,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 3.65,
+        "nearest_mrt": null,
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 88,
+        "negotiation": {
+          "ask_vs_own_prints_pct": -2.5,
+          "expected_discount_pct": 1.6,
+          "expected_close_price": 1231000,
+          "strong_discount_pct": 3.9,
+          "strong_close_price": 1202000,
+          "basis": "80 sales whose ask sat -6% to +1% vs own prints",
+          "calibration": "610 matched sales, 2026-06 to 2026-09, built 2026-10-06",
+          "expected_discount_psf": 22,
+          "strong_discount_psf": 54
+        }
+      },
+      "agent_evaluation": {
+        "summary": "A compact 893 sqft 3BR (2 bath) at Kingsford Waterbay (TOP 2018, 99yr, OCR D19) asking $1.25M / $1,400 psf. The ask sits ~2-3% under the stack-size's own 24-month prints (median $1.288M / $1,450 psf, n=13) and the expected close (~$1.231M) lands at the low edge of them. That is fair pricing, not value: the project's 'cheap vs D19 peers' gap (-11.8% age-adjusted) is a persistent location level that has widened, not closed, and 3BR prints have been flat since 2025.",
+        "rating": "Neutral",
+        "rating_rationale": "Neutral at the ask. (1) Price vs own prints: 883-893 sqft 3BRs printed $1.235M-$1.31M over 24mo (median $1.288M, $1,450 psf; last 12mo median $1.27M). Expected close $1.231M (~$1,378 psf) is ~3-4% under the 24mo median but only in line with the most recent low/mid-floor prints ($1.235M Oct-26 L01-05, $1.248M Jun-26 L06-10); floor is unknown, so the 'discount' may just be the floor. (2) The algo's value credit (age_value +9.1, psf_value) comes from -11.8% vs age-adjusted D19 peers — but this is a persistent sub-market level (Upper Serangoon View, 1.15km to Kangkar LRT, no MRT), and the project's PSF CAGR (~2.6%/yr 2022-26) has trailed the district (~4.2%), so the gap is widening, not mean-reverting. Project PSF has plateaued since 2024 ($1,452 -> $1,467) and 3BR-band median since 2025 ($1,438 -> $1,435); momentum -0.35. (3) Exit: 1,165 units and ~20 competing 3BR listings in the live book at $1.20-1.35M (incl. one ~850 sqft at $1.20M) — the next seller faces the same queue, and the exit_demand lens ranks this in the bottom 15%. (4) Downside is well covered: REALSCORE 3.4 / 91.3% of 462 resale pairs profitable, but only ~2.3%/yr average — owners rarely lose, rarely do well. Gross yield 3.65% on 37 project-bed rental contracts is solid carry. OCR region is the right bucket. Net: a safe, liquid-ish, fairly priced unit with no edge; a Buy needs a price clearly below the low-floor prints (~$1.19M, ~$1,333 psf), which is past even a strong negotiation ($1.202M).",
+        "red_flags": [
+          "Persistent sub-market discount: the -11.8% gap to age-adjusted D19 peers has widened since 2022 (project ~2.6%/yr vs district ~4.2%) — location level, not dislocation",
+          "Flat prices: project PSF plateaued 2024-26; 3BR band median $1,438 (2025) -> $1,435 (2026); momentum -0.35",
+          "Deep in-project competition: 1,165 units, ~20 active 3BR asks at $1.20-1.35M in the DB; exit_demand lens bottom ~15%",
+          "Transit: nearest rail is Kangkar LRT 1.15km (14 min walk) — no MRT today; MMR mrt component already negative",
+          "Floor/stack unknown (not in listing; no profile) — the ask is only fair if mid-floor or better",
+          "Developer reputation (Kingsford) cited in prior evals: 2017 BCA stop-work order at this project, resident defect complaints — largely priced in after 8 years but worth a defect inspection",
+          "price_history chains across the unit_group (relisted_from 500234844) — the $1.35M->$1.25M 'drop' is not one seller's cut"
+        ],
+        "catalysts": [
+          "Cross Island Line Defu station ~724m (CRL Phase 1, ~2030) — would give the project its first MRT within walking range; narrative, no measured forward power",
+          "Punggol Digital District / NE employment growth supports the tenant pool",
+          "OCR region carries the strongest realized forward return in the backtest (+3.7%/yr)",
+          "Compact 3BR at ~$1.25M quantum is the deepest HDB-upgrader price point in the area"
+        ],
+        "rental_assessment": "$3,800/mo from 37 URA project-bed contracts in 12 months (confidence 0.95) -> 3.65% gross / ~2.3% net. Credible and liquid rental market for compact 3BRs here; yield is carry, not an appreciation signal.",
+        "appreciation_assessment": "Resale-to-resale 3BR band rose ~$1,293 -> $1,435 psf 2021-26 (~2.1-2.8%/yr), with the gain front-loaded in 2022-24 and flat since. Keep the 2.81% data rate; no override. Expect low-single-digit appreciation tracking the OCR market, with the CRL Defu opening (~2030) a possible but unmeasured kicker near the end of a 5-7yr hold.",
+        "stack_notes": "Floor and stack not disclosed in the listing feed; no profile in profiles/. 893.41 sqft is one of the two standard compact-3BR formats (with 882.65). Own prints at this size show only a small floor gradient (L01-05 $1,399-1,459 psf; L06-15 $1,414-1,529 psf). Price the unknown floor as low-to-mid, i.e. ~$1,400-1,440 psf fair.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": null,
+        "appreciation_rate_source": null,
+        "realscore": 3.4,
+        "realsmart_pct_profitable": 91.3,
+        "realsmart_annual_return_pct": 2.3,
+        "max_buy_price": 1190000
+      },
+      "source": {
+        "run_dir": "output/run_131_500297140",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-kingsford-waterbay-500297140",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
