@@ -112,6 +112,90 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-sea-esta-500161290",
         "review_file": "top200_reviewed.json"
       }
+    },
+    {
+      "evaluated_at": "2026-10-20",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "A 1,184 sqft 2-bath 3BR at Sea Esta (Pasir Ris Link, D18 OCR, 99yr from 2012) with $1.55M / $1,309 psf on the card. That is ~7% under the project's 18-month 3BR median (~$1,406) and ~5-6% under its 2026 3BR prints ($1,398-1,480). But the floor isn't disclosed, the 2-bath 1,184 format has a single URA print ever (Nov-22, low floor, the cheapest relative print that year), and the EdgeProp copy of the same unit says 'asking ABOVE $1.55M'. It is fair-to-slightly-cheap on a project with an excellent exit record, not a clear value edge.",
+      "rating_rationale": "Neutral at the $1.55M card ask; it would be a Buy at ≤$1.50M ($1,267 psf). WHY NOT A BUY: (1) The headline discounts overstate the value. relative_value −12.3% vs the age-adjusted D18 median is mostly a sub-market LEVEL: the Pasir Ris Link cluster trades permanently below D18 (18mo 1,000-1,350 sqft resale medians: Sea Esta $1,406, Seastrand $1,381, Ripple Bay $1,408, against Coco Palms $1,634 / The Palette $1,548 on Pasir Ris Grove and Treasure $1,874). Against its own cluster, the ask is ~6-7% cheap. (2) The format discount explains part of that. This is a 2-bath 1,184 sqft 3BR (592 sqft/bath), not the 3-bath 1,119 sqft 3BR+utility that dominates the prints (13 of 94). Its only print, Nov-22 at L1-5 for $1,120 psf, was ~10% under a same-quarter 1,119 low-floor print ($1,251). The 1,206-1,227 2-bath peers print at $1,281-1,320 low floor and $1,398-1,480 high floor (2025-26). (3) The floor isn't disclosed (DB null; EdgeProp says only 'pool facing'), so I price it as low floor. Time-adjusted low-floor fair value for this format is ~$1,320-1,400 psf, so $1,309 sits at or just under fair. Mid or high floor would make it 7-10% cheap, and that would be a Buy. (4) The ask is soft upward, not downward. Two other agents listed a 1,184 sqft unit here at $1.68M (Sep 24 – Oct 6), and the same unit on EdgeProp reads 'Asking above $1.55M. Serious seller.' The DB 'price drop' $1.68M→$1.55M is a unit_group chain across three agents, not a verified cut. So the modeled expected close of $1.528M (−1.4%) is optimistic, and a realistic deal is probably $1.55-1.62M. WHAT'S GOOD: realsmart REALSCORE 3.5, with 97.7% of 220 matched resale pairs profitable (215/5) and 3.9%/yr average annualized over a 7.3yr average hold. That is strong downside evidence, not a forecast. It is OCR, the deepest HDB-upgrader pool (57% HDB buyers), $1.5-1.6M is squarely in the upgrader band, and 94 URA txns give real liquidity. ~85yr lease (~78yr at a 7yr exit) is clear of the 60-70yr cliff, and at 10yr old it sits in the return plateau. WEAK: 1.26km to Pasir Ris MRT (the MMR mrt −6.6 is right). The CRL Pasir Ris East ~500m away (~2030) is a real convenience gain, but future-infra has no measured forward power. Gross yield is 3.1% ($4,000 on 40 URA 3BR contracts), modest carry. score_1000 726 is led by age_value +9.5 and psf_value +3.5, both inflated by the sub-market level, which is why it sits higher than my view.",
+      "red_flags": [
+        "Floor level undisclosed (DB null; EdgeProp says only 'pool facing') — priced as low floor until verified",
+        "Rare 2-bath 1,184 sqft format: only 1 URA print in 94 (Nov-22, L1-5, $1,120 psf, ~10% under same-quarter 1,119 3-bath print) — structurally a lower-PSF tier than the 3-bath 1,119 3BR",
+        "EdgeProp copy of the same unit: 'Asking ABOVE $1.55M' — $1.55M is a lead price, not a floor to negotiate down from; other agents carried a 1,184 sqft unit at $1.68M",
+        "DB price-drop ($1.68M→$1.55M) chains three different agents via unit_group — not a verified seller cut",
+        "−12% vs age-adjusted D18 median is mostly the permanent Pasir Ris Link sub-market level (Seastrand/Ripple Bay trade the same), not dislocation",
+        "1.26km to Pasir Ris MRT (EWL); nearest rail today is a bus ride",
+        "Gross yield 3.1% — thin carry"
+      ],
+      "catalysts": [
+        "Exit record: 97.7% of 220 resale pairs profitable (realsmart), avg +3.9%/yr over 7.3yr holds",
+        "Deep HDB-upgrader buyer pool (57% HDB buyers); $1.5-1.6M quantum sits in its sweet spot",
+        "CRL Pasir Ris East station ~495m (~2030) — convenience upgrade within a 5-7yr hold (no measured price power)",
+        "Age 10 — inside the 7-30yr forward-return plateau; lease ~78yr at exit, clear of the cliff",
+        "Ask ~6-7% under own 18mo 3BR median; a mid/high floor would make it a genuine discount"
+      ],
+      "as_of": {
+        "price": 1550000,
+        "psf": 1309.12,
+        "beds": 3,
+        "sqft": 1184.0
+      },
+      "key_facts": {
+        "appreciation_pct": 5.21,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 3.1,
+        "nearest_mrt": "Pasir Ris",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 86,
+        "negotiation": {
+          "ask_vs_own_prints_pct": -6.4,
+          "expected_discount_pct": 1.4,
+          "expected_close_price": 1528000,
+          "strong_discount_pct": 4.0,
+          "strong_close_price": 1488000,
+          "basis": "80 sales whose ask sat -13% to +1% vs own prints",
+          "calibration": "610 matched sales, 2026-06 to 2026-09, built 2026-10-06",
+          "expected_discount_psf": 18,
+          "strong_discount_psf": 53
+        }
+      },
+      "agent_evaluation": {
+        "summary": "A 1,184 sqft 2-bath 3BR at Sea Esta (Pasir Ris Link, D18 OCR, 99yr from 2012) with $1.55M / $1,309 psf on the card. That is ~7% under the project's 18-month 3BR median (~$1,406) and ~5-6% under its 2026 3BR prints ($1,398-1,480). But the floor isn't disclosed, the 2-bath 1,184 format has a single URA print ever (Nov-22, low floor, the cheapest relative print that year), and the EdgeProp copy of the same unit says 'asking ABOVE $1.55M'. It is fair-to-slightly-cheap on a project with an excellent exit record, not a clear value edge.",
+        "rating": "Neutral",
+        "rating_rationale": "Neutral at the $1.55M card ask; it would be a Buy at ≤$1.50M ($1,267 psf). WHY NOT A BUY: (1) The headline discounts overstate the value. relative_value −12.3% vs the age-adjusted D18 median is mostly a sub-market LEVEL: the Pasir Ris Link cluster trades permanently below D18 (18mo 1,000-1,350 sqft resale medians: Sea Esta $1,406, Seastrand $1,381, Ripple Bay $1,408, against Coco Palms $1,634 / The Palette $1,548 on Pasir Ris Grove and Treasure $1,874). Against its own cluster, the ask is ~6-7% cheap. (2) The format discount explains part of that. This is a 2-bath 1,184 sqft 3BR (592 sqft/bath), not the 3-bath 1,119 sqft 3BR+utility that dominates the prints (13 of 94). Its only print, Nov-22 at L1-5 for $1,120 psf, was ~10% under a same-quarter 1,119 low-floor print ($1,251). The 1,206-1,227 2-bath peers print at $1,281-1,320 low floor and $1,398-1,480 high floor (2025-26). (3) The floor isn't disclosed (DB null; EdgeProp says only 'pool facing'), so I price it as low floor. Time-adjusted low-floor fair value for this format is ~$1,320-1,400 psf, so $1,309 sits at or just under fair. Mid or high floor would make it 7-10% cheap, and that would be a Buy. (4) The ask is soft upward, not downward. Two other agents listed a 1,184 sqft unit here at $1.68M (Sep 24 – Oct 6), and the same unit on EdgeProp reads 'Asking above $1.55M. Serious seller.' The DB 'price drop' $1.68M→$1.55M is a unit_group chain across three agents, not a verified cut. So the modeled expected close of $1.528M (−1.4%) is optimistic, and a realistic deal is probably $1.55-1.62M. WHAT'S GOOD: realsmart REALSCORE 3.5, with 97.7% of 220 matched resale pairs profitable (215/5) and 3.9%/yr average annualized over a 7.3yr average hold. That is strong downside evidence, not a forecast. It is OCR, the deepest HDB-upgrader pool (57% HDB buyers), $1.5-1.6M is squarely in the upgrader band, and 94 URA txns give real liquidity. ~85yr lease (~78yr at a 7yr exit) is clear of the 60-70yr cliff, and at 10yr old it sits in the return plateau. WEAK: 1.26km to Pasir Ris MRT (the MMR mrt −6.6 is right). The CRL Pasir Ris East ~500m away (~2030) is a real convenience gain, but future-infra has no measured forward power. Gross yield is 3.1% ($4,000 on 40 URA 3BR contracts), modest carry. score_1000 726 is led by age_value +9.5 and psf_value +3.5, both inflated by the sub-market level, which is why it sits higher than my view.",
+        "red_flags": [
+          "Floor level undisclosed (DB null; EdgeProp says only 'pool facing') — priced as low floor until verified",
+          "Rare 2-bath 1,184 sqft format: only 1 URA print in 94 (Nov-22, L1-5, $1,120 psf, ~10% under same-quarter 1,119 3-bath print) — structurally a lower-PSF tier than the 3-bath 1,119 3BR",
+          "EdgeProp copy of the same unit: 'Asking ABOVE $1.55M' — $1.55M is a lead price, not a floor to negotiate down from; other agents carried a 1,184 sqft unit at $1.68M",
+          "DB price-drop ($1.68M→$1.55M) chains three different agents via unit_group — not a verified seller cut",
+          "−12% vs age-adjusted D18 median is mostly the permanent Pasir Ris Link sub-market level (Seastrand/Ripple Bay trade the same), not dislocation",
+          "1.26km to Pasir Ris MRT (EWL); nearest rail today is a bus ride",
+          "Gross yield 3.1% — thin carry"
+        ],
+        "catalysts": [
+          "Exit record: 97.7% of 220 resale pairs profitable (realsmart), avg +3.9%/yr over 7.3yr holds",
+          "Deep HDB-upgrader buyer pool (57% HDB buyers); $1.5-1.6M quantum sits in its sweet spot",
+          "CRL Pasir Ris East station ~495m (~2030) — convenience upgrade within a 5-7yr hold (no measured price power)",
+          "Age 10 — inside the 7-30yr forward-return plateau; lease ~78yr at exit, clear of the cliff",
+          "Ask ~6-7% under own 18mo 3BR median; a mid/high floor would make it a genuine discount"
+        ],
+        "rental_assessment": "$4,000/mo from 40 URA 3BR contracts (12mo, confidence 0.95); realsmart median rent $3,900 (range $2,600-4,800). 3.1% gross / ~1.9% net — typical-to-thin carry for Pasir Ris; tenant pool limited by MRT distance (Downtown East / Changi-airport / Loyang workers help).",
+        "appreciation_assessment": "ura_5yr_cagr 5.21% (94 txns) is inflated by the 2021-22 surge window (Feb-22 3BR prints $1,036-1,115 → 2026 $1,398-1,480). The resale-to-resale realsmart figure (3.9%/yr over 220 pairs, ~7yr holds) is the better long-run anchor; I use 4.0%, in line with the OCR baseline 4.2%. Momentum −0.26 is informational only.",
+        "stack_notes": "No profile. The unit is 'pool facing' per EdgeProp; floor undisclosed. 99.co: 7 blocks, up to 13 storeys, 30 stacks. Own-print floor ladder for ~1,100-1,230 sqft 3BRs (2025-26): L1-5 $1,242-1,398, L6-10 $1,327-1,519, L11-15 $1,398-1,608.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": 4.0,
+        "appreciation_rate_source": "realsmart resale-to-resale annualized return 3.9% on 220 matched pairs (avg hold 7.3yr); 5yr URA CAGR overstates because of 2021-22 start point",
+        "realscore": 3.5,
+        "realsmart_pct_profitable": 97.7,
+        "realsmart_annual_return_pct": 3.9,
+        "max_buy_price": 1500000
+      },
+      "source": {
+        "run_dir": "output/run_134_500281699",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-sea-esta-500281699",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
