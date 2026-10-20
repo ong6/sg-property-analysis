@@ -56,6 +56,88 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-blossom-residences-500137365",
         "review_file": "cov_batch_30.json"
       }
+    },
+    {
+      "evaluated_at": "2026-10-20",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "Blossom Residences is a 602-unit ex-EC on Segar Road, Bukit Panjang (D23 OCR, TOP 2014, 99yr from Mar-2011, ~84yr left). This listing is a 1,055 sqft 3BR asking $1.40M ($1,327 psf), floor undisclosed. As an EC it is absent from the URA private CSVs, so the engine scored it blind: 0 project transactions, appreciation from the regional baseline, and psf_value/txn_volume both zero. SLA caveats (311 resales, 2017 to Jul-2026) fill the gap. The 1,054 sqft type has never printed above $1,388,888 (May-26, fl 06-10). Its latest prints are $1.30M (Jul-26, fl 01-05) and $1.33M (Jul-26, fl 11-15), and the 2026 YTD median is $1.35M / $1,279 psf. The ask therefore sits about 4-5% over recent prints and above the all-time high for the type. The model's expected close ($1.356M) only reaches the top of the print range. Rent is about $4,000/mo for 1,000-1,100 sqft 3BRs (9 filings, 2025-26), a ~3.4% gross yield. The downside record is excellent: REALSCORE 4.2, 100% of 307 resale pairs profitable, 5.7%/yr. But that is flattered by the subsidised EC launch price (~$850 psf in 2017-18). Resale-to-resale psf has been roughly flat since 2023. The live book shows about 8 competing 3BRs at $1.40-1.45M, including a larger 1,109 sqft 3BR at $1.398M. This is a safe, liquid HDB-upgrader asset that is priced full. It is Neutral at the ask and a Buy only near the recent low-floor prints.",
+      "rating_rationale": "The project is safe but this unit is priced above its own type's prints, so it is Neutral at the ask. At $1.40M the 1,055 sqft ask exceeds every 1,054 sqft caveat on record (max $1,388,888, May-26). It is ~5% over the Jul-26 prints of $1.30M and $1.33M, and ~4% over the 2026 YTD median of $1.35M. The expected close of $1.356M lands at the top of the range, not under it. The 724 score is mostly artifact. The +5.04 MRT credit is Segar LRT (BP11), 320m away. The true nearest MRT is Bukit Panjang DTL at ~1.5km, and re-scoring with that drops it to 627. The +10.1 age_value benchmarks an ex-EC against D23 private peers, including the Hillview cluster, so it banks a permanent EC and CCK/BP location level as value. Without it the score is ~550, below the 650 gate. The real positives are the OCR region, a mid-life age inside the return plateau, 84 years of lease, a deep HDB-upgrader buyer pool (79% of buyers), and a perfect 307-pair downside record. The negatives are LRT-only access, a resale-to-resale psf that has been flat since 2023, a slower 2026 resale pace (12 caveats to Jul vs 41 in 2025), and a crowded live book. A larger 1,109 sqft 3BR in the same project asks $1.398M. With the floor undisclosed and priced as mid, it becomes a Buy at or below ~$1.29M ($1,223 psf). That is the level of the low-floor and 2025 prints, 7.9% under the ask and beyond even a strong negotiation ($1.322M).",
+      "red_flags": [
+        "Ask exceeds every recorded 1,054 sqft print. The all-time high is $1,388,888 (May-26, fl 06-10), and the Jul-26 prints are $1.30M (fl 01-05) and $1.33M (fl 11-15).",
+        "Ex-EC: absent from URA private CSVs, so score_1000 724 runs blind (0 project txns, regional-baseline appreciation, psf_value=0). age_value +10.1 compares an ex-EC in CCK/BP to D23 private peers including Hillview, which is a location and format level, not value.",
+        "nearest_mrt_distance_m=320 is Segar LRT (BP11). The true nearest MRT is Bukit Panjang DTL at ~1.5km. Re-scoring with it gives score_1000 627 (MRT component +5.04 -> -7.92).",
+        "Crowded live book: about 8 active 3BRs at $1.40-1.45M. A larger 1,109 sqft 3BR (low floor) asks $1.398M ($1,261 psf), cheaper per foot than this unit.",
+        "Resale pace slowed: 12 caveats Jan-Jul 2026 (~20/yr annualised) vs 41 in 2025, while asks crept up.",
+        "Floor level undisclosed. Prints span $1.24M (fl 01-05) to $1.39M (fl 06-10), so floor alone moves value ~10%.",
+        "price_history chains across other agents' listings in the same unit_group. This listing's own drops are $1.50M (Aug) -> $1.41M (Sep) -> $1.40M (Oct), signalling a padded opening, not a bargain."
+      ],
+      "catalysts": [
+        "Deep HDB-upgrader buyer pool: realsmart puts 79% of buyers as HDB; Bukit Panjang has a large HDB catchment.",
+        "Perfect downside record: 100% of 307 resale pairs profitable, avg 5.7%/yr, REALSCORE 4.2. This is partly the EC launch subsidy.",
+        "Mid-life (12yr) age sits inside the forward-return plateau, with 84 years of lease left and no lease-cliff concern within the hold.",
+        "Stable rental demand for 3BRs at ~$3,800-4,300/mo."
+      ],
+      "as_of": {
+        "price": 1400000,
+        "psf": 1327.01,
+        "beds": 3,
+        "sqft": 1055.0
+      },
+      "key_facts": {
+        "appreciation_pct": 4.2,
+        "appreciation_source": "regional_baseline",
+        "gross_yield_pct": 3.15,
+        "nearest_mrt": null,
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 84,
+        "negotiation": {
+          "ask_vs_own_prints_pct": null,
+          "expected_discount_pct": 3.1,
+          "expected_close_price": 1356000,
+          "strong_discount_pct": 5.6,
+          "strong_close_price": 1322000,
+          "basis": "all matched sales (no own-print benchmark)",
+          "calibration": "610 matched sales, 2026-06 to 2026-09, built 2026-10-06",
+          "expected_discount_psf": 41,
+          "strong_discount_psf": 74
+        }
+      },
+      "agent_evaluation": {
+        "summary": "Blossom Residences is a 602-unit ex-EC on Segar Road, Bukit Panjang (D23 OCR, TOP 2014, 99yr from Mar-2011, ~84yr left). This listing is a 1,055 sqft 3BR asking $1.40M ($1,327 psf), floor undisclosed. As an EC it is absent from the URA private CSVs, so the engine scored it blind: 0 project transactions, appreciation from the regional baseline, and psf_value/txn_volume both zero. SLA caveats (311 resales, 2017 to Jul-2026) fill the gap. The 1,054 sqft type has never printed above $1,388,888 (May-26, fl 06-10). Its latest prints are $1.30M (Jul-26, fl 01-05) and $1.33M (Jul-26, fl 11-15), and the 2026 YTD median is $1.35M / $1,279 psf. The ask therefore sits about 4-5% over recent prints and above the all-time high for the type. The model's expected close ($1.356M) only reaches the top of the print range. Rent is about $4,000/mo for 1,000-1,100 sqft 3BRs (9 filings, 2025-26), a ~3.4% gross yield. The downside record is excellent: REALSCORE 4.2, 100% of 307 resale pairs profitable, 5.7%/yr. But that is flattered by the subsidised EC launch price (~$850 psf in 2017-18). Resale-to-resale psf has been roughly flat since 2023. The live book shows about 8 competing 3BRs at $1.40-1.45M, including a larger 1,109 sqft 3BR at $1.398M. This is a safe, liquid HDB-upgrader asset that is priced full. It is Neutral at the ask and a Buy only near the recent low-floor prints.",
+        "rating": "Neutral",
+        "rating_rationale": "The project is safe but this unit is priced above its own type's prints, so it is Neutral at the ask. At $1.40M the 1,055 sqft ask exceeds every 1,054 sqft caveat on record (max $1,388,888, May-26). It is ~5% over the Jul-26 prints of $1.30M and $1.33M, and ~4% over the 2026 YTD median of $1.35M. The expected close of $1.356M lands at the top of the range, not under it. The 724 score is mostly artifact. The +5.04 MRT credit is Segar LRT (BP11), 320m away. The true nearest MRT is Bukit Panjang DTL at ~1.5km, and re-scoring with that drops it to 627. The +10.1 age_value benchmarks an ex-EC against D23 private peers, including the Hillview cluster, so it banks a permanent EC and CCK/BP location level as value. Without it the score is ~550, below the 650 gate. The real positives are the OCR region, a mid-life age inside the return plateau, 84 years of lease, a deep HDB-upgrader buyer pool (79% of buyers), and a perfect 307-pair downside record. The negatives are LRT-only access, a resale-to-resale psf that has been flat since 2023, a slower 2026 resale pace (12 caveats to Jul vs 41 in 2025), and a crowded live book. A larger 1,109 sqft 3BR in the same project asks $1.398M. With the floor undisclosed and priced as mid, it becomes a Buy at or below ~$1.29M ($1,223 psf). That is the level of the low-floor and 2025 prints, 7.9% under the ask and beyond even a strong negotiation ($1.322M).",
+        "red_flags": [
+          "Ask exceeds every recorded 1,054 sqft print. The all-time high is $1,388,888 (May-26, fl 06-10), and the Jul-26 prints are $1.30M (fl 01-05) and $1.33M (fl 11-15).",
+          "Ex-EC: absent from URA private CSVs, so score_1000 724 runs blind (0 project txns, regional-baseline appreciation, psf_value=0). age_value +10.1 compares an ex-EC in CCK/BP to D23 private peers including Hillview, which is a location and format level, not value.",
+          "nearest_mrt_distance_m=320 is Segar LRT (BP11). The true nearest MRT is Bukit Panjang DTL at ~1.5km. Re-scoring with it gives score_1000 627 (MRT component +5.04 -> -7.92).",
+          "Crowded live book: about 8 active 3BRs at $1.40-1.45M. A larger 1,109 sqft 3BR (low floor) asks $1.398M ($1,261 psf), cheaper per foot than this unit.",
+          "Resale pace slowed: 12 caveats Jan-Jul 2026 (~20/yr annualised) vs 41 in 2025, while asks crept up.",
+          "Floor level undisclosed. Prints span $1.24M (fl 01-05) to $1.39M (fl 06-10), so floor alone moves value ~10%.",
+          "price_history chains across other agents' listings in the same unit_group. This listing's own drops are $1.50M (Aug) -> $1.41M (Sep) -> $1.40M (Oct), signalling a padded opening, not a bargain."
+        ],
+        "catalysts": [
+          "Deep HDB-upgrader buyer pool: realsmart puts 79% of buyers as HDB; Bukit Panjang has a large HDB catchment.",
+          "Perfect downside record: 100% of 307 resale pairs profitable, avg 5.7%/yr, REALSCORE 4.2. This is partly the EC launch subsidy.",
+          "Mid-life (12yr) age sits inside the forward-return plateau, with 84 years of lease left and no lease-cliff concern within the hold.",
+          "Stable rental demand for 3BRs at ~$3,800-4,300/mo."
+        ],
+        "rental_assessment": "SLA rental caveats show 1,000-1,100 sqft 3BRs leasing at $3,800-4,300/mo (median ~$4,000, 9 filings Jan-25 to Jun-26), matching realsmart's $4,000 median. The model's $3,671 district_bedroom estimate is slightly low. Gross yield is ~3.4% at the ask and ~3.5% at the expected close, adequate carry but not a return driver.",
+        "appreciation_assessment": "Resale-to-resale, the 1,054 sqft type went from ~$870 psf (2020) to $1,194 (2023), then flattened: $1,232 (2024), $1,221 (2025), $1,279 (2026 YTD, 5 prints). The 2020-23 run was the post-MOP/privatisation re-rating plus the market-wide bull, and it is not repeatable. Going forward, use roughly the OCR baseline with a haircut for LRT-only access and the ex-EC discount to private: ~2.5-3%/yr. Bukit Panjang private comps put Hillsta (2011 lease, private) at ~$1,403 psf and Mi Casa at ~$1,242 for similar sizes, so Blossom's asks already sit near the private level.",
+        "stack_notes": "No profile; floor and stack undisclosed in the listing. Caveat floor bands show low floors (01-05) trading ~$1.24-1.30M and mid/high (06-20) at $1.30-1.39M for 1,054 sqft. The ask only makes sense for a high floor with a good facing, which is unverified.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": 2.5,
+        "appreciation_rate_source": "SLA caveats (propertyforsale.com.sg), resale-to-resale 1,054 sqft median psf: 2023 $1,194 -> 2024 $1,232 -> 2025 $1,221 -> 2026 YTD $1,279 (~2%/yr since privatisation run-up ended)",
+        "realscore": 4.2,
+        "realsmart_pct_profitable": 100.0,
+        "realsmart_annual_return_pct": 5.7,
+        "max_buy_price": 1290000
+      },
+      "source": {
+        "run_dir": "output/run_135_500229017",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-blossom-residences-500229017",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
