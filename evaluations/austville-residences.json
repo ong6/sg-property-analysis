@@ -110,6 +110,91 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-austville-residences-500162211",
         "review_file": "top200_reviewed.json"
       }
+    },
+    {
+      "evaluated_at": "2026-10-20",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "Ground-floor 1,496 sqft 4BR+PES at ex-EC Austville Residences (Sengkang, TOP 2014, lease from Aug 2010, ~84 yrs left), asking $1.88M / $1,257 psf. score_1000 697 is an EC artifact: URA carries no EC prints, so age_value +14 is computed against private D19 peers. On the project's own caveats (377 resales) the ask is roughly at or slightly below an extrapolated fair value of ~$1.85-2.0M, but that rests on only 4 prints of this format, the last in Oct 2022.",
+      "rating_rationale": "Ignore the 697 score. Austville is an ex-EC that URA's private files don't cover (0 project prints, regional-baseline appreciation), so the -19% 'cheap vs age-adjusted D19 peers' is the usual EC-vs-private structural gap, not value. Using the project's own SLA caveats instead (propertyforsale, 377 resales 2017-Jul 2026): the 1,496 sqft size has printed only 4 times, all floor 01-05, i.e. the ground-floor PES format. They were $1.30M (Jun-19), $1.28M (Aug-20), $1.35M (Mar-21) and $1.52M (Oct-22, $1,015 psf). Those prints consistently traded at ~0.96x the project's 1,022/1,033 sqft 3BR median psf, which is now $1,398 (2026, 13 prints). That implies ~$1,340 psf, or ~$2.0M. Cross-checks give $1.85-1.95M: a mid-floor 1,227 sqft 4BR prints at $1.65-1.76M (2025-26) and this PES format carried a +9-18% premium over it, and a 1,248 sqft ground-floor 4BR sold for $1.50M in Jul 2026, with the 1,496 historically ~+30% over that. The expected close of $1.82M (-3.1%) therefore sits at or a little under a fair value of ~$1.85-2.0M. That's no real margin of safety on a 4-year-old, 4-print comp, and PES space is the least liquid square footage in the project. Penthouse prints show large formats here re-rating more slowly than 3BRs: 1,442 sqft PH units sold at 0.87-0.89x the 3BR psf in 2023-24. Project-level price growth has also flattened: the 3BR median was $1,359 psf in 2024, $1,354 in 2025 and $1,398 in 2026, after +60% in 2021-24. The exit buyer pool is 77% HDB upgraders, who are quantum-capped. At the ~$2.1-2.2M a 5-7yr exit implies, this would set a near-record for a non-penthouse here (all-time high is $2.26M on a 1,539 sqft PH). Carry is thin at ~3.0% gross (4BR 1,400-1,500 band rents ~$4,600-4,800/mo). Downside evidence is strong (REALSCORE 4.3, 99.7% profitable on 371 resale pairs), but that is flattered by the subsidised EC launch price the first owners paid. It's a fair price for a family-sized OCR unit, not a deal. It becomes a Buy at <=$1.75M, roughly what a standard 1,227 sqft tower 4BR prints at, so the ~270 sqft PES comes free.",
+      "red_flags": [
+        "Ex-EC: URA private CSVs carry no Austville prints, so score_1000 697 / valuation 92 are age_value artifacts vs private D19 peers. Valued here on SLA caveats instead",
+        "Ground-floor PES format: only 4 prints of 1,496 sqft ever (2019-Oct 2022), none in 4 years, so the fair-value band (~$1.85-2.0M) is an extrapolation",
+        "Project price growth has plateaued: 3BR median psf $1,359 (2024) -> $1,354 (2025) -> $1,398 (2026), after the 2021-24 surge",
+        "Exit quantum ~$2.1-2.2M sits at the top of what a 77%-HDB-upgrader buyer pool has ever paid here (record $2.26M is a penthouse)",
+        "Thin carry: ~3.0% gross yield (4BR 1,400-1,500 rental band ~$4,600-4,800/mo, 3 contracts)",
+        "Ground floor: privacy/security/noise and PES upkeep, and no facing/stack data (no profile; PG does not serve facing)",
+        "Deep standing book: ~15 live 4BR/3BR asks in the project, several 1,227 sqft 4BRs asking the same $1.88M and cutting"
+      ],
+      "catalysts": [
+        "OCR region prior (realized fwd ~+3.7%/yr). Fully privatised ex-EC, open to all buyers",
+        "Deep resale liquidity: 905 total transactions, 30-50 resales/yr in 2023-25; 540-unit project",
+        "Strong downside record: REALSCORE 4.3, 99.7% profitable on 371 resale pairs (flattered by EC launch subsidy)",
+        "Kangkar LRT ~350-750m; Buangkok NEL ~970m; Punggol Digital District / CRL Defu nearby (future-infra has no measured forward power)",
+        "Large family format: a PES 4BR is scarce stock for upgrader families, which supports a premium at exit if the market holds"
+      ],
+      "as_of": {
+        "price": 1880000,
+        "psf": 1256.68,
+        "beds": 4,
+        "sqft": 1496.0
+      },
+      "key_facts": {
+        "appreciation_pct": 4.2,
+        "appreciation_source": "regional_baseline",
+        "gross_yield_pct": 3.67,
+        "nearest_mrt": "Buangkok",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 84,
+        "negotiation": {
+          "ask_vs_own_prints_pct": null,
+          "expected_discount_pct": 3.1,
+          "expected_close_price": 1821000,
+          "strong_discount_pct": 5.6,
+          "strong_close_price": 1775000,
+          "basis": "all matched sales (no own-print benchmark)",
+          "calibration": "610 matched sales, 2026-06 to 2026-09, built 2026-10-06",
+          "expected_discount_psf": 39,
+          "strong_discount_psf": 70
+        }
+      },
+      "agent_evaluation": {
+        "summary": "Ground-floor 1,496 sqft 4BR+PES at ex-EC Austville Residences (Sengkang, TOP 2014, lease from Aug 2010, ~84 yrs left), asking $1.88M / $1,257 psf. score_1000 697 is an EC artifact: URA carries no EC prints, so age_value +14 is computed against private D19 peers. On the project's own caveats (377 resales) the ask is roughly at or slightly below an extrapolated fair value of ~$1.85-2.0M, but that rests on only 4 prints of this format, the last in Oct 2022.",
+        "rating": "Neutral",
+        "rating_rationale": "Ignore the 697 score. Austville is an ex-EC that URA's private files don't cover (0 project prints, regional-baseline appreciation), so the -19% 'cheap vs age-adjusted D19 peers' is the usual EC-vs-private structural gap, not value. Using the project's own SLA caveats instead (propertyforsale, 377 resales 2017-Jul 2026): the 1,496 sqft size has printed only 4 times, all floor 01-05, i.e. the ground-floor PES format. They were $1.30M (Jun-19), $1.28M (Aug-20), $1.35M (Mar-21) and $1.52M (Oct-22, $1,015 psf). Those prints consistently traded at ~0.96x the project's 1,022/1,033 sqft 3BR median psf, which is now $1,398 (2026, 13 prints). That implies ~$1,340 psf, or ~$2.0M. Cross-checks give $1.85-1.95M: a mid-floor 1,227 sqft 4BR prints at $1.65-1.76M (2025-26) and this PES format carried a +9-18% premium over it, and a 1,248 sqft ground-floor 4BR sold for $1.50M in Jul 2026, with the 1,496 historically ~+30% over that. The expected close of $1.82M (-3.1%) therefore sits at or a little under a fair value of ~$1.85-2.0M. That's no real margin of safety on a 4-year-old, 4-print comp, and PES space is the least liquid square footage in the project. Penthouse prints show large formats here re-rating more slowly than 3BRs: 1,442 sqft PH units sold at 0.87-0.89x the 3BR psf in 2023-24. Project-level price growth has also flattened: the 3BR median was $1,359 psf in 2024, $1,354 in 2025 and $1,398 in 2026, after +60% in 2021-24. The exit buyer pool is 77% HDB upgraders, who are quantum-capped. At the ~$2.1-2.2M a 5-7yr exit implies, this would set a near-record for a non-penthouse here (all-time high is $2.26M on a 1,539 sqft PH). Carry is thin at ~3.0% gross (4BR 1,400-1,500 band rents ~$4,600-4,800/mo). Downside evidence is strong (REALSCORE 4.3, 99.7% profitable on 371 resale pairs), but that is flattered by the subsidised EC launch price the first owners paid. It's a fair price for a family-sized OCR unit, not a deal. It becomes a Buy at <=$1.75M, roughly what a standard 1,227 sqft tower 4BR prints at, so the ~270 sqft PES comes free.",
+        "red_flags": [
+          "Ex-EC: URA private CSVs carry no Austville prints, so score_1000 697 / valuation 92 are age_value artifacts vs private D19 peers. Valued here on SLA caveats instead",
+          "Ground-floor PES format: only 4 prints of 1,496 sqft ever (2019-Oct 2022), none in 4 years, so the fair-value band (~$1.85-2.0M) is an extrapolation",
+          "Project price growth has plateaued: 3BR median psf $1,359 (2024) -> $1,354 (2025) -> $1,398 (2026), after the 2021-24 surge",
+          "Exit quantum ~$2.1-2.2M sits at the top of what a 77%-HDB-upgrader buyer pool has ever paid here (record $2.26M is a penthouse)",
+          "Thin carry: ~3.0% gross yield (4BR 1,400-1,500 rental band ~$4,600-4,800/mo, 3 contracts)",
+          "Ground floor: privacy/security/noise and PES upkeep, and no facing/stack data (no profile; PG does not serve facing)",
+          "Deep standing book: ~15 live 4BR/3BR asks in the project, several 1,227 sqft 4BRs asking the same $1.88M and cutting"
+        ],
+        "catalysts": [
+          "OCR region prior (realized fwd ~+3.7%/yr). Fully privatised ex-EC, open to all buyers",
+          "Deep resale liquidity: 905 total transactions, 30-50 resales/yr in 2023-25; 540-unit project",
+          "Strong downside record: REALSCORE 4.3, 99.7% profitable on 371 resale pairs (flattered by EC launch subsidy)",
+          "Kangkar LRT ~350-750m; Buangkok NEL ~970m; Punggol Digital District / CRL Defu nearby (future-infra has no measured forward power)",
+          "Large family format: a PES 4BR is scarce stock for upgrader families, which supports a premium at exit if the market holds"
+        ],
+        "rental_assessment": "Engine rent $5,745 (district_bedroom, conf 0.55) is too high. Austville's own caveats show 4BR 1,400-1,500 sqft at $3,300-4,800 (3 contracts, recent $4,800 Sep-26) and 4BR 1,200-1,300 sqft at a median of $4,200. Take ~$4,700/mo, ~3.0% gross and ~1.5% net. Carry only.",
+        "appreciation_assessment": "No URA project series (EC). Caveats: 3BR median psf $882 (2019) -> $1,056 (2022) -> $1,359 (2024) -> $1,398 (2026), flat for the last two years. Use the OCR regional prior of ~3.5%/yr rather than the 2021-24 surge. Large formats have lagged the 3BRs here, so I shade it to ~3.3% for a PES 4BR.",
+        "stack_notes": "Ground Floor (PG). The 1,496 sqft size appears only in floor band 01-05 in the caveats, which is consistent with a ground-floor 4BR plus ~270 sqft PES over the 1,227 base layout. 4BR 3-bath is the project's top bed type (786-1,668 sqft, 36 floor plans). No profile researched; stack and facing unknown.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": 3.3,
+        "appreciation_rate_source": "OCR regional prior shaded for large-format lag; SLA caveats via propertyforsale.com.sg (EC not in URA private CSVs)",
+        "realscore": 4.3,
+        "realsmart_pct_profitable": 99.7,
+        "realsmart_annual_return_pct": 5.7,
+        "realsmart_resale_txns": 371,
+        "max_buy_price": 1750000
+      },
+      "source": {
+        "run_dir": "output/run_141_500289836",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-austville-residences-500289836",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
