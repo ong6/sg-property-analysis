@@ -1,45 +1,59 @@
 Project Name,Transacted Price ($),Area (SQFT),Unit Price ($ PSF),Sale Date,Street Name,Type of Sale,Type of Area,Area (SQM),Unit Price ($ PSM),Nett Price($),Property Type,Number of Units,Tenure,Postal District,Market Segment,Floor Level
+UPTOWN @ FARRER,"1,380,000",699.66,"1,972",Oct-26,PERUMAL ROAD,Resale,Strata,65,"21,231",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,16 to 20
+UPTOWN @ FARRER,"1,950,000","1,033.34","1,887",Oct-26,PERUMAL ROAD,Resale,Strata,96,"20,313",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,06 to 10
+KERRISDALE,"2,200,000","1,259.39","1,747",Oct-26,STURDEE ROAD,Resale,Strata,117,"18,803",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"2,738,000","1,087.16","2,518",Oct-26,NORTHUMBERLAND ROAD,Resale,Strata,101,"27,109",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,580,000",645.84,"2,446",Oct-26,NORTHUMBERLAND ROAD,Resale,Strata,60,"26,333",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+KENG LEE VIEW,"2,188,000","1,216.33","1,799",Oct-26,KENG LEE ROAD,Resale,Strata,113,"19,363",-,Apartment,1,Freehold,8,Rest of Central Region,06 to 10
+CITYSCAPE @FARRER PARK,"1,818,180","1,162.51","1,564",Oct-26,MERGUI ROAD,Resale,Strata,108,"16,835",-,Condominium,1,Freehold,8,Rest of Central Region,21 to 25
+UPTOWN @ FARRER,"1,375,000",699.66,"1,965",Sep-26,PERUMAL ROAD,Resale,Strata,65,"21,154",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,11 to 15
+UPTOWN @ FARRER,"2,100,000","1,001.05","2,098",Sep-26,PERUMAL ROAD,Resale,Strata,93,"22,581",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,21 to 25
 UPTOWN @ FARRER,"1,020,000",538.2,"1,895",Sep-26,PERUMAL ROAD,Resale,Strata,50,"20,400",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,01 to 05
+CITY SQUARE RESIDENCES,"1,125,000",570.49,"1,972",Sep-26,KITCHENER LINK,Resale,Strata,53,"21,226",-,Condominium,1,Freehold,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"2,630,000","1,097.93","2,395",Sep-26,NORTHUMBERLAND ROAD,Resale,Strata,102,"25,784",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 PICCADILLY GRAND,"1,570,000",645.84,"2,431",Sep-26,NORTHUMBERLAND ROAD,Resale,Strata,60,"26,167",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"3,510,000","1,410.08","2,489",Sep-26,NORTHUMBERLAND ROAD,Resale,Strata,131,"26,794",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+THE URBANITE,"1,100,000",645.84,"1,703",Sep-26,HERTFORD ROAD,Resale,Strata,60,"18,333",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
+KENTISH GREEN,"1,650,000","1,259.39","1,310",Sep-26,OXFORD ROAD,Resale,Strata,117,"14,103",-,Apartment,1,99 yrs lease commencing from 1995,8,Rest of Central Region,01 to 05
 CITYLIGHTS,"2,830,000","1,356.26","2,087",Sep-26,JELLICOE ROAD,Resale,Strata,126,"22,460",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,36 to 40
 VANADIUM,"1,690,000","1,033.34","1,635",Sep-26,HERTFORD ROAD,Resale,Strata,96,"17,604",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 UPTOWN @ FARRER,"1,100,000",538.2,"2,044",Aug-26,PERUMAL ROAD,Resale,Strata,50,"22,000",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,06 to 10
 THE MERLOT,"1,780,000","1,097.93","1,621",Aug-26,KENG LEE ROAD,Resale,Strata,102,"17,451",-,Apartment,1,Freehold,8,Rest of Central Region,06 to 10
 KERRISDALE,"2,000,000","1,259.39","1,588",Aug-26,STURDEE ROAD,Resale,Strata,117,"17,094",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,06 to 10
 KERRISDALE,"2,330,000","1,270.15","1,834",Aug-26,STURDEE ROAD,Resale,Strata,118,"19,746",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,26 to 30
-CITY SQUARE RESIDENCES,"2,600,000","1,194.8","2,176",Aug-26,KITCHENER LINK,Resale,Strata,111,"23,423",-,Condominium,1,Freehold,8,Rest of Central Region,01 to 05
 CITY SQUARE RESIDENCES,"2,650,000","1,205.57","2,198",Aug-26,KITCHENER LINK,Resale,Strata,112,"23,661",-,Condominium,1,Freehold,8,Rest of Central Region,26 to 30
-CITY SQUARE RESIDENCES,"2,560,000","1,205.57","2,123",Aug-26,KITCHENER LINK,Resale,Strata,112,"22,857",-,Condominium,1,Freehold,8,Rest of Central Region,11 to 15
 CITY SQUARE RESIDENCES,"2,735,000","1,216.33","2,249",Aug-26,KITCHENER LINK,Resale,Strata,113,"24,204",-,Condominium,1,Freehold,8,Rest of Central Region,26 to 30
+CITY SQUARE RESIDENCES,"2,600,000","1,194.8","2,176",Aug-26,KITCHENER LINK,Resale,Strata,111,"23,423",-,Condominium,1,Freehold,8,Rest of Central Region,01 to 05
+CITY SQUARE RESIDENCES,"2,560,000","1,205.57","2,123",Aug-26,KITCHENER LINK,Resale,Strata,112,"22,857",-,Condominium,1,Freehold,8,Rest of Central Region,11 to 15
 URBAN LOFTS,"908,000",656.6,"1,383",Aug-26,RANGOON ROAD,Resale,Strata,61,"14,885",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-THE RANZ,"3,606,000","2,357.32","1,530",Aug-26,RANGOON ROAD,Resale,Strata,219,"16,466",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 THE RANZ,"1,750,000",775.01,"2,258",Aug-26,RANGOON ROAD,Resale,Strata,72,"24,306",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
+THE RANZ,"3,606,000","2,357.32","1,530",Aug-26,RANGOON ROAD,Resale,Strata,219,"16,466",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 FORTE SUITES,"1,250,000",624.31,"2,002",Aug-26,MERGUI ROAD,Resale,Strata,58,"21,552",-,Apartment,1,Freehold,8,Rest of Central Region,16 to 20
 THE CITRON RESIDENCES,"1,300,000",721.19,"1,803",Aug-26,MARNE ROAD,Resale,Strata,67,"19,403",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"2,090,000",882.65,"2,368",Aug-26,NORTHUMBERLAND ROAD,Resale,Strata,82,"25,488",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"3,180,000","1,377.79","2,308",Aug-26,NORTHUMBERLAND ROAD,Resale,Strata,128,"24,844",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 PICCADILLY GRAND,"3,250,000","1,377.79","2,359",Aug-26,NORTHUMBERLAND ROAD,Resale,Strata,128,"25,391",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
 PICCADILLY GRAND,"2,650,000","1,076.4","2,462",Aug-26,NORTHUMBERLAND ROAD,Resale,Strata,100,"26,500",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"3,180,000","1,377.79","2,308",Aug-26,NORTHUMBERLAND ROAD,Resale,Strata,128,"24,844",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"2,090,000",882.65,"2,368",Aug-26,NORTHUMBERLAND ROAD,Resale,Strata,82,"25,488",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
 CAMBRIDGE VILLAGE,"2,583,000","1,550.02","1,666",Aug-26,CAMBRIDGE ROAD,Resale,Strata,144,"17,938",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-STURDEE RESIDENCES,"2,058,000",936.47,"2,198",Aug-26,BEATTY ROAD,Resale,Strata,87,"23,655",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,11 to 15
 STURDEE RESIDENCES,"2,325,000","1,033.34","2,250",Aug-26,BEATTY ROAD,Resale,Strata,96,"24,219",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,21 to 25
+STURDEE RESIDENCES,"2,058,000",936.47,"2,198",Aug-26,BEATTY ROAD,Resale,Strata,87,"23,655",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,11 to 15
 CARLYX GREEN,"1,560,000",936.47,"1,666",Aug-26,CARLISLE ROAD,Resale,Strata,87,"17,931",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 CITYLIGHTS,"1,880,000",893.41,"2,104",Aug-26,JELLICOE ROAD,Resale,Strata,83,"22,651",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,26 to 30
-UPTOWN @ FARRER,"1,951,000","1,033.34","1,888",Jul-26,PERUMAL ROAD,Resale,Strata,96,"20,323",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,06 to 10
 UPTOWN @ FARRER,"1,100,000",538.2,"2,044",Jul-26,PERUMAL ROAD,Resale,Strata,50,"22,000",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,11 to 15
+UPTOWN @ FARRER,"1,951,000","1,033.34","1,888",Jul-26,PERUMAL ROAD,Resale,Strata,96,"20,323",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,06 to 10
 STUDIOS @ MARNE,"838,000",559.73,"1,497",Jul-26,MARNE ROAD,Resale,Strata,52,"16,115",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 KERRISDALE,"1,620,000",990.29,"1,636",Jul-26,STURDEE ROAD,Resale,Strata,92,"17,609",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,16 to 20
 KERRISDALE,"1,690,000",990.29,"1,707",Jul-26,STURDEE ROAD,Resale,Strata,92,"18,370",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,16 to 20
 CITY SQUARE RESIDENCES,"1,160,000",570.49,"2,033",Jul-26,KITCHENER LINK,Resale,Strata,53,"21,887",-,Condominium,1,Freehold,8,Rest of Central Region,21 to 25
 URBAN LOFTS,"740,000",430.56,"1,719",Jul-26,RANGOON ROAD,Resale,Strata,40,"18,500",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-FORTE SUITES,"1,250,000",678.13,"1,843",Jul-26,MERGUI ROAD,Resale,Strata,63,"19,841",-,Apartment,1,Freehold,8,Rest of Central Region,21 to 25
 FORTE SUITES,"2,000,000","1,140.98","1,753",Jul-26,MERGUI ROAD,Resale,Strata,106,"18,868",-,Apartment,1,Freehold,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"2,169,000",882.65,"2,457",Jul-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,82,"26,451",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,800,000",710.42,"2,534",Jul-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,66,"27,273",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,828,888",710.42,"2,574",Jul-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,66,"27,710",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"1,800,000",710.42,"2,534",Jul-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,66,"27,273",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+FORTE SUITES,"1,250,000",678.13,"1,843",Jul-26,MERGUI ROAD,Resale,Strata,63,"19,841",-,Apartment,1,Freehold,8,Rest of Central Region,21 to 25
 PICCADILLY GRAND,"1,745,000",710.42,"2,456",Jul-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,66,"26,439",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
 PICCADILLY GRAND,"2,690,000","1,076.4","2,499",Jul-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,100,"26,900",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,828,888",710.42,"2,574",Jul-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,66,"27,710",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"1,800,000",710.42,"2,534",Jul-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,66,"27,273",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,800,000",710.42,"2,534",Jul-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,66,"27,273",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"2,169,000",882.65,"2,457",Jul-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,82,"26,451",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 TYRWHITT 139,"930,000",538.2,"1,728",Jul-26,TYRWHITT ROAD,Resale,Strata,50,"18,600",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 KENTISH GREEN,"1,360,000","1,076.4","1,263",Jul-26,OXFORD ROAD,Resale,Strata,100,"13,600",-,Apartment,1,99 yrs lease commencing from 1995,8,Rest of Central Region,01 to 05
 RESIDENTIAL APARTMENTS,"2,220,000","1,484.36","1,496",Jul-26,JOO AVENUE,Resale,Strata,137.9,"16,099",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
@@ -52,10 +66,10 @@ SOHO 188,"1,050,000",559.73,"1,876",Jun-26,RACE COURSE ROAD,Resale,Strata,52,"20
 CITY SQUARE RESIDENCES,"3,430,000","1,517.72","2,260",Jun-26,KITCHENER LINK,Resale,Strata,141,"24,326",-,Condominium,1,Freehold,8,Rest of Central Region,26 to 30
 THE CITRON RESIDENCES,"1,250,000",656.6,"1,904",Jun-26,MARNE ROAD,Resale,Strata,61,"20,492",-,Apartment,1,Freehold,8,Rest of Central Region,06 to 10
 PICCADILLY GRAND,"2,152,000",882.65,"2,438",Jun-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,82,"26,244",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,570,000",645.84,"2,431",Jun-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,60,"26,167",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 PICCADILLY GRAND,"3,480,000","1,410.08","2,468",Jun-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,131,"26,565",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
 PICCADILLY GRAND,"2,780,000","1,345.5","2,066",Jun-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,125,"22,240",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
 PICCADILLY GRAND,"2,190,000",882.65,"2,481",Jun-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,82,"26,707",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,570,000",645.84,"2,431",Jun-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,60,"26,167",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 RANGOON APARTMENTS,"1,020,000",775.01,"1,316",Jun-26,RANGOON ROAD,Resale,Strata,72,"14,167",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 KENTISH GREEN,"1,760,000","1,323.97","1,329",Jun-26,OXFORD ROAD,Resale,Strata,123,"14,309",-,Apartment,1,99 yrs lease commencing from 1995,8,Rest of Central Region,06 to 10
 RESIDENTIAL APARTMENTS,"2,610,000","2,379.92","1,097",Jun-26,JOO AVENUE,Resale,Strata,221.1,"11,805",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
@@ -67,8 +81,8 @@ UPTOWN @ FARRER,"1,370,000",699.66,"1,958",May-26,PERUMAL ROAD,Resale,Strata,65,
 RESIDENTIAL APARTMENTS,"1,969,000","1,334.74","1,475",May-26,KING GEORGE'S AVENUE,Resale,Strata,124,"15,879",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 RESIDENTIAL APARTMENTS,"1,969,000","1,302.44","1,512",May-26,KING GEORGE'S AVENUE,Resale,Strata,121,"16,273",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 JOOL SUITES,"900,000",613.55,"1,467",May-26,SING JOO WALK,Resale,Strata,57,"15,789",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-PARC SOMME,"666,000",344.45,"1,934",May-26,SOMME ROAD,Resale,Strata,32,"20,813",-,Apartment,1,99 yrs lease commencing from 2008,8,Rest of Central Region,01 to 05
 PARC SOMME,"675,000",355.21,"1,900",May-26,SOMME ROAD,Resale,Strata,33,"20,455",-,Apartment,1,99 yrs lease commencing from 2008,8,Rest of Central Region,01 to 05
+PARC SOMME,"666,000",344.45,"1,934",May-26,SOMME ROAD,Resale,Strata,32,"20,813",-,Apartment,1,99 yrs lease commencing from 2008,8,Rest of Central Region,01 to 05
 RESIDENTIAL APARTMENTS,"1,600,000","1,173.28","1,364",May-26,PENHAS ROAD,Resale,Strata,109,"14,679",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 KENTISH LODGE,"1,370,000","1,140.98","1,201",May-26,OXFORD ROAD,Resale,Strata,106,"12,925",-,Apartment,1,99 yrs lease commencing from 1995,8,Rest of Central Region,01 to 05
 SOHO 188,"752,000",441.32,"1,704",May-26,RACE COURSE ROAD,Resale,Strata,41,"18,341",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
@@ -76,41 +90,41 @@ WU DE BUILDING,"1,600,000","1,259.39","1,270",May-26,BEATTY ROAD,Resale,Strata,1
 KERRISDALE,"2,058,000","1,270.15","1,620",May-26,STURDEE ROAD,Resale,Strata,118,"17,441",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,06 to 10
 THE RANZ,"1,648,000",731.95,"2,252",May-26,RANGOON ROAD,Sub Sale,Strata,68,"24,235",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 PICCADILLY GRAND,"1,720,000",710.42,"2,421",May-26,NORTHUMBERLAND ROAD,New Sale,Strata,66,"26,061",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"1,700,000",678.13,"2,507",May-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,63,"26,984",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 PICCADILLY GRAND,"2,650,000","1,097.93","2,414",May-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,102,"25,980",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,700,000",678.13,"2,507",May-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,63,"26,984",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 PRISTINE HEIGHTS,"2,280,000","1,356.26","1,681",May-26,MERGUI ROAD,Resale,Strata,126,"18,095",-,Apartment,1,Freehold,8,Rest of Central Region,11 to 15
 STURDEE RESIDENCES,"2,340,000","1,033.34","2,264",May-26,BEATTY ROAD,Resale,Strata,96,"24,375",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,06 to 10
 CITYSCAPE @FARRER PARK,"1,810,000","1,076.4","1,682",May-26,MERGUI ROAD,Resale,Strata,100,"18,100",-,Condominium,1,Freehold,8,Rest of Central Region,21 to 25
 CITYLIGHTS,"1,810,000",893.41,"2,026",May-26,JELLICOE ROAD,Resale,Strata,83,"21,807",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,16 to 20
-UPTOWN @ FARRER,"2,180,000","1,001.05","2,178",Apr-26,PERUMAL ROAD,Resale,Strata,93,"23,441",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,16 to 20
-UPTOWN @ FARRER,"1,400,000",699.66,"2,001",Apr-26,PERUMAL ROAD,Resale,Strata,65,"21,538",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,11 to 15
 UPTOWN @ FARRER,"1,160,000",538.2,"2,155",Apr-26,PERUMAL ROAD,Resale,Strata,50,"23,200",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,21 to 25
+UPTOWN @ FARRER,"1,400,000",699.66,"2,001",Apr-26,PERUMAL ROAD,Resale,Strata,65,"21,538",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,11 to 15
+UPTOWN @ FARRER,"2,180,000","1,001.05","2,178",Apr-26,PERUMAL ROAD,Resale,Strata,93,"23,441",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,16 to 20
 RESIDENTIAL APARTMENTS,"1,600,000","1,173.28","1,364",Apr-26,PENHAS ROAD,Resale,Strata,109,"14,679",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 HERTFORD MANSION,"1,920,000","1,259.39","1,525",Apr-26,BRISTOL ROAD,Resale,Strata,117,"16,410",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 RESIDENTIAL APARTMENTS,"1,550,000","1,248.62","1,241",Apr-26,HERTFORD ROAD,Resale,Strata,116,"13,362",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-CITY SQUARE RESIDENCES,"2,160,000","1,216.33","1,776",Apr-26,KITCHENER LINK,Resale,Strata,113,"19,115",-,Condominium,1,Freehold,8,Rest of Central Region,01 to 05
 CITY SQUARE RESIDENCES,"1,950,000",871.88,"2,237",Apr-26,KITCHENER LINK,Resale,Strata,81,"24,074",-,Condominium,1,Freehold,8,Rest of Central Region,21 to 25
 CITY SQUARE RESIDENCES,"1,838,000",839.59,"2,189",Apr-26,KITCHENER LINK,Resale,Strata,78,"23,564",-,Condominium,1,Freehold,8,Rest of Central Region,06 to 10
+CITY SQUARE RESIDENCES,"2,160,000","1,216.33","1,776",Apr-26,KITCHENER LINK,Resale,Strata,113,"19,115",-,Condominium,1,Freehold,8,Rest of Central Region,01 to 05
 THE RANZ,"1,575,000",688.9,"2,286",Apr-26,RANGOON ROAD,Sub Sale,Strata,64,"24,609",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 RANGOON VIEW,"1,700,000","1,334.74","1,274",Apr-26,RANGOON ROAD,Resale,Strata,124,"13,710",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"2,200,000",882.65,"2,492",Apr-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,82,"26,829",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
 PICCADILLY GRAND,"1,738,888",710.42,"2,448",Apr-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,66,"26,347",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"3,700,000","1,582.31","2,338",Apr-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,147,"25,170",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,800,000",710.42,"2,534",Apr-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,66,"27,273",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
 PICCADILLY GRAND,"2,700,000","1,087.16","2,484",Apr-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,101,"26,733",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
 PICCADILLY GRAND,"1,680,000",710.42,"2,365",Apr-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,66,"25,455",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"2,200,000",882.65,"2,492",Apr-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,82,"26,829",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,800,000",710.42,"2,534",Apr-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,66,"27,273",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"3,700,000","1,582.31","2,338",Apr-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,147,"25,170",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 RESIDENTIAL APARTMENTS,"2,100,000","1,536.02","1,367",Apr-26,JOO AVENUE,Resale,Strata,142.7,"14,716",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-CITYSCAPE @FARRER PARK,"1,968,000","1,162.51","1,693",Apr-26,MERGUI ROAD,Resale,Strata,108,"18,222",-,Condominium,1,Freehold,8,Rest of Central Region,11 to 15
 CITYSCAPE @FARRER PARK,"1,660,000",990.29,"1,676",Apr-26,MERGUI ROAD,Resale,Strata,92,"18,043",-,Condominium,1,Freehold,8,Rest of Central Region,16 to 20
-CITYLIGHTS,"1,420,000",721.19,"1,969",Apr-26,JELLICOE ROAD,Resale,Strata,67,"21,194",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,16 to 20
-CITYLIGHTS,"1,915,000",893.41,"2,143",Apr-26,JELLICOE ROAD,Resale,Strata,83,"23,072",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,21 to 25
+CITYSCAPE @FARRER PARK,"1,968,000","1,162.51","1,693",Apr-26,MERGUI ROAD,Resale,Strata,108,"18,222",-,Condominium,1,Freehold,8,Rest of Central Region,11 to 15
 CITYLIGHTS,"1,880,000",893.41,"2,104",Apr-26,JELLICOE ROAD,Resale,Strata,83,"22,651",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,16 to 20
 CITYLIGHTS,"1,310,000",678.13,"1,932",Apr-26,JELLICOE ROAD,Resale,Strata,63,"20,794",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,31 to 35
+CITYLIGHTS,"1,420,000",721.19,"1,969",Apr-26,JELLICOE ROAD,Resale,Strata,67,"21,194",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,16 to 20
+CITYLIGHTS,"1,915,000",893.41,"2,143",Apr-26,JELLICOE ROAD,Resale,Strata,83,"23,072",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,21 to 25
 BLISS REGALIA,"980,000",645.84,"1,517",Apr-26,SING AVENUE,Resale,Strata,60,"16,333",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 VANADIUM,"1,415,000",968.76,"1,461",Apr-26,HERTFORD ROAD,Resale,Strata,90,"15,722",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 MERA SPRINGS,"2,540,000","1,227.1","2,070",Apr-26,CARLISLE ROAD,Resale,Strata,114,"22,281",-,Condominium,1,Freehold,8,Rest of Central Region,16 to 20
-UPTOWN @ FARRER,"1,640,000",861.12,"1,904",Mar-26,PERUMAL ROAD,Resale,Strata,80,"20,500",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,11 to 15
 UPTOWN @ FARRER,"2,800,000","1,550.02","1,806",Mar-26,PERUMAL ROAD,Resale,Strata,144,"19,444",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,01 to 05
+UPTOWN @ FARRER,"1,640,000",861.12,"1,904",Mar-26,PERUMAL ROAD,Resale,Strata,80,"20,500",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,11 to 15
 RACE COURSE 138,"1,200,000","1,140.98","1,052",Mar-26,RACE COURSE ROAD,Resale,Strata,106,"11,321",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 THE MERLOT,"1,220,000",882.65,"1,382",Mar-26,KENG LEE ROAD,Resale,Strata,82,"14,878",-,Apartment,1,Freehold,8,Rest of Central Region,06 to 10
 KERRISDALE,"1,670,000",990.29,"1,686",Mar-26,STURDEE ROAD,Resale,Strata,92,"18,152",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,16 to 20
@@ -121,8 +135,8 @@ PICCADILLY GRAND,"1,750,000",710.42,"2,463",Mar-26,NORTHUMBERLAND ROAD,Sub Sale,
 PICCADILLY GRAND,"2,680,000","1,097.93","2,441",Mar-26,NORTHUMBERLAND ROAD,Sub Sale,Strata,102,"26,275",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
 THE URBANITE,"1,035,000",656.6,"1,576",Mar-26,HERTFORD ROAD,Resale,Strata,61,"16,967",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 RITZ @ FARRER,"1,148,000",850.36,"1,350",Mar-26,RACE COURSE ROAD,Resale,Strata,79,"14,532",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-CITYSCAPE @FARRER PARK,"1,673,000",990.29,"1,689",Mar-26,MERGUI ROAD,Resale,Strata,92,"18,185",-,Condominium,1,Freehold,8,Rest of Central Region,26 to 30
 CITYSCAPE @FARRER PARK,"1,820,000","1,119.46","1,626",Mar-26,MERGUI ROAD,Resale,Strata,104,"17,500",-,Condominium,1,Freehold,8,Rest of Central Region,26 to 30
+CITYSCAPE @FARRER PARK,"1,673,000",990.29,"1,689",Mar-26,MERGUI ROAD,Resale,Strata,92,"18,185",-,Condominium,1,Freehold,8,Rest of Central Region,26 to 30
 CITYLIGHTS,"1,108,000",570.49,"1,942",Mar-26,JELLICOE ROAD,Resale,Strata,53,"20,906",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,26 to 30
 UPTOWN @ FARRER,"2,270,000","1,184.04","1,917",Feb-26,PERUMAL ROAD,Resale,Strata,110,"20,636",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,06 to 10
 RANGOON 88,"918,000",538.2,"1,706",Feb-26,RANGOON ROAD,Resale,Strata,50,"18,360",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
@@ -168,8 +182,8 @@ RESIDENTIAL APARTMENTS,"950,000","1,140.98",833,Dec-25,SERANGOON ROAD,Resale,Str
 STURDEE RESIDENCES,"2,080,000",947.23,"2,196",Dec-25,BEATTY ROAD,Resale,Strata,88,"23,636",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,16 to 20
 CITYSCAPE @FARRER PARK,"2,230,000","1,248.62","1,786",Dec-25,MERGUI ROAD,Resale,Strata,116,"19,224",-,Condominium,1,Freehold,8,Rest of Central Region,26 to 30
 CITYSCAPE @FARRER PARK,"2,310,000","1,345.5","1,717",Dec-25,MERGUI ROAD,Resale,Strata,125,"18,480",-,Condominium,1,Freehold,8,Rest of Central Region,26 to 30
-CITYLIGHTS,"2,580,000","1,356.26","1,902",Dec-25,JELLICOE ROAD,Resale,Strata,126,"20,476",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,06 to 10
 CITYLIGHTS,"2,650,000","1,356.26","1,954",Dec-25,JELLICOE ROAD,Resale,Strata,126,"21,032",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,31 to 35
+CITYLIGHTS,"2,580,000","1,356.26","1,902",Dec-25,JELLICOE ROAD,Resale,Strata,126,"20,476",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,06 to 10
 CITYLIGHTS,"1,868,000",925.7,"2,018",Dec-25,JELLICOE ROAD,Resale,Strata,86,"21,721",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,16 to 20
 CITYLIGHTS,"1,390,000",678.13,"2,050",Dec-25,JELLICOE ROAD,Resale,Strata,63,"22,063",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,31 to 35
 SOHO @ FARRER,"758,000",484.38,"1,565",Dec-25,RACE COURSE ROAD,Resale,Strata,45,"16,844",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
@@ -349,9 +363,9 @@ CITYLIGHTS,"1,210,000",678.13,"1,784",Jan-25,JELLICOE ROAD,Resale,Strata,63,"19,
 CITYLIGHTS,"1,124,800",592.02,"1,900",Jan-25,JELLICOE ROAD,Resale,Strata,55,"20,451",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,26 to 30
 BRISTOL LODGE,"1,250,000",968.76,"1,290",Dec-24,BRISTOL ROAD,Resale,Strata,90,"13,889",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 BRISTOL LODGE,"1,410,000",968.76,"1,455",Dec-24,BRISTOL ROAD,Resale,Strata,90,"15,667",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
+KERRISDALE,"2,080,000","1,270.15","1,638",Dec-24,STURDEE ROAD,Resale,Strata,118,"17,627",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,16 to 20
 KERRISDALE,"1,630,000",990.29,"1,646",Dec-24,STURDEE ROAD,Resale,Strata,92,"17,717",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,11 to 15
 KERRISDALE,"1,500,000",990.29,"1,515",Dec-24,STURDEE ROAD,Resale,Strata,92,"16,304",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,11 to 15
-KERRISDALE,"2,080,000","1,270.15","1,638",Dec-24,STURDEE ROAD,Resale,Strata,118,"17,627",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,16 to 20
 URBAN LOFTS,"680,000",419.8,"1,620",Dec-24,RANGOON ROAD,Resale,Strata,39,"17,436",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 KENG LEE COURT,"760,000",473.62,"1,605",Dec-24,KENG LEE ROAD,Resale,Strata,44,"17,273",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 28 RC SUITES,"755,000",430.56,"1,754",Dec-24,RACE COURSE LANE,Resale,Strata,40,"18,875",-,Apartment,1,Freehold,8,Rest of Central Region,06 to 10
@@ -364,8 +378,8 @@ VANADIUM,"1,702,000","1,065.64","1,597",Dec-24,HERTFORD ROAD,Resale,Strata,99,"1
 UPTOWN @ FARRER,"2,300,000","1,184.04","1,943",Nov-24,PERUMAL ROAD,Resale,Strata,110,"20,909",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,11 to 15
 PARC SOMME,"611,888",355.21,"1,723",Nov-24,SOMME ROAD,Resale,Strata,33,"18,542",-,Apartment,1,99 yrs lease commencing from 2008,8,Rest of Central Region,01 to 05
 CITY SQUARE RESIDENCES,"2,550,000","1,216.33","2,096",Nov-24,KITCHENER LINK,Resale,Strata,113,"22,566",-,Condominium,1,Freehold,8,Rest of Central Region,16 to 20
-CITY SQUARE RESIDENCES,"1,805,000",861.12,"2,096",Nov-24,KITCHENER LINK,Resale,Strata,80,"22,563",-,Condominium,1,Freehold,8,Rest of Central Region,06 to 10
 CITY SQUARE RESIDENCES,"2,450,000","1,205.57","2,032",Nov-24,KITCHENER LINK,Resale,Strata,112,"21,875",-,Condominium,1,Freehold,8,Rest of Central Region,06 to 10
+CITY SQUARE RESIDENCES,"1,805,000",861.12,"2,096",Nov-24,KITCHENER LINK,Resale,Strata,80,"22,563",-,Condominium,1,Freehold,8,Rest of Central Region,06 to 10
 CITY SQUARE RESIDENCES,"3,300,000","1,517.72","2,174",Nov-24,KITCHENER LINK,Resale,Strata,141,"23,404",-,Condominium,1,Freehold,8,Rest of Central Region,26 to 30
 FORTE SUITES,"1,160,000",613.55,"1,891",Nov-24,MERGUI ROAD,Resale,Strata,57,"20,351",-,Apartment,1,Freehold,8,Rest of Central Region,06 to 10
 FORTE SUITES,"1,170,000",678.13,"1,725",Nov-24,MERGUI ROAD,Resale,Strata,63,"18,571",-,Apartment,1,Freehold,8,Rest of Central Region,06 to 10
@@ -396,8 +410,8 @@ UPTOWN @ FARRER,"1,180,000",538.2,"2,192",Sep-24,PERUMAL ROAD,Resale,Strata,50,"
 8 FARRER SUITES,"1,120,000",624.31,"1,794",Sep-24,SING JOO WALK,Resale,Strata,58,"19,310",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 R66 APARTMENTS,"825,000",581.26,"1,419",Sep-24,RANGOON ROAD,Resale,Strata,54,"15,278",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 KERRISDALE,"2,000,000","1,259.39","1,588",Sep-24,STURDEE ROAD,Resale,Strata,117,"17,094",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,26 to 30
-CITY SQUARE RESIDENCES,"1,500,000","1,216.33","1,233",Sep-24,KITCHENER LINK,Resale,Strata,113,"13,274",-,Condominium,1,Freehold,8,Rest of Central Region,01 to 05
 CITY SQUARE RESIDENCES,"1,837,050",861.12,"2,133",Sep-24,KITCHENER LINK,Resale,Strata,80,"22,963",-,Condominium,1,Freehold,8,Rest of Central Region,21 to 25
+CITY SQUARE RESIDENCES,"1,500,000","1,216.33","1,233",Sep-24,KITCHENER LINK,Resale,Strata,113,"13,274",-,Condominium,1,Freehold,8,Rest of Central Region,01 to 05
 RESIDENTIAL APARTMENTS,"2,320,000","1,819.12","1,275",Sep-24,BRISTOL ROAD,Resale,Strata,169,"13,728",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 OXFORD SUITES,"1,460,000",893.41,"1,634",Sep-24,OXFORD ROAD,Resale,Strata,83,"17,590",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 PRISTINE HEIGHTS,"2,240,000","1,356.26","1,652",Sep-24,MERGUI ROAD,Resale,Strata,126,"17,778",-,Apartment,1,Freehold,8,Rest of Central Region,16 to 20
@@ -421,11 +435,11 @@ RESIDENTIAL APARTMENTS,"1,900,000","1,625.36","1,169",Aug-24,BRISTOL ROAD,Resale
 RESIDENTIAL APARTMENTS,"1,500,000","1,614.6",929,Aug-24,HORNE ROAD,Sub Sale,Strata,150,"10,000",-,Apartment,1,999999 yrs lease commencing from 1958,8,Rest of Central Region,01 to 05
 STURDEE RESIDENCES,"845,000",419.8,"2,013",Aug-24,BEATTY ROAD,Resale,Strata,39,"21,667",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,01 to 05
 CITYSCAPE @FARRER PARK,"4,200,000","2,927.81","1,435",Aug-24,MERGUI ROAD,Resale,Strata,272,"15,441",-,Condominium,1,Freehold,8,Rest of Central Region,26 to 30
-CITYLIGHTS,"1,050,000",559.73,"1,876",Aug-24,JELLICOE ROAD,Resale,Strata,52,"20,192",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,26 to 30
 CITYLIGHTS,"2,400,000","1,356.26","1,770",Aug-24,JELLICOE ROAD,Resale,Strata,126,"19,048",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,11 to 15
+CITYLIGHTS,"1,050,000",559.73,"1,876",Aug-24,JELLICOE ROAD,Resale,Strata,52,"20,192",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,26 to 30
+CITYLIGHTS,"1,330,000",678.13,"1,961",Aug-24,JELLICOE ROAD,Resale,Strata,63,"21,111",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,31 to 35
 CITYLIGHTS,"1,622,888",871.88,"1,861",Aug-24,JELLICOE ROAD,Resale,Strata,81,"20,036",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,06 to 10
 CITYLIGHTS,"1,010,000",559.73,"1,804",Aug-24,JELLICOE ROAD,Resale,Strata,52,"19,423",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,11 to 15
-CITYLIGHTS,"1,330,000",678.13,"1,961",Aug-24,JELLICOE ROAD,Resale,Strata,63,"21,111",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,31 to 35
 JOOL SUITES,"715,000",409.03,"1,748",Jul-24,SING JOO WALK,Resale,Strata,38,"18,816",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 KERRISDALE,"2,600,000","1,485.43","1,750",Jul-24,STURDEE ROAD,Resale,Strata,138,"18,841",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,21 to 25
 CITY LOFT,"681,888",365.98,"1,863",Jul-24,RACE COURSE ROAD,Resale,Strata,34,"20,056",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
@@ -433,8 +447,8 @@ CITY SQUARE RESIDENCES,"2,400,000","1,216.33","1,973",Jul-24,KITCHENER LINK,Resa
 CITY SQUARE RESIDENCES,"2,900,000","1,496.2","1,938",Jul-24,KITCHENER LINK,Resale,Strata,139,"20,863",-,Condominium,1,Freehold,8,Rest of Central Region,01 to 05
 FORTE SUITES,"1,180,000",613.55,"1,923",Jul-24,MERGUI ROAD,Resale,Strata,57,"20,702",-,Apartment,1,Freehold,8,Rest of Central Region,11 to 15
 OXFORD SUITES,"1,523,888",893.41,"1,706",Jul-24,OXFORD ROAD,Resale,Strata,83,"18,360",-,Apartment,1,Freehold,8,Rest of Central Region,06 to 10
-STURDEE RESIDENCES,"1,320,000",656.6,"2,010",Jul-24,BEATTY ROAD,Resale,Strata,61,"21,639",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,11 to 15
 STURDEE RESIDENCES,"1,235,000",570.49,"2,165",Jul-24,BEATTY ROAD,Resale,Strata,53,"23,302",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,21 to 25
+STURDEE RESIDENCES,"1,320,000",656.6,"2,010",Jul-24,BEATTY ROAD,Resale,Strata,61,"21,639",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,11 to 15
 KENTISH GREEN,"1,700,000","1,270.15","1,338",Jul-24,OXFORD ROAD,Resale,Strata,118,"14,407",-,Apartment,1,99 yrs lease commencing from 1995,8,Rest of Central Region,01 to 05
 CITYSCAPE @FARRER PARK,"1,660,000",968.76,"1,714",Jul-24,MERGUI ROAD,Resale,Strata,90,"18,444",-,Condominium,1,Freehold,8,Rest of Central Region,21 to 25
 CITYLIGHTS,"1,450,000",721.19,"2,011",Jul-24,JELLICOE ROAD,Resale,Strata,67,"21,642",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,31 to 35
@@ -614,11 +628,11 @@ STURDEE RESIDENCES,"808,000",419.8,"1,925",Jul-23,BEATTY ROAD,Resale,Strata,39,"
 CITYSCAPE @FARRER PARK,"1,636,888",990.29,"1,653",Jul-23,MERGUI ROAD,Resale,Strata,92,"17,792",-,Condominium,1,Freehold,8,Rest of Central Region,21 to 25
 CITYSCAPE @FARRER PARK,"1,700,000","1,162.51","1,462",Jul-23,MERGUI ROAD,Resale,Strata,108,"15,741",-,Condominium,1,Freehold,8,Rest of Central Region,11 to 15
 CITYLIGHTS,"1,400,000",721.19,"1,941",Jul-23,JELLICOE ROAD,Resale,Strata,67,"20,896",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,11 to 15
-CITYLIGHTS,"2,538,000","1,410.08","1,800",Jul-23,JELLICOE ROAD,Resale,Strata,131,"19,374",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,36 to 40
 CITYLIGHTS,"1,280,000",678.13,"1,888",Jul-23,JELLICOE ROAD,Resale,Strata,63,"20,317",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,11 to 15
 CITYLIGHTS,"1,255,000",688.9,"1,822",Jul-23,JELLICOE ROAD,Resale,Strata,64,"19,609",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,11 to 15
-CITYLIGHTS,"1,680,000",925.7,"1,815",Jul-23,JELLICOE ROAD,Resale,Strata,86,"19,535",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,31 to 35
+CITYLIGHTS,"2,538,000","1,410.08","1,800",Jul-23,JELLICOE ROAD,Resale,Strata,131,"19,374",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,36 to 40
 CITYLIGHTS,"1,640,000",925.7,"1,772",Jul-23,JELLICOE ROAD,Resale,Strata,86,"19,070",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,16 to 20
+CITYLIGHTS,"1,680,000",925.7,"1,815",Jul-23,JELLICOE ROAD,Resale,Strata,86,"19,535",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,31 to 35
 JOOL SUITES,"678,000",387.5,"1,750",Jun-23,SING JOO WALK,Resale,Strata,36,"18,833",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 KENTISH LODGE,"1,280,000","1,022.58","1,252",Jun-23,OXFORD ROAD,Resale,Strata,95,"13,474",-,Apartment,1,99 yrs lease commencing from 1995,8,Rest of Central Region,01 to 05
 KENTISH LODGE,"1,320,000","1,119.46","1,179",Jun-23,OXFORD ROAD,Resale,Strata,104,"12,692",-,Apartment,1,99 yrs lease commencing from 1995,8,Rest of Central Region,01 to 05
@@ -637,16 +651,16 @@ CLYDES RESIDENCE,"1,890,000","1,668.42","1,133",Jun-23,MERGUI ROAD,Resale,Strata
 STURDEE RESIDENCES,"888,000",419.8,"2,115",Jun-23,BEATTY ROAD,Resale,Strata,39,"22,769",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,16 to 20
 STURDEE RESIDENCES,"1,180,000",570.49,"2,068",Jun-23,BEATTY ROAD,Resale,Strata,53,"22,264",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,11 to 15
 CARLYX GREEN,"1,400,000",936.47,"1,495",Jun-23,CARLISLE ROAD,Resale,Strata,87,"16,092",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-CITYLIGHTS,"1,050,000",559.73,"1,876",Jun-23,JELLICOE ROAD,Resale,Strata,52,"20,192",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,26 to 30
 CITYLIGHTS,"1,228,000",678.13,"1,811",Jun-23,JELLICOE ROAD,Resale,Strata,63,"19,492",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,16 to 20
+CITYLIGHTS,"1,050,000",559.73,"1,876",Jun-23,JELLICOE ROAD,Resale,Strata,52,"20,192",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,26 to 30
 RESIDENTIAL APARTMENTS,"1,400,888","1,022.58","1,370",May-23,FLANDERS SQUARE,Resale,Strata,95,"14,746",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 RESIDENTIAL APARTMENTS,"1,840,000","1,729.77","1,064",May-23,SING AVENUE,Resale,Land,160.7,"11,450",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 JOOL SUITES,"710,000",409.03,"1,736",May-23,SING JOO WALK,Resale,Strata,38,"18,684",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 RACE COURSE 138,"660,000",419.8,"1,572",May-23,RACE COURSE ROAD,Resale,Strata,39,"16,923",-,Apartment,1,Freehold,8,Rest of Central Region,06 to 10
 PARC SOMME,"600,000",355.21,"1,689",May-23,SOMME ROAD,Resale,Strata,33,"18,182",-,Apartment,1,99 yrs lease commencing from 2008,8,Rest of Central Region,01 to 05
 THE MERLOT,"1,320,000",882.65,"1,495",May-23,KENG LEE ROAD,Resale,Strata,82,"16,098",-,Apartment,1,Freehold,8,Rest of Central Region,06 to 10
-RANGOON 88,"690,000",419.8,"1,644",May-23,RANGOON ROAD,Resale,Strata,39,"17,692",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 RANGOON 88,"850,000",559.73,"1,519",May-23,RANGOON ROAD,Resale,Strata,52,"16,346",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
+RANGOON 88,"690,000",419.8,"1,644",May-23,RANGOON ROAD,Resale,Strata,39,"17,692",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 CAVAN SUITES,"820,000",462.85,"1,772",May-23,CAVAN ROAD,Resale,Strata,43,"19,070",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 CITY SQUARE RESIDENCES,"2,475,000","1,216.33","2,035",May-23,KITCHENER LINK,Resale,Strata,113,"21,903",-,Condominium,1,Freehold,8,Rest of Central Region,16 to 20
 CITY SQUARE RESIDENCES,"1,750,000",839.59,"2,084",May-23,KITCHENER LINK,Resale,Strata,78,"22,436",-,Condominium,1,Freehold,8,Rest of Central Region,16 to 20
@@ -713,13 +727,13 @@ CITY SQUARE RESIDENCES,"1,730,000",861.12,"2,009",Mar-23,KITCHENER LINK,Resale,S
 OXFORD SUITES,"1,750,000","1,140.98","1,534",Mar-23,OXFORD ROAD,Resale,Strata,106,"16,509",-,Apartment,1,Freehold,8,Rest of Central Region,11 to 15
 THE CITRON RESIDENCES,"1,300,000",742.72,"1,750",Mar-23,MARNE ROAD,Resale,Strata,69,"18,841",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 PICCADILLY GRAND,"3,126,000","1,582.31","1,976",Mar-23,NORTHUMBERLAND ROAD,New Sale,Strata,147,"21,265",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"2,863,000","1,377.79","2,078",Mar-23,NORTHUMBERLAND ROAD,New Sale,Strata,128,"22,367",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"2,827,000","1,377.79","2,052",Mar-23,NORTHUMBERLAND ROAD,New Sale,Strata,128,"22,086",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"3,086,000","1,582.31","1,950",Mar-23,NORTHUMBERLAND ROAD,New Sale,Strata,147,"20,993",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 PICCADILLY GRAND,"3,296,000","1,679.18","1,963",Mar-23,NORTHUMBERLAND ROAD,New Sale,Strata,156,"21,128",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
 PICCADILLY GRAND,"2,841,000","1,388.56","2,046",Mar-23,NORTHUMBERLAND ROAD,New Sale,Strata,129,"22,023",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 PICCADILLY GRAND,"3,106,000","1,582.31","1,963",Mar-23,NORTHUMBERLAND ROAD,New Sale,Strata,147,"21,129",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
 PICCADILLY GRAND,"2,876,000","1,410.08","2,040",Mar-23,NORTHUMBERLAND ROAD,New Sale,Strata,131,"21,954",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"2,863,000","1,377.79","2,078",Mar-23,NORTHUMBERLAND ROAD,New Sale,Strata,128,"22,367",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"2,827,000","1,377.79","2,052",Mar-23,NORTHUMBERLAND ROAD,New Sale,Strata,128,"22,086",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"3,086,000","1,582.31","1,950",Mar-23,NORTHUMBERLAND ROAD,New Sale,Strata,147,"20,993",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 SUITES @ OWEN,"900,000",624.31,"1,442",Mar-23,OWEN ROAD,Resale,Strata,58,"15,517",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 THE URBANITE,"1,040,000",656.6,"1,584",Mar-23,HERTFORD ROAD,Resale,Strata,61,"17,049",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 STURDEE RESIDENCES,"1,450,000",721.19,"2,011",Mar-23,BEATTY ROAD,Resale,Strata,67,"21,642",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,16 to 20
@@ -747,8 +761,8 @@ PICCADILLY GRAND,"2,877,000","1,388.56","2,072",Feb-23,NORTHUMBERLAND ROAD,New S
 TYRWHITT 139,"780,000",495.14,"1,575",Feb-23,TYRWHITT ROAD,Resale,Strata,46,"16,957",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 28 RC SUITES,"760,000",441.32,"1,722",Feb-23,RACE COURSE LANE,Resale,Strata,41,"18,537",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 STURDEE RESIDENCES,"865,000",419.8,"2,061",Feb-23,BEATTY ROAD,Resale,Strata,39,"22,179",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,21 to 25
-STURDEE RESIDENCES,"2,030,000","1,033.34","1,964",Feb-23,BEATTY ROAD,Resale,Strata,96,"21,146",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,21 to 25
 STURDEE RESIDENCES,"1,540,000",828.83,"1,858",Feb-23,BEATTY ROAD,Resale,Strata,77,"20,000",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,01 to 05
+STURDEE RESIDENCES,"2,030,000","1,033.34","1,964",Feb-23,BEATTY ROAD,Resale,Strata,96,"21,146",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,21 to 25
 KENTISH GREEN,"1,300,000","1,076.4","1,208",Feb-23,OXFORD ROAD,Resale,Strata,100,"13,000",-,Apartment,1,99 yrs lease commencing from 1995,8,Rest of Central Region,01 to 05
 CITYLIGHTS,"3,800,000","3,218.44","1,181",Feb-23,JELLICOE ROAD,Resale,Strata,299,"12,709",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,01 to 05
 CITYLIGHTS,"1,038,000",559.73,"1,854",Feb-23,JELLICOE ROAD,Resale,Strata,52,"19,962",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,21 to 25
@@ -819,8 +833,8 @@ KENT RESIDENCES,"758,000",505.91,"1,498",Sep-22,KENT ROAD,Resale,Strata,47,"16,1
 KERRISDALE,"2,538,000","1,926.76","1,317",Sep-22,STURDEE ROAD,Resale,Strata,179,"14,179",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,26 to 30
 KERRISDALE,"1,350,000",990.29,"1,363",Sep-22,STURDEE ROAD,Resale,Strata,92,"14,674",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,16 to 20
 KERRISDALE,"1,710,000","1,259.39","1,358",Sep-22,STURDEE ROAD,Resale,Strata,117,"14,615",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,11 to 15
-CITY SQUARE RESIDENCES,"2,400,000","1,194.8","2,009",Sep-22,KITCHENER LINK,Resale,Strata,111,"21,622",-,Condominium,1,Freehold,8,Rest of Central Region,26 to 30
 CITY SQUARE RESIDENCES,"2,298,888","1,205.57","1,907",Sep-22,KITCHENER LINK,Resale,Strata,112,"20,526",-,Condominium,1,Freehold,8,Rest of Central Region,21 to 25
+CITY SQUARE RESIDENCES,"2,400,000","1,194.8","2,009",Sep-22,KITCHENER LINK,Resale,Strata,111,"21,622",-,Condominium,1,Freehold,8,Rest of Central Region,26 to 30
 URBAN LOFTS,"810,000",656.6,"1,234",Sep-22,RANGOON ROAD,Resale,Strata,61,"13,279",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 FORTE SUITES,"1,100,000",613.55,"1,793",Sep-22,MERGUI ROAD,Resale,Strata,57,"19,298",-,Apartment,1,Freehold,8,Rest of Central Region,06 to 10
 PICCADILLY GRAND,"2,860,000","1,388.56","2,060",Sep-22,NORTHUMBERLAND ROAD,New Sale,Strata,129,"22,171",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
@@ -871,8 +885,8 @@ CITY LOFT,"555,000",322.92,"1,719",Jul-22,RACE COURSE ROAD,Resale,Strata,30,"18,
 CITY SQUARE RESIDENCES,"2,280,000","1,194.8","1,908",Jul-22,KITCHENER LINK,Resale,Strata,111,"20,541",-,Condominium,1,Freehold,8,Rest of Central Region,16 to 20
 CITY SQUARE RESIDENCES,"3,080,000","1,517.72","2,029",Jul-22,KITCHENER LINK,Resale,Strata,141,"21,844",-,Condominium,1,Freehold,8,Rest of Central Region,21 to 25
 OXFORD SUITES,"1,380,000",893.41,"1,545",Jul-22,OXFORD ROAD,Resale,Strata,83,"16,627",-,Apartment,1,Freehold,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"3,176,000","1,582.31","2,007",Jul-22,NORTHUMBERLAND ROAD,New Sale,Strata,147,"21,605",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
 PICCADILLY GRAND,"2,756,000","1,377.79","2,000",Jul-22,NORTHUMBERLAND ROAD,New Sale,Strata,128,"21,531",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"3,176,000","1,582.31","2,007",Jul-22,NORTHUMBERLAND ROAD,New Sale,Strata,147,"21,605",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
 PICCADILLY GRAND,"2,774,000","1,377.79","2,013",Jul-22,NORTHUMBERLAND ROAD,New Sale,Strata,128,"21,672",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 PICCADILLY GRAND,"2,851,000","1,388.56","2,053",Jul-22,NORTHUMBERLAND ROAD,New Sale,Strata,129,"22,101",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 PICCADILLY GRAND,"2,358,000","1,076.4","2,191",Jul-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"23,580",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
@@ -925,41 +939,6 @@ CITY SQUARE RESIDENCES,"1,635,800",839.59,"1,948",May-22,KITCHENER LINK,Resale,S
 URBAN LOFTS,"925,000",764.24,"1,210",May-22,RANGOON ROAD,Resale,Strata,71,"13,028",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 PICCADILLY GRAND,"1,563,000",710.42,"2,200",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"23,682",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
 PICCADILLY GRAND,"2,806,000","1,388.56","2,021",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,129,"21,752",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"3,118,000","1,657.66","1,881",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,154,"20,247",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"2,941,000","1,388.56","2,118",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,129,"22,798",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,410,000",645.84,"2,183",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,500",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,466,000",645.84,"2,270",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,433",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,426,000",645.84,"2,208",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,767",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,452,000",645.84,"2,248",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,200",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,433,000",645.84,"2,219",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,883",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,487,000",645.84,"2,302",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,783",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,405,000",645.84,"2,175",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,417",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,391,000",645.84,"2,154",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,183",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,384,000",645.84,"2,143",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,067",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,419,000",645.84,"2,197",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,650",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,501,000",645.84,"2,324",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"25,017",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"1,525,000",645.84,"2,361",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"25,417",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,459,000",645.84,"2,259",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,317",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,480,000",645.84,"2,292",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,667",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,494,000",645.84,"2,313",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,900",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"1,375,000",645.84,"2,129",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"22,917",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"1,417,000",645.84,"2,194",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,617",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,445,000",645.84,"2,237",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,083",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,382,000",645.84,"2,140",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,033",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"1,348,000",645.84,"2,087",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"22,467",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"1,369,000",645.84,"2,120",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"22,817",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,502,000",645.84,"2,326",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"25,033",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,481,000",645.84,"2,293",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,683",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,435,000",645.84,"2,222",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,917",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,416,000",645.84,"2,192",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,600",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,362,000",645.84,"2,109",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"22,700",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,442,000",645.84,"2,233",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,033",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,399,000",645.84,"2,166",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,317",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,365,000",645.84,"2,114",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"22,750",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"2,792,000","1,377.79","2,026",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,128,"21,813",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"2,362,000","1,097.93","2,151",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,102,"23,157",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"2,350,000","1,076.4","2,183",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"23,500",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"3,028,000","1,582.31","1,914",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,147,"20,599",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
 PICCADILLY GRAND,"2,285,000","1,087.16","2,102",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,101,"22,624",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
 PICCADILLY GRAND,"2,316,000","1,087.16","2,130",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,101,"22,931",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
 PICCADILLY GRAND,"2,292,000","1,087.16","2,108",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,101,"22,693",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
@@ -1021,15 +1000,41 @@ PICCADILLY GRAND,"2,326,000","1,076.4","2,161",May-22,NORTHUMBERLAND ROAD,New Sa
 PICCADILLY GRAND,"2,270,000","1,076.4","2,109",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"22,700",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 PICCADILLY GRAND,"2,286,000","1,076.4","2,124",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"22,860",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
 PICCADILLY GRAND,"2,294,000","1,076.4","2,131",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"22,940",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"3,196,000","1,582.31","2,020",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,147,"21,741",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"3,226,000","1,582.31","2,039",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,147,"21,946",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"3,206,000","1,582.31","2,026",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,147,"21,810",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"3,216,000","1,582.31","2,032",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,147,"21,878",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"3,032,000","1,410.08","2,150",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,131,"23,145",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"2,913,000","1,410.08","2,066",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,131,"22,237",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"2,940,000","1,410.08","2,085",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,131,"22,443",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"3,014,000","1,410.08","2,137",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,131,"23,008",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"2,895,000","1,410.08","2,053",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,131,"22,099",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"3,118,000","1,657.66","1,881",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,154,"20,247",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"2,941,000","1,388.56","2,118",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,129,"22,798",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,410,000",645.84,"2,183",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,500",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,466,000",645.84,"2,270",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,433",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,426,000",645.84,"2,208",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,767",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,452,000",645.84,"2,248",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,200",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,433,000",645.84,"2,219",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,883",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,487,000",645.84,"2,302",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,783",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,405,000",645.84,"2,175",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,417",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,391,000",645.84,"2,154",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,183",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,384,000",645.84,"2,143",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,067",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,419,000",645.84,"2,197",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,650",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,501,000",645.84,"2,324",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"25,017",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"1,525,000",645.84,"2,361",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"25,417",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,459,000",645.84,"2,259",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,317",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,480,000",645.84,"2,292",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,667",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,494,000",645.84,"2,313",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,900",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"1,375,000",645.84,"2,129",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"22,917",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"1,417,000",645.84,"2,194",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,617",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,445,000",645.84,"2,237",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,083",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,382,000",645.84,"2,140",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,033",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"1,348,000",645.84,"2,087",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"22,467",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"1,369,000",645.84,"2,120",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"22,817",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,502,000",645.84,"2,326",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"25,033",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,481,000",645.84,"2,293",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,683",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,435,000",645.84,"2,222",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,917",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,416,000",645.84,"2,192",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,600",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,362,000",645.84,"2,109",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"22,700",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,442,000",645.84,"2,233",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"24,033",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,399,000",645.84,"2,166",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"23,317",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,365,000",645.84,"2,114",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,60,"22,750",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"2,792,000","1,377.79","2,026",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,128,"21,813",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"2,362,000","1,097.93","2,151",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,102,"23,157",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"2,350,000","1,076.4","2,183",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"23,500",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"3,028,000","1,582.31","1,914",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,147,"20,599",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
 PICCADILLY GRAND,"2,334,000","1,076.4","2,168",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"23,340",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
 PICCADILLY GRAND,"2,270,000","1,076.4","2,109",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"22,700",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 PICCADILLY GRAND,"2,230,000","1,076.4","2,072",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"22,300",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
@@ -1061,87 +1066,15 @@ PICCADILLY GRAND,"1,526,000",710.42,"2,148",May-22,NORTHUMBERLAND ROAD,New Sale,
 PICCADILLY GRAND,"1,610,000",710.42,"2,266",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"24,394",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
 PICCADILLY GRAND,"3,196,000","1,582.31","2,020",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,147,"21,741",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
 PICCADILLY GRAND,"3,088,000","1,582.31","1,952",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,147,"21,007",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"2,314,000","1,076.4","2,150",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"23,140",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,249,000",516.67,"2,417",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"26,021",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"1,146,000",516.67,"2,218",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"23,875",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,170,000",516.67,"2,264",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,375",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,255,000",516.67,"2,429",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"26,146",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"1,492,000",678.13,"2,200",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"23,683",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,499,000",678.13,"2,210",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"23,794",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,415,000",678.13,"2,087",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"22,460",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"1,443,000",678.13,"2,128",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"22,905",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,429,000",678.13,"2,107",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"22,683",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,478,000",678.13,"2,180",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"23,460",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,527,000",678.13,"2,252",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"24,238",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"1,520,000",678.13,"2,241",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"24,127",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,450,000",678.13,"2,138",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"23,016",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,464,000",678.13,"2,159",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"23,238",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,634,000",828.83,"1,971",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,77,"21,221",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"1,513,000",678.13,"2,231",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"24,016",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,485,000",678.13,"2,190",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"23,571",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,534,000",678.13,"2,262",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"24,349",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"1,457,000",678.13,"2,149",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"23,127",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,471,000",678.13,"2,169",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"23,349",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,408,000",678.13,"2,076",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"22,349",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"1,443,000",678.13,"2,128",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"22,905",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,559,000",678.13,"2,299",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"24,746",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,422,000",678.13,"2,097",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"22,571",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,064,000",484.38,"2,197",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"23,644",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"1,094,000",484.38,"2,259",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,311",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,588,000",710.42,"2,235",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"24,061",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,725,000",871.88,"1,978",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,81,"21,296",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"1,454,000",710.42,"2,047",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"22,030",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"2,318,000","1,076.4","2,153",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"23,180",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"2,190,000","1,076.4","2,035",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"21,900",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"2,350,000","1,076.4","2,183",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"23,500",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"2,180,000","1,076.4","2,025",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"21,800",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"2,230,000","1,076.4","2,072",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"22,300",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"2,238,000","1,076.4","2,079",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"22,380",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"2,222,000","1,076.4","2,064",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"22,220",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,468,000",710.42,"2,066",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"22,242",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,567,000",710.42,"2,206",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"23,742",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,461,000",710.42,"2,057",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"22,136",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"1,576,000",710.42,"2,218",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"23,879",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,569,000",710.42,"2,209",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"23,773",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,135,000",516.67,"2,197",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"23,646",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"1,604,000",710.42,"2,258",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"24,303",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,560,000",710.42,"2,196",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"23,636",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,604,000",710.42,"2,258",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"24,303",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,606,000",710.42,"2,261",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"24,333",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,489,000",710.42,"2,096",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"22,561",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,489,000",710.42,"2,096",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"22,561",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,496,000",710.42,"2,106",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"22,667",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,553,000",710.42,"2,186",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"23,530",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,620,000",710.42,"2,280",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"24,545",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"1,618,000",710.42,"2,278",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"24,515",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"1,503,000",710.42,"2,116",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"22,773",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,475,000",710.42,"2,076",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"22,348",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"2,765,000","1,377.79","2,007",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,128,"21,602",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"2,738,000","1,377.79","1,987",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,128,"21,391",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"2,801,000","1,377.79","2,033",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,128,"21,883",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,081,000",484.38,"2,232",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,022",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,063,000",484.38,"2,195",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"23,622",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"1,111,000",484.38,"2,294",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,689",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,129,000",484.38,"2,331",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"25,089",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,075,000",484.38,"2,219",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"23,889",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"2,958,000","1,410.08","2,098",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,131,"22,580",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,356,000",688.9,"1,968",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,64,"21,188",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"1,200,000",516.67,"2,323",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,000",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,164,000",516.67,"2,253",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,250",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,206,000",516.67,"2,334",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,125",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,134,000",516.67,"2,195",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"23,625",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"1,176,000",516.67,"2,276",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,500",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,225,000",516.67,"2,371",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,521",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,194,000",516.67,"2,311",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,875",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,237,000",516.67,"2,394",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,771",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,140,000",516.67,"2,206",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"23,750",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"1,237,000",516.67,"2,394",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,771",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,230,000",516.67,"2,381",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,625",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,128,000",516.67,"2,183",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"23,500",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"1,182,000",516.67,"2,288",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,625",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,164,000",516.67,"2,253",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,250",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,188,000",516.67,"2,299",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,750",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,152,000",516.67,"2,230",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,000",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"3,196,000","1,582.31","2,020",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,147,"21,741",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"3,226,000","1,582.31","2,039",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,147,"21,946",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"3,206,000","1,582.31","2,026",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,147,"21,810",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"3,216,000","1,582.31","2,032",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,147,"21,878",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"3,032,000","1,410.08","2,150",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,131,"23,145",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"2,913,000","1,410.08","2,066",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,131,"22,237",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"2,940,000","1,410.08","2,085",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,131,"22,443",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"3,014,000","1,410.08","2,137",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,131,"23,008",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"2,895,000","1,410.08","2,053",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,131,"22,099",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 PICCADILLY GRAND,"2,517,000","1,345.5","1,871",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,125,"20,136",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
 PICCADILLY GRAND,"2,302,000","1,076.4","2,139",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"23,020",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
 PICCADILLY GRAND,"2,254,000","1,076.4","2,094",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"22,540",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
@@ -1172,6 +1105,29 @@ PICCADILLY GRAND,"1,130,000",484.38,"2,333",May-22,NORTHUMBERLAND ROAD,New Sale,
 PICCADILLY GRAND,"1,200,000",484.38,"2,477",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"26,667",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
 PICCADILLY GRAND,"1,070,000",484.38,"2,209",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"23,778",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
 PICCADILLY GRAND,"1,118,000",484.38,"2,308",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,844",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,117,000",484.38,"2,306",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,822",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,099,000",484.38,"2,269",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,422",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,099,000",484.38,"2,269",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,422",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,123,000",484.38,"2,318",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,956",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,183,000",484.38,"2,442",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"26,289",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"1,189,000",484.38,"2,455",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"26,422",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"1,087,000",484.38,"2,244",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,156",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,159,000",484.38,"2,393",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"25,756",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,135,000",484.38,"2,343",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"25,222",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,159,000",484.38,"2,393",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"25,756",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,141,000",484.38,"2,356",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"25,356",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,147,000",484.38,"2,368",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"25,489",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,273,000",624.31,"2,039",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,58,"21,948",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"1,105,000",484.38,"2,281",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,556",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,177,000",484.38,"2,430",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"26,156",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,069,000",484.38,"2,207",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"23,756",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"1,176,000",516.67,"2,276",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,500",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,380,000",688.9,"2,003",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,64,"21,563",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"1,248,000",516.67,"2,415",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"26,000",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,170,000",516.67,"2,264",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,375",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,274,000",516.67,"2,466",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"26,542",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,212,000",516.67,"2,346",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,250",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,206,000",516.67,"2,334",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,125",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
 PICCADILLY GRAND,"1,188,000",516.67,"2,299",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,750",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 PICCADILLY GRAND,"1,230,000",516.67,"2,381",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,625",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
 PICCADILLY GRAND,"1,188,000",516.67,"2,299",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,750",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
@@ -1180,6 +1136,69 @@ PICCADILLY GRAND,"1,164,000",516.67,"2,253",May-22,NORTHUMBERLAND ROAD,New Sale,
 PICCADILLY GRAND,"1,158,000",516.67,"2,241",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,125",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
 PICCADILLY GRAND,"1,266,000",516.67,"2,450",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"26,375",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
 PICCADILLY GRAND,"1,254,000",516.67,"2,427",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"26,125",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"2,314,000","1,076.4","2,150",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"23,140",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,249,000",516.67,"2,417",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"26,021",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"1,146,000",516.67,"2,218",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"23,875",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,170,000",516.67,"2,264",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,375",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,255,000",516.67,"2,429",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"26,146",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"1,492,000",678.13,"2,200",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"23,683",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,499,000",678.13,"2,210",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"23,794",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,415,000",678.13,"2,087",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"22,460",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"1,443,000",678.13,"2,128",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"22,905",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,429,000",678.13,"2,107",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"22,683",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,478,000",678.13,"2,180",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"23,460",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,527,000",678.13,"2,252",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"24,238",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"1,520,000",678.13,"2,241",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"24,127",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,450,000",678.13,"2,138",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"23,016",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,464,000",678.13,"2,159",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"23,238",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,634,000",828.83,"1,971",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,77,"21,221",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"1,513,000",678.13,"2,231",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"24,016",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,485,000",678.13,"2,190",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"23,571",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,534,000",678.13,"2,262",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"24,349",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"1,457,000",678.13,"2,149",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"23,127",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,471,000",678.13,"2,169",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"23,349",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,408,000",678.13,"2,076",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"22,349",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"1,443,000",678.13,"2,128",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"22,905",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,559,000",678.13,"2,299",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"24,746",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,422,000",678.13,"2,097",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,63,"22,571",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"2,318,000","1,076.4","2,153",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"23,180",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"2,190,000","1,076.4","2,035",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"21,900",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"2,350,000","1,076.4","2,183",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"23,500",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"2,180,000","1,076.4","2,025",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"21,800",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"2,230,000","1,076.4","2,072",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"22,300",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"2,238,000","1,076.4","2,079",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"22,380",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"2,222,000","1,076.4","2,064",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,100,"22,220",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,064,000",484.38,"2,197",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"23,644",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"1,094,000",484.38,"2,259",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,311",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,588,000",710.42,"2,235",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"24,061",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,725,000",871.88,"1,978",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,81,"21,296",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"1,454,000",710.42,"2,047",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"22,030",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"1,468,000",710.42,"2,066",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"22,242",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,567,000",710.42,"2,206",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"23,742",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,461,000",710.42,"2,057",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"22,136",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"1,576,000",710.42,"2,218",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"23,879",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,569,000",710.42,"2,209",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"23,773",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,135,000",516.67,"2,197",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"23,646",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"1,604,000",710.42,"2,258",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"24,303",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,560,000",710.42,"2,196",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"23,636",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,604,000",710.42,"2,258",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"24,303",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,606,000",710.42,"2,261",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"24,333",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,489,000",710.42,"2,096",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"22,561",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,489,000",710.42,"2,096",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"22,561",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,496,000",710.42,"2,106",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"22,667",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,553,000",710.42,"2,186",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"23,530",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,620,000",710.42,"2,280",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"24,545",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"1,618,000",710.42,"2,278",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"24,515",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"1,503,000",710.42,"2,116",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"22,773",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,475,000",710.42,"2,076",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,66,"22,348",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"2,765,000","1,377.79","2,007",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,128,"21,602",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"2,738,000","1,377.79","1,987",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,128,"21,391",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"2,801,000","1,377.79","2,033",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,128,"21,883",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,081,000",484.38,"2,232",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,022",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,063,000",484.38,"2,195",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"23,622",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"1,111,000",484.38,"2,294",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,689",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,129,000",484.38,"2,331",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"25,089",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,075,000",484.38,"2,219",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"23,889",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
 PICCADILLY GRAND,"1,200,000",516.67,"2,323",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,000",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
 PICCADILLY GRAND,"1,248,000",516.67,"2,415",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"26,000",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
 PICCADILLY GRAND,"1,218,000",516.67,"2,357",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,375",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
@@ -1204,6 +1223,24 @@ PICCADILLY GRAND,"1,916,000",882.65,"2,171",May-22,NORTHUMBERLAND ROAD,New Sale,
 PICCADILLY GRAND,"1,860,000",882.65,"2,107",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,82,"22,683",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
 PICCADILLY GRAND,"1,828,000",882.65,"2,071",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,82,"22,293",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 PICCADILLY GRAND,"2,261,000","1,087.16","2,080",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,101,"22,386",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,356,000",688.9,"1,968",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,64,"21,188",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
+PICCADILLY GRAND,"1,200,000",516.67,"2,323",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,000",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,164,000",516.67,"2,253",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,250",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,206,000",516.67,"2,334",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,125",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,134,000",516.67,"2,195",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"23,625",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"1,176,000",516.67,"2,276",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,500",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,225,000",516.67,"2,371",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,521",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,194,000",516.67,"2,311",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,875",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,237,000",516.67,"2,394",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,771",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,140,000",516.67,"2,206",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"23,750",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"1,237,000",516.67,"2,394",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,771",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,230,000",516.67,"2,381",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,625",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
+PICCADILLY GRAND,"1,128,000",516.67,"2,183",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"23,500",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
+PICCADILLY GRAND,"1,182,000",516.67,"2,288",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,625",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,164,000",516.67,"2,253",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,250",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"1,188,000",516.67,"2,299",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,750",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
+PICCADILLY GRAND,"1,152,000",516.67,"2,230",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,000",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
+PICCADILLY GRAND,"2,958,000","1,410.08","2,098",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,131,"22,580",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
 PICCADILLY GRAND,"2,325,000","1,087.16","2,139",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,101,"23,020",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
 PICCADILLY GRAND,"2,237,000","1,087.16","2,058",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,101,"22,149",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
 PICCADILLY GRAND,"2,245,000","1,087.16","2,065",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,101,"22,228",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
@@ -1211,35 +1248,12 @@ PICCADILLY GRAND,"2,317,000","1,087.16","2,131",May-22,NORTHUMBERLAND ROAD,New S
 PICCADILLY GRAND,"2,197,000","1,087.16","2,021",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,101,"21,752",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
 PICCADILLY GRAND,"2,357,000","1,087.16","2,168",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,101,"23,337",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
 PICCADILLY GRAND,"2,228,000","1,087.16","2,049",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,101,"22,059",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"1,117,000",484.38,"2,306",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,822",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,099,000",484.38,"2,269",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,422",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,099,000",484.38,"2,269",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,422",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,123,000",484.38,"2,318",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,956",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,183,000",484.38,"2,442",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"26,289",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"1,189,000",484.38,"2,455",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"26,422",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"1,087,000",484.38,"2,244",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,156",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,159,000",484.38,"2,393",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"25,756",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,135,000",484.38,"2,343",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"25,222",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,159,000",484.38,"2,393",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"25,756",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,141,000",484.38,"2,356",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"25,356",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,147,000",484.38,"2,368",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"25,489",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,273,000",624.31,"2,039",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,58,"21,948",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"1,105,000",484.38,"2,281",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"24,556",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,177,000",484.38,"2,430",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"26,156",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,069,000",484.38,"2,207",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,45,"23,756",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,01 to 05
-PICCADILLY GRAND,"1,176,000",516.67,"2,276",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,500",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,380,000",688.9,"2,003",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,64,"21,563",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,21 to 25
-PICCADILLY GRAND,"1,248,000",516.67,"2,415",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"26,000",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,170,000",516.67,"2,264",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"24,375",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,06 to 10
-PICCADILLY GRAND,"1,274,000",516.67,"2,466",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"26,542",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,16 to 20
-PICCADILLY GRAND,"1,212,000",516.67,"2,346",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,250",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
-PICCADILLY GRAND,"1,206,000",516.67,"2,334",May-22,NORTHUMBERLAND ROAD,New Sale,Strata,48,"25,125",-,Apartment,1,99 yrs lease commencing from 2021,8,Rest of Central Region,11 to 15
 TYRWHITT 139,"829,998",538.2,"1,542",May-22,TYRWHITT ROAD,Resale,Strata,50,"16,600",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 TYRWHITT 139,"600,000",344.45,"1,742",May-22,TYRWHITT ROAD,Resale,Strata,32,"18,750",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 1953,"1,888,000",893.41,"2,113",May-22,TESSENSOHN ROAD,New Sale,Strata,83,"22,747",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 1953,"1,242,000",613.55,"2,024",May-22,TESSENSOHN ROAD,New Sale,Strata,57,"21,789",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-STURDEE RESIDENCES,"815,000",419.8,"1,941",May-22,BEATTY ROAD,Resale,Strata,39,"20,897",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,06 to 10
 STURDEE RESIDENCES,"1,230,000",656.6,"1,873",May-22,BEATTY ROAD,Resale,Strata,61,"20,164",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,11 to 15
+STURDEE RESIDENCES,"815,000",419.8,"1,941",May-22,BEATTY ROAD,Resale,Strata,39,"20,897",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,06 to 10
 STURDEE RESIDENCES,"1,320,000",721.19,"1,830",May-22,BEATTY ROAD,Resale,Strata,67,"19,701",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,06 to 10
 STURDEE RESIDENCES,"1,820,000","1,033.34","1,761",May-22,BEATTY ROAD,Resale,Strata,96,"18,958",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,06 to 10
 STURDEE RESIDENCES,"1,398,888",721.19,"1,940",May-22,BEATTY ROAD,Resale,Strata,67,"20,879",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,21 to 25
@@ -1254,8 +1268,8 @@ CITYLIGHTS,"1,538,888",925.7,"1,662",May-22,JELLICOE ROAD,Resale,Strata,86,"17,8
 HERTFORD COLLECTION,"1,408,000","1,097.93","1,282",May-22,HERTFORD ROAD,Resale,Strata,102,"13,804",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 MERA SPRINGS,"2,070,000","1,227.1","1,687",May-22,CARLISLE ROAD,Resale,Strata,114,"18,158",-,Condominium,1,Freehold,8,Rest of Central Region,11 to 15
 CITIGATE RESIDENCE,"1,038,000",753.48,"1,378",May-22,RANGOON ROAD,Resale,Strata,70,"14,829",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-UPTOWN @ FARRER,"3,000,000","1,948.28","1,540",Apr-22,PERUMAL ROAD,New Sale,Strata,181,"16,575",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,01 to 05
 UPTOWN @ FARRER,"3,900,000","2,271.2","1,717",Apr-22,PERUMAL ROAD,New Sale,Strata,211,"18,483",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,21 to 25
+UPTOWN @ FARRER,"3,000,000","1,948.28","1,540",Apr-22,PERUMAL ROAD,New Sale,Strata,181,"16,575",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,01 to 05
 8 FARRER SUITES,"1,600,000",968.76,"1,652",Apr-22,SING JOO WALK,Resale,Strata,90,"17,778",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 JOOL SUITES,"680,000",409.03,"1,662",Apr-22,SING JOO WALK,Resale,Strata,38,"17,895",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 JOOL SUITES,"730,000",462.85,"1,577",Apr-22,SING JOO WALK,Resale,Strata,43,"16,977",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
@@ -1313,8 +1327,8 @@ JOOL SUITES,"670,000",409.03,"1,638",Feb-22,SING JOO WALK,Resale,Strata,38,"17,6
 RESIDENTIAL APARTMENTS,"1,085,000","1,011.82","1,072",Feb-22,SAM LEONG ROAD,Resale,Strata,94,"11,543",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 KENTISH LODGE,"1,385,000","1,259.39","1,100",Feb-22,OXFORD ROAD,Resale,Strata,117,"11,838",-,Apartment,1,99 yrs lease commencing from 1995,8,Rest of Central Region,01 to 05
 KERRISDALE,"1,525,000","1,280.92","1,191",Feb-22,STURDEE ROAD,Resale,Strata,119,"12,815",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,11 to 15
-KERRISDALE,"1,300,000",990.29,"1,313",Feb-22,STURDEE ROAD,Resale,Strata,92,"14,130",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,26 to 30
 KERRISDALE,"1,600,000","1,270.15","1,260",Feb-22,STURDEE ROAD,Resale,Strata,118,"13,559",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,11 to 15
+KERRISDALE,"1,300,000",990.29,"1,313",Feb-22,STURDEE ROAD,Resale,Strata,92,"14,130",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,26 to 30
 CITY SQUARE RESIDENCES,"1,680,000",839.59,"2,001",Feb-22,KITCHENER LINK,Resale,Strata,78,"21,538",-,Condominium,1,Freehold,8,Rest of Central Region,16 to 20
 TYRWHITT 139,"830,000",731.95,"1,134",Feb-22,TYRWHITT ROAD,Resale,Strata,68,"12,206",-,Apartment,1,Freehold,8,Rest of Central Region,06 to 10
 STURDEE RESIDENCES,"1,580,000",936.47,"1,687",Feb-22,BEATTY ROAD,Resale,Strata,87,"18,161",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,06 to 10
@@ -1343,9 +1357,9 @@ CITY LOFT,"645,000",419.8,"1,536",Dec-21,RACE COURSE ROAD,Resale,Strata,39,"16,5
 CITY SQUARE RESIDENCES,"1,520,000",861.12,"1,765",Dec-21,KITCHENER LINK,Resale,Strata,80,"19,000",-,Condominium,1,Freehold,8,Rest of Central Region,11 to 15
 CITY SQUARE RESIDENCES,"1,503,000",839.59,"1,790",Dec-21,KITCHENER LINK,Resale,Strata,78,"19,269",-,Condominium,1,Freehold,8,Rest of Central Region,11 to 15
 CITY SQUARE RESIDENCES,"2,700,000","1,517.72","1,779",Dec-21,KITCHENER LINK,Resale,Strata,141,"19,149",-,Condominium,1,Freehold,8,Rest of Central Region,11 to 15
+CITY SQUARE RESIDENCES,"1,500,000",839.59,"1,787",Dec-21,KITCHENER LINK,Resale,Strata,78,"19,231",-,Condominium,1,Freehold,8,Rest of Central Region,11 to 15
 CITY SQUARE RESIDENCES,"2,218,000","1,194.8","1,856",Dec-21,KITCHENER LINK,Resale,Strata,111,"19,982",-,Condominium,1,Freehold,8,Rest of Central Region,26 to 30
 CITY SQUARE RESIDENCES,"2,262,000","1,194.8","1,893",Dec-21,KITCHENER LINK,Resale,Strata,111,"20,378",-,Condominium,1,Freehold,8,Rest of Central Region,21 to 25
-CITY SQUARE RESIDENCES,"1,500,000",839.59,"1,787",Dec-21,KITCHENER LINK,Resale,Strata,78,"19,231",-,Condominium,1,Freehold,8,Rest of Central Region,11 to 15
 OXFORD SUITES,"1,400,000",893.41,"1,567",Dec-21,OXFORD ROAD,Resale,Strata,83,"16,867",-,Apartment,1,Freehold,8,Rest of Central Region,11 to 15
 KENTISH COURT,"1,400,000","1,259.39","1,112",Dec-21,OXFORD ROAD,Resale,Strata,117,"11,966",-,Apartment,1,99 yrs lease commencing from 1995,8,Rest of Central Region,01 to 05
 28 RC SUITES,"710,000",452.09,"1,570",Dec-21,RACE COURSE LANE,Resale,Strata,42,"16,905",-,Apartment,1,Freehold,8,Rest of Central Region,06 to 10
@@ -1388,8 +1402,8 @@ CITYSCAPE @FARRER PARK,"1,480,000",968.76,"1,528",Nov-21,MERGUI ROAD,Resale,Stra
 CITYSCAPE @FARRER PARK,"1,920,000","1,377.79","1,394",Nov-21,MERGUI ROAD,Resale,Strata,128,"15,000",-,Condominium,1,Freehold,8,Rest of Central Region,06 to 10
 CITYSCAPE @FARRER PARK,"1,580,000","1,076.4","1,468",Nov-21,MERGUI ROAD,Resale,Strata,100,"15,800",-,Condominium,1,Freehold,8,Rest of Central Region,06 to 10
 CITYSCAPE @FARRER PARK,"1,610,000","1,076.4","1,496",Nov-21,MERGUI ROAD,Resale,Strata,100,"16,100",-,Condominium,1,Freehold,8,Rest of Central Region,16 to 20
-CITYLIGHTS,"2,850,000","1,851.41","1,539",Nov-21,JELLICOE ROAD,Resale,Strata,172,"16,570",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,36 to 40
 CITYLIGHTS,"1,375,000",893.41,"1,539",Nov-21,JELLICOE ROAD,Resale,Strata,83,"16,566",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,06 to 10
+CITYLIGHTS,"2,850,000","1,851.41","1,539",Nov-21,JELLICOE ROAD,Resale,Strata,172,"16,570",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,36 to 40
 CITYLIGHTS,"1,051,500",592.02,"1,776",Nov-21,JELLICOE ROAD,Resale,Strata,55,"19,118",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,31 to 35
 CITYLIGHTS,"1,485,000",871.88,"1,703",Nov-21,JELLICOE ROAD,Resale,Strata,81,"18,333",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,31 to 35
 BLISS REGALIA,"1,250,000",914.94,"1,366",Nov-21,SING AVENUE,Resale,Strata,85,"14,706",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
@@ -1397,49 +1411,22 @@ VANADIUM,"1,728,000","1,280.92","1,349",Nov-21,HERTFORD ROAD,Resale,Strata,119,"
 MERA SPRINGS,"2,038,000","1,291.68","1,578",Nov-21,CARLISLE ROAD,Resale,Strata,120,"16,983",-,Condominium,1,Freehold,8,Rest of Central Region,01 to 05
 UPTOWN @ FARRER,"2,042,000","1,184.04","1,725",Oct-21,PERUMAL ROAD,New Sale,Strata,110,"18,564",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,11 to 15
 UPTOWN @ FARRER,"1,917,000","1,184.04","1,619",Oct-21,PERUMAL ROAD,New Sale,Strata,110,"17,427",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,11 to 15
-UPTOWN @ FARRER,"1,950,000","1,001.05","1,948",Oct-21,PERUMAL ROAD,New Sale,Strata,93,"20,968",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,16 to 20
 UPTOWN @ FARRER,"2,020,000","1,184.04","1,706",Oct-21,PERUMAL ROAD,New Sale,Strata,110,"18,364",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,11 to 15
 UPTOWN @ FARRER,"2,600,000","1,550.02","1,677",Oct-21,PERUMAL ROAD,New Sale,Strata,144,"18,056",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,01 to 05
 UPTOWN @ FARRER,"1,980,000","1,001.05","1,978",Oct-21,PERUMAL ROAD,New Sale,Strata,93,"21,290",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,21 to 25
 PARC SOMME,"581,000",355.21,"1,636",Oct-21,SOMME ROAD,Resale,Strata,33,"17,606",-,Apartment,1,99 yrs lease commencing from 2008,8,Rest of Central Region,01 to 05
-STUDIOS @ MARNE,"770,000",505.91,"1,522",Oct-21,MARNE ROAD,Resale,Strata,47,"16,383",-,Apartment,1,Freehold,8,Rest of Central Region,06 to 10
-KERRISDALE,"2,650,000","2,378.84","1,114",Oct-21,STURDEE ROAD,Resale,Strata,221,"11,991",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,26 to 30
-KERRISDALE,"1,575,000","1,280.92","1,230",Oct-21,STURDEE ROAD,Resale,Strata,119,"13,235",-,Condominium,1,99 yrs lease commencing from 1998,8,Rest of Central Region,21 to 25
 CITY SQUARE RESIDENCES,"925,000",570.49,"1,621",Oct-21,KITCHENER LINK,Resale,Strata,53,"17,453",-,Condominium,1,Freehold,8,Rest of Central Region,01 to 05
 CITY SQUARE RESIDENCES,"1,960,000","1,205.57","1,626",Oct-21,KITCHENER LINK,Resale,Strata,112,"17,500",-,Condominium,1,Freehold,8,Rest of Central Region,01 to 05
-CITY SQUARE RESIDENCES,"1,600,000",871.88,"1,835",Oct-21,KITCHENER LINK,Resale,Strata,81,"19,753",-,Condominium,1,Freehold,8,Rest of Central Region,26 to 30
 CITY SQUARE RESIDENCES,"1,485,000",839.59,"1,769",Oct-21,KITCHENER LINK,Resale,Strata,78,"19,038",-,Condominium,1,Freehold,8,Rest of Central Region,06 to 10
 CITY SQUARE RESIDENCES,"1,620,000",871.88,"1,858",Oct-21,KITCHENER LINK,Resale,Strata,81,"20,000",-,Condominium,1,Freehold,8,Rest of Central Region,21 to 25
 URBAN LOFTS,"660,000",430.56,"1,533",Oct-21,RANGOON ROAD,Resale,Strata,40,"16,500",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-CITY STUDIOS,"820,000",656.6,"1,249",Oct-21,RACE COURSE LANE,Resale,Strata,61,"13,443",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-KENTISH COURT,"1,180,000","1,054.87","1,119",Oct-21,OXFORD ROAD,Resale,Strata,98,"12,041",-,Apartment,1,99 yrs lease commencing from 1995,8,Rest of Central Region,06 to 10
 CLYDES RESIDENCE,"818,000",548.96,"1,490",Oct-21,MERGUI ROAD,Resale,Strata,51,"16,039",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 PRISTINE HEIGHTS,"1,060,000",731.95,"1,448",Oct-21,MERGUI ROAD,Resale,Strata,68,"15,588",-,Apartment,1,Freehold,8,Rest of Central Region,16 to 20
-PRISTINE HEIGHTS,"2,010,000","1,356.26","1,482",Oct-21,MERGUI ROAD,Resale,Strata,126,"15,952",-,Apartment,1,Freehold,8,Rest of Central Region,16 to 20
-STURDEE RESIDENCES,"1,685,000",936.47,"1,799",Oct-21,BEATTY ROAD,Sub Sale,Strata,87,"19,368",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,16 to 20
 STURDEE RESIDENCES,"810,000",419.8,"1,930",Oct-21,BEATTY ROAD,Sub Sale,Strata,39,"20,769",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,11 to 15
 STURDEE RESIDENCES,"1,690,000",936.47,"1,805",Oct-21,BEATTY ROAD,Sub Sale,Strata,87,"19,425",-,Condominium,1,99 yrs lease commencing from 2015,8,Rest of Central Region,06 to 10
-CITYSCAPE @FARRER PARK,"1,480,000","1,076.4","1,375",Oct-21,MERGUI ROAD,Resale,Strata,100,"14,800",-,Condominium,1,Freehold,8,Rest of Central Region,01 to 05
-VOGX,"738,000",538.2,"1,371",Oct-21,DORSET ROAD,Resale,Strata,50,"14,760",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
 CITYLIGHTS,"1,060,000",570.49,"1,858",Oct-21,JELLICOE ROAD,Resale,Strata,53,"20,000",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,31 to 35
-CITYLIGHTS,"2,200,000","1,313.21","1,675",Oct-21,JELLICOE ROAD,Resale,Strata,122,"18,033",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,31 to 35
-CITYLIGHTS,"1,160,000",731.95,"1,585",Oct-21,JELLICOE ROAD,Resale,Strata,68,"17,059",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,11 to 15
 CITYLIGHTS,"950,000",559.73,"1,697",Oct-21,JELLICOE ROAD,Resale,Strata,52,"18,269",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,21 to 25
-CITYLIGHTS,"2,160,000","1,646.89","1,312",Oct-21,JELLICOE ROAD,Resale,Strata,153,"14,118",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,01 to 05
+CITYLIGHTS,"1,160,000",731.95,"1,585",Oct-21,JELLICOE ROAD,Resale,Strata,68,"17,059",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,11 to 15
 CITYLIGHTS,"1,070,000",688.9,"1,553",Oct-21,JELLICOE ROAD,Resale,Strata,64,"16,719",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,06 to 10
-CITYLIGHTS,"1,468,000",871.88,"1,684",Oct-21,JELLICOE ROAD,Resale,Strata,81,"18,123",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,26 to 30
-CITYLIGHTS,"1,475,000",871.88,"1,692",Oct-21,JELLICOE ROAD,Resale,Strata,81,"18,210",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,11 to 15
 CITYLIGHTS,"1,050,000",678.13,"1,548",Oct-21,JELLICOE ROAD,Resale,Strata,63,"16,667",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,11 to 15
 CITIGATE RESIDENCE,"680,000",570.49,"1,192",Oct-21,RANGOON ROAD,Resale,Strata,53,"12,830",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-UPTOWN @ FARRER,"3,162,000","1,646.89","1,920",Sep-21,PERUMAL ROAD,New Sale,Strata,153,"20,667",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,21 to 25
-UPTOWN @ FARRER,"1,960,000","1,001.05","1,958",Sep-21,PERUMAL ROAD,New Sale,Strata,93,"21,075",-,Apartment,1,99 yrs lease commencing from 2017,8,Rest of Central Region,16 to 20
-RANGOON 88,"710,000",441.32,"1,609",Sep-21,RANGOON ROAD,Resale,Strata,41,"17,317",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-RANGOON 88,"675,000",441.32,"1,529",Sep-21,RANGOON ROAD,Resale,Strata,41,"16,463",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-SUITES @ OWEN,"600,000",365.98,"1,639",Sep-21,OWEN ROAD,Resale,Strata,34,"17,647",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-KENTISH COURT,"1,220,000","1,087.16","1,122",Sep-21,OXFORD ROAD,Resale,Strata,101,"12,079",-,Apartment,1,99 yrs lease commencing from 1995,8,Rest of Central Region,01 to 05
-RESIDENTIAL APARTMENTS,"1,700,000","1,883.7",902,Sep-21,RANGOON ROAD,Resale,Strata,175,"9,714",-,Apartment,1,Freehold,8,Rest of Central Region,01 to 05
-CLYDES RESIDENCE,"1,300,000","1,022.58","1,271",Sep-21,MERGUI ROAD,Resale,Strata,95,"13,684",-,Apartment,1,Freehold,8,Rest of Central Region,06 to 10
-CITYLIGHTS,"1,188,888",678.13,"1,753",Sep-21,JELLICOE ROAD,Resale,Strata,63,"18,871",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,16 to 20
-CITYLIGHTS,"2,000,000","1,356.26","1,475",Sep-21,JELLICOE ROAD,Resale,Strata,126,"15,873",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,11 to 15
-CITYLIGHTS,"2,112,000","1,420.85","1,486",Sep-21,JELLICOE ROAD,Resale,Strata,132,"16,000",-,Condominium,1,99 yrs lease commencing from 2004,8,Rest of Central Region,21 to 25
-MERA SPRINGS,"1,620,000","1,065.64","1,520",Sep-21,CARLISLE ROAD,Resale,Strata,99,"16,364",-,Condominium,1,Freehold,8,Rest of Central Region,16 to 20
