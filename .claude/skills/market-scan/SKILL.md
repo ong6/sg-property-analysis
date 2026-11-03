@@ -72,3 +72,12 @@ power; model explains <10% of forward variance, so calibrate confidence.
 python invest.py --update-db --districts 3,5,14,15 --beds 2,3   # refresh only, no report
 python invest.py --list-db                                       # stats + price drops
 ```
+
+## Hand-off to evaluate-condo
+
+During a condo hunt, when this flow ends with a **Buy**, a Neutral whose walk-away price sits within
+a typical negotiation of the ask, or a unit the owner says they are weighing, run the owner's
+`evaluate-condo` skill on it automatically (ong6/skills; it is shelved under `rarely-used/`, so read
+its `SKILL.md` from the local skills checkout). Pass it this run's valuation so it skips
+re-running one; it files the decision note and research-list row in the owner's store. Skip the
+hand-off for Avoids, plain Neutrals and runs outside a hunt.

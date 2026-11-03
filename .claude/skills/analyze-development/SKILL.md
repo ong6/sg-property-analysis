@@ -70,3 +70,12 @@ power; model explains <10% of forward variance, so calibrate confidence.
    ```bash
    python invest.py --from-review output/run_NNN/raw_analysis.json --output output/run_NNN/final
    ```
+
+## Hand-off to evaluate-condo
+
+During a condo hunt, when this flow ends with a **Buy**, a Neutral whose walk-away price sits within
+a typical negotiation of the ask, or a unit the owner says they are weighing, run the owner's
+`evaluate-condo` skill on it automatically (ong6/skills; it is shelved under `rarely-used/`, so read
+its `SKILL.md` from the local skills checkout). Pass it this run's valuation so it skips
+re-running one; it files the decision note and research-list row in the owner's store. Skip the
+hand-off for Avoids, plain Neutrals and runs outside a hunt.

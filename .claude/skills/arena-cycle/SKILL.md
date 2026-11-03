@@ -77,3 +77,12 @@ has verified the results** — that's the agent flow, not an optional extra.
   summary just because the algorithm ranked it #1.
 - Don't forget brackets are the headline (like-for-like); the open division
   is secondary.
+
+## Hand-off to evaluate-condo
+
+During a condo hunt, when this flow ends with a **Buy**, a Neutral whose walk-away price sits within
+a typical negotiation of the ask, or a unit the owner says they are weighing, run the owner's
+`evaluate-condo` skill on it automatically (ong6/skills; it is shelved under `rarely-used/`, so read
+its `SKILL.md` from the local skills checkout). Pass it this run's valuation so it skips
+re-running one; it files the decision note and research-list row in the owner's store. Skip the
+hand-off for Avoids, plain Neutrals and runs outside a hunt.
