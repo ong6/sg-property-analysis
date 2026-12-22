@@ -476,6 +476,92 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-grandeur-8-500270666",
         "review_file": "raw_analysis.json"
       }
+    },
+    {
+      "evaluated_at": "2026-12-22",
+      "rating": "Avoid",
+      "confidence": "high",
+      "summary": "Low-floor 1,582 sqft unit in Grandeur 8 (579 units, 2005, 99-year lease from 2002, Ang Mo Kio) at $2.50M / $1,580 psf, cut from $2.60M in October. The project is liquid and owners have mostly sold at a profit, but the ask is 28% above the last sale of a low-floor unit this size ($1.95M, Oct-25).",
+      "rating_rationale": "The price is the problem, not the project. (1) Same size: the three URA sales at 1,582-1,593 sqft in the past five years were all on floors 01-05, like this unit: $1.583M (Mar-22), $1.82M (Mar-23) and $1.95M / $1,224 psf (Oct-25). This format sells at a lower psf than smaller units: in Oct-25 a low-floor 1,453 sqft unit fetched $2.216M, $266k more than the larger 1,593 sqft one. (2) Any large unit: $2.50M is above every sale over 1,380 sqft in our URA file; the highest is $2.328M for a floor 11-15 unit. The latest large low-floor sale was $2.25M (1,453 sqft, Jul-26). (3) Negotiation: the automatic estimate uses a 6.9% premium from four mixed large-unit sales. Rerun at the 28% gap to the last same-size sale, the expected close is $2.36M and a strong close $2.28M, both far above value. Low-floor prices here have risen only slowly (1,453 sqft: +1.5% from Oct-25 to Jul-26; 1,227 sqft: roughly flat from Jun-25 to Jun-26), so the $1.95M sale is worth about $1.97-2.03M today. Buy at $2.00M or below, 20% under the ask, which normal negotiation does not reach. The 655 score rests on an age-adjusted discount to D20, whose median is set largely by dearer Bishan/Thomson projects; against its own project the unit scores negative. June's Buy on a 1,582 sqft unit at $2.25M predates the current rules.",
+      "red_flags": [
+        "Ask is 28% above the last same-size, same-floor-band sale: $1.95M / $1,224 psf for 1,593 sqft, Oct-25",
+        "Ask is above every sale over 1,380 sqft in our URA file (highest $2.328M, floors 11-15, Oct-25)",
+        "Another 1,582 sqft unit with 3 baths and the same listed address asked $2.25M from June to October 2026; it may be a twin or this same unit under another agent. No sale at this size has been recorded since",
+        "Bedroom count unverified: a same-size ground-floor unit has been marketed as 3BR+study, and the project's rental size bands fit both 3BR and 4BR",
+        "All three recorded sales at this size were on floors 01-05, which suggests a ground-floor format whose area may include outdoor space. Not confirmed",
+        "Slower sales of large units: 9 sales over 1,380 sqft in 2025, only 1 in 2026 to date",
+        "Thin carry: 2.57% gross / 1.37% net, and the rent relies on the 4BR label",
+        "Lease: 75 years left now, about 68-70 at a 5-7 year exit, when shorter leases start to narrow the buyer pool"
+      ],
+      "catalysts": [
+        "Strong exit record: 96.2% of 625 resales sold at a profit (601 vs 24), averaging 4.9% a year. This is downside evidence, not a forecast, and it does not protect a buyer who overpays",
+        "Liquid project: 86 URA resales in about 5 years, 579 units",
+        "Seller has already moved from $2.60M to $2.50M since October",
+        "URA classes the project as Outside Central Region, the region with the best measured forward returns",
+        "Ang Mo Kio gains the Cross Island Line around 2030 (724m away); this has no measured forward price effect in our backtest"
+      ],
+      "as_of": {
+        "price": 2500000,
+        "psf": 1580.28,
+        "beds": 4,
+        "sqft": 1582.0
+      },
+      "key_facts": {
+        "appreciation_pct": 6.52,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 2.57,
+        "nearest_mrt": "Yio Chu Kang",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 75,
+        "negotiation": {
+          "ask_vs_own_prints_pct": 6.9,
+          "expected_discount_pct": 2.7,
+          "expected_close_price": 2432000,
+          "strong_discount_pct": 5.0,
+          "strong_close_price": 2376000,
+          "basis": "80 sales whose ask sat +6% to +8% vs own prints",
+          "calibration": "707 matched sales, 2026-06 to 2026-10, built 2026-12-22",
+          "expected_discount_psf": 43,
+          "strong_discount_psf": 78
+        }
+      },
+      "agent_evaluation": {
+        "summary": "Low-floor 1,582 sqft unit in Grandeur 8 (579 units, 2005, 99-year lease from 2002, Ang Mo Kio) at $2.50M / $1,580 psf, cut from $2.60M in October. The project is liquid and owners have mostly sold at a profit, but the ask is 28% above the last sale of a low-floor unit this size ($1.95M, Oct-25).",
+        "rating": "Avoid",
+        "rating_rationale": "The price is the problem, not the project. (1) Same size: the three URA sales at 1,582-1,593 sqft in the past five years were all on floors 01-05, like this unit: $1.583M (Mar-22), $1.82M (Mar-23) and $1.95M / $1,224 psf (Oct-25). This format sells at a lower psf than smaller units: in Oct-25 a low-floor 1,453 sqft unit fetched $2.216M, $266k more than the larger 1,593 sqft one. (2) Any large unit: $2.50M is above every sale over 1,380 sqft in our URA file; the highest is $2.328M for a floor 11-15 unit. The latest large low-floor sale was $2.25M (1,453 sqft, Jul-26). (3) Negotiation: the automatic estimate uses a 6.9% premium from four mixed large-unit sales. Rerun at the 28% gap to the last same-size sale, the expected close is $2.36M and a strong close $2.28M, both far above value. Low-floor prices here have risen only slowly (1,453 sqft: +1.5% from Oct-25 to Jul-26; 1,227 sqft: roughly flat from Jun-25 to Jun-26), so the $1.95M sale is worth about $1.97-2.03M today. Buy at $2.00M or below, 20% under the ask, which normal negotiation does not reach. The 655 score rests on an age-adjusted discount to D20, whose median is set largely by dearer Bishan/Thomson projects; against its own project the unit scores negative. June's Buy on a 1,582 sqft unit at $2.25M predates the current rules.",
+        "red_flags": [
+          "Ask is 28% above the last same-size, same-floor-band sale: $1.95M / $1,224 psf for 1,593 sqft, Oct-25",
+          "Ask is above every sale over 1,380 sqft in our URA file (highest $2.328M, floors 11-15, Oct-25)",
+          "Another 1,582 sqft unit with 3 baths and the same listed address asked $2.25M from June to October 2026; it may be a twin or this same unit under another agent. No sale at this size has been recorded since",
+          "Bedroom count unverified: a same-size ground-floor unit has been marketed as 3BR+study, and the project's rental size bands fit both 3BR and 4BR",
+          "All three recorded sales at this size were on floors 01-05, which suggests a ground-floor format whose area may include outdoor space. Not confirmed",
+          "Slower sales of large units: 9 sales over 1,380 sqft in 2025, only 1 in 2026 to date",
+          "Thin carry: 2.57% gross / 1.37% net, and the rent relies on the 4BR label",
+          "Lease: 75 years left now, about 68-70 at a 5-7 year exit, when shorter leases start to narrow the buyer pool"
+        ],
+        "catalysts": [
+          "Strong exit record: 96.2% of 625 resales sold at a profit (601 vs 24), averaging 4.9% a year. This is downside evidence, not a forecast, and it does not protect a buyer who overpays",
+          "Liquid project: 86 URA resales in about 5 years, 579 units",
+          "Seller has already moved from $2.60M to $2.50M since October",
+          "URA classes the project as Outside Central Region, the region with the best measured forward returns",
+          "Ang Mo Kio gains the Cross Island Line around 2030 (724m away); this has no measured forward price effect in our backtest"
+        ],
+        "rental_assessment": "The $5,350 rent comes from 11 contracts for 4BR units, mostly 1,400-1,500 sqft. No recent filing matches 1,582 sqft. Larger units add little rent: a 1,800-1,900 sqft 3BR let at $5,200 in Nov-26. Yield of about 2.6% gross is weak at this price.",
+        "appreciation_assessment": "The 6.5% trailing rate mixes unit sizes and has little forward power, so the ROI projections built on it are too optimistic here. A buyer at the $2.36M expected close would start about 18% above our estimate of value and need several years of growth to break even. No override applied.",
+        "stack_notes": "Low floor per the PropertyGuru detail page. Exact floor, stack, facing and any private enclosed space not found: the project has no saved profile and searches turned up no site plan or unit floor plan. The listing says block 2, which may be a project default and is not treated as evidence.",
+        "confidence": "high",
+        "appreciation_rate_override_pct": null,
+        "appreciation_rate_source": null,
+        "realscore": null,
+        "realsmart_pct_profitable": 96.2,
+        "realsmart_annual_return_pct": 4.9,
+        "max_buy_price": 2000000
+      },
+      "source": {
+        "run_dir": "output/run_150_500283350",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-grandeur-8-500283350",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
