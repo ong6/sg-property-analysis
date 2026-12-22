@@ -204,6 +204,90 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-the-warren-500170049",
         "review_file": "raw_analysis.json"
       }
+    },
+    {
+      "evaluated_at": "2026-12-22",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "Not a true 3BR: this is a 1,066 sqft 2BR+study at The Warren (D23 Choa Chu Kang, 99yr from Jun-2001, ~74yr left, 699 units, about 190-330m from Choa Chu Kang NS4/BP1), asking $1.268M / $1,189 psf. All 64 URA rental filings at 1,000-1,100 sqft are 2-bed and none are 3-bed; the matching EdgeProp ad (same price, size and psf) describes it as a '2+ study'. It should be priced against the 96-99 sqm units, where it is about 2% above the 2026 median rather than at a discount.",
+      "rating_rationale": "The project is liquid and next to the MRT, but the unit is mislabelled and the price holds no discount once compared with the right cohort. The 96-99 sqm units printed 8 times in 2026 at $1.20-1.28M, median $1,168 psf; this ask is $1,189 psf (+1.9%). The two latest 1,066 sqft sales were $1.236M on floors 11-15 (Nov-26) and $1.248M on floors 6-10 (Oct-26), both below this ask, so a high floor does not justify the premium. The listing's -2.8% 'discount' comes from comparing it with the whole project, where 3BRs print at $1,231 psf. Rent on this size is about $3,725, not the 3BR $4,250, so gross yield is about 3.5% rather than 4.0%. It has been listed since at least June with only a $12k cut, and another 1,066 sqft unit asks $1.25M. It fails a genuine-3BR requirement at any price. As a 2BR+study investment it is fairly priced; a Buy needs about $1.20M, roughly 3-4% under the latest sales.",
+      "red_flags": [
+        "Bedroom label is wrong: 2BR+study marketed as 3BR. 64 of 64 URA rental filings at 1,000-1,100 sqft are 2-bed; true 3BRs here start around 1,173 sqft and mostly run 1,206-1,259 sqft at $1.41-1.61M.",
+        "No discount against the right cohort: $1,189 psf vs a 2026 median of $1,168 for 96-99 sqm units (8 sales). The ask is $32k above the Nov-26 floor 11-15 sale and $20k above the Oct-26 floor 6-10 sale of the same size.",
+        "Cheaper substitute: a 1,066 sqft corner unit, labelled 2BR and in original condition, asks $1.25M on EdgeProp.",
+        "Slow to sell: on the market since at least 7-Jun-2026, cut only from $1.28M to $1.268M. Another 1,065 sqft '3BR' at Blk 55 was cut from $1.30M to $1.27M between June and August and was still listed in October.",
+        "Rent overstated in the dossier: $4,250 is the 3BR figure. 18 URA contracts in 2026 at 1,000-1,100 sqft have a $3,725 median, about 3.5% gross; the dossier ROI projections inherit the higher rent.",
+        "score_1000 of 810 is inflated by the 3BR rent. A 2BR re-score gave 727, though that run also dropped the transaction-volume credit, so roughly 760 is fairer. Much of the rest is age_value, which reads Choa Chu Kang's lasting discount to Hillview as cheapness.",
+        "99-year lease from Jun-2001: ~74 years left, ~67-69 at a 5-7yr exit, which narrows the next buyer's pool. The building is 22 years old, with maintenance and levy risk.",
+        "About 13% of recorded resales lost money (86 of 666)."
+      ],
+      "catalysts": [
+        "Deep, easy-to-price market: 699 units, 94 URA sales in five years, and 8 sales of this size in 2026.",
+        "Short walk to Choa Chu Kang NS4/BP1 and Lot One. Jurong Region Line Stage 1 is now due mid-2028, later than earlier evaluations assumed; it is context, not a measured return driver.",
+        "OCR has been the strongest region for forward returns in the backtest, a coarse prior.",
+        "$1.2-1.3M is an accessible price for HDB upgraders, and the study gives it more use than a plain 2BR."
+      ],
+      "as_of": {
+        "price": 1268000,
+        "psf": 1189.49,
+        "beds": 3,
+        "sqft": 1066.0
+      },
+      "key_facts": {
+        "appreciation_pct": 5.34,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 4.02,
+        "nearest_mrt": "Choa Chu Kang",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 74,
+        "negotiation": {
+          "ask_vs_own_prints_pct": -2.8,
+          "expected_discount_pct": 0.6,
+          "expected_close_price": 1260000,
+          "strong_discount_pct": 3.7,
+          "strong_close_price": 1221000,
+          "basis": "80 sales whose ask sat -6% to +1% vs own prints",
+          "calibration": "707 matched sales, 2026-06 to 2026-10, built 2026-12-22",
+          "expected_discount_psf": 8,
+          "strong_discount_psf": 44
+        }
+      },
+      "agent_evaluation": {
+        "summary": "Not a true 3BR: this is a 1,066 sqft 2BR+study at The Warren (D23 Choa Chu Kang, 99yr from Jun-2001, ~74yr left, 699 units, about 190-330m from Choa Chu Kang NS4/BP1), asking $1.268M / $1,189 psf. All 64 URA rental filings at 1,000-1,100 sqft are 2-bed and none are 3-bed; the matching EdgeProp ad (same price, size and psf) describes it as a '2+ study'. It should be priced against the 96-99 sqm units, where it is about 2% above the 2026 median rather than at a discount.",
+        "rating": "Neutral",
+        "rating_rationale": "The project is liquid and next to the MRT, but the unit is mislabelled and the price holds no discount once compared with the right cohort. The 96-99 sqm units printed 8 times in 2026 at $1.20-1.28M, median $1,168 psf; this ask is $1,189 psf (+1.9%). The two latest 1,066 sqft sales were $1.236M on floors 11-15 (Nov-26) and $1.248M on floors 6-10 (Oct-26), both below this ask, so a high floor does not justify the premium. The listing's -2.8% 'discount' comes from comparing it with the whole project, where 3BRs print at $1,231 psf. Rent on this size is about $3,725, not the 3BR $4,250, so gross yield is about 3.5% rather than 4.0%. It has been listed since at least June with only a $12k cut, and another 1,066 sqft unit asks $1.25M. It fails a genuine-3BR requirement at any price. As a 2BR+study investment it is fairly priced; a Buy needs about $1.20M, roughly 3-4% under the latest sales.",
+        "red_flags": [
+          "Bedroom label is wrong: 2BR+study marketed as 3BR. 64 of 64 URA rental filings at 1,000-1,100 sqft are 2-bed; true 3BRs here start around 1,173 sqft and mostly run 1,206-1,259 sqft at $1.41-1.61M.",
+          "No discount against the right cohort: $1,189 psf vs a 2026 median of $1,168 for 96-99 sqm units (8 sales). The ask is $32k above the Nov-26 floor 11-15 sale and $20k above the Oct-26 floor 6-10 sale of the same size.",
+          "Cheaper substitute: a 1,066 sqft corner unit, labelled 2BR and in original condition, asks $1.25M on EdgeProp.",
+          "Slow to sell: on the market since at least 7-Jun-2026, cut only from $1.28M to $1.268M. Another 1,065 sqft '3BR' at Blk 55 was cut from $1.30M to $1.27M between June and August and was still listed in October.",
+          "Rent overstated in the dossier: $4,250 is the 3BR figure. 18 URA contracts in 2026 at 1,000-1,100 sqft have a $3,725 median, about 3.5% gross; the dossier ROI projections inherit the higher rent.",
+          "score_1000 of 810 is inflated by the 3BR rent. A 2BR re-score gave 727, though that run also dropped the transaction-volume credit, so roughly 760 is fairer. Much of the rest is age_value, which reads Choa Chu Kang's lasting discount to Hillview as cheapness.",
+          "99-year lease from Jun-2001: ~74 years left, ~67-69 at a 5-7yr exit, which narrows the next buyer's pool. The building is 22 years old, with maintenance and levy risk.",
+          "About 13% of recorded resales lost money (86 of 666)."
+        ],
+        "catalysts": [
+          "Deep, easy-to-price market: 699 units, 94 URA sales in five years, and 8 sales of this size in 2026.",
+          "Short walk to Choa Chu Kang NS4/BP1 and Lot One. Jurong Region Line Stage 1 is now due mid-2028, later than earlier evaluations assumed; it is context, not a measured return driver.",
+          "OCR has been the strongest region for forward returns in the backtest, a coarse prior.",
+          "$1.2-1.3M is an accessible price for HDB upgraders, and the study gives it more use than a plain 2BR."
+        ],
+        "rental_assessment": "URA contracts at 1,000-1,100 sqft, all filed as 2-bed: median $3,725 in 2026 (18 contracts), $3,650 in 2025 and $3,600 in 2024. That is about 3.5% gross at the ask, matching realsmart's 3.5% for the project. The latest, Nov-26, was $3,500. A study used as a third bedroom may earn slightly more, but no filing supports the 3BR rent.",
+        "appreciation_assessment": "The 96-99 sqm units rose from a $1,005 psf median in 2023 to $1,168 in 2026, but only about 1% from 2025 ($1,157) to 2026. Trailing growth has little forward power. Entry is not cheap within the project, so expect roughly the regional rate less some lease drag.",
+        "stack_notes": "No stack profile exists and none was built this run. The matching EdgeProp ad (m_2054353) claims 'above level 8', main door north-east, balcony north-west and an unblocked view. These are agent claims. A north-west balcony takes afternoon sun. Blk 37 is the listing address and may be a project default; the exact floor, block and stack are unverified. This cohort's 2026 medians by floor are $1,149 psf (1-5), $1,171 (6-10) and $1,187 (11-15).",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": null,
+        "appreciation_rate_source": null,
+        "realscore": null,
+        "realsmart_pct_profitable": 87.3,
+        "realsmart_annual_return_pct": 4.4,
+        "max_buy_price": 1200000
+      },
+      "source": {
+        "run_dir": "output/run_143_60215585",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-the-warren-60215585",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
