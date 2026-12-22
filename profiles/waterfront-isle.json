@@ -1,0 +1,72 @@
+{
+  "condo": "Waterfront Isle",
+  "slug": "waterfront-isle",
+  "district": "D16",
+  "researched_at": "2026-12-22",
+  "revision": 1,
+  "confidence": "medium",
+  "sources": [
+    {
+      "url": "https://stackedhomes.com/editorial/waterfront-views-review-of-waterfront-isle",
+      "type": "site_plan",
+      "note": "Two site plan images (tower names, stack numbers, block labels); text: '8 stacks have scenic views of Bedok Reservoir', author guesses water clears the trees above the 4th floor; very small gym; closely packed blocks."
+    },
+    {
+      "url": "https://directory.stackedhomes.com/condo/waterfront-isle/floor-plan/",
+      "type": "brochure",
+      "note": "27 floor plan images, ALL for block 730 (towers A1/A2). No areas printed. Basis for the PES/balcony convention and the block 730 bedroom map."
+    },
+    {
+      "url": "https://www.homejourney.sg/projects/waterfront-isle",
+      "type": "listing",
+      "note": "Block and floor of recent sales (Jun-Nov 2026)."
+    },
+    {
+      "url": "data/ura_district_D16.csv",
+      "type": "ura_prints",
+      "note": "Strata size by Floor Level tally, prints to Dec-26."
+    }
+  ],
+  "development": {
+    "total_units": 561,
+    "blocks": 4,
+    "block_numbers": [
+      "730",
+      "732",
+      "736",
+      "738"
+    ],
+    "max_floor": 15,
+    "top_year": 2015,
+    "tenure": "99-year leasehold from 26/11/2009 (~82 yrs remaining at 2026-12)",
+    "address": "730-738 Bedok Reservoir Road",
+    "orientation_notes": "Site plan: block 730 (towers A1/A2, stacks 01-08) and block 732 (B1/B2, stacks 09-16) front Bedok Reservoir Road and the reservoir to the north. Reservoir-front stacks are 03-06 and 11-14 (8 stacks, matching Stacked Homes' count; stack identity read off the plan). Block 736 (C1-C3, stacks 17-28) is INTERIOR, behind 730: stacks 19-22 look onto the lap pool, 17/18/23/24/27 toward the site boundary, 25/26 toward the Isle pool. Block 738 (D1/D2, stacks 29-39) is at the rear by the tennis courts. Block 730 plans: 03-06 are 3BR on floors 1-7 and 4BR on floors 8-14; 01/02/07/08 are 2BR.",
+    "known_issues": [
+      "First-storey (#01) units have a PES counted in strata; floors 2+ have a balcony (block 730 plans). #01 prints sit well below tower units: 736 #01 1,173 sqft $1,551 psf (Jun-26), 732 #01 1,227 sqft $1,654 (Oct-26), 730 #01 1,378 sqft $1,488 (Nov-26). Do not pool them with floors 2-5; URA's '01 to 05' band does.",
+      "1,378 sqft is two formats: #01 3BR with PES ($1,473-1,488 psf in 2026) and an upper-floor unit ($1,956-1,967 at 11-15).",
+      "Block 736 and 738 are not reservoir-front; never credit a reservoir view there without a photo from the unit.",
+      "Very small gym; ageing facilities per resident reviews; road traffic audible on road-side balconies."
+    ]
+  },
+  "stacks": [],
+  "layouts": [
+    {
+      "type": "3BR",
+      "sqft": [
+        1152,
+        1163
+      ],
+      "efficiency": null,
+      "notes": "Prints at both 01-05 and 06-10, so a tower (balcony) size. 1,152 sqft is listed in blocks 736 and 732. Exact stack not established."
+    },
+    {
+      "type": "3BR (ground/PES)",
+      "sqft": [
+        1173
+      ],
+      "efficiency": null,
+      "notes": "One recent print, block 736 #01, Jun-26 $1.82M. PES inferred from the first-storey plans of block 730."
+    }
+  ],
+  "first_researched_at": "2026-12-22"
+}

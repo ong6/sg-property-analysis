@@ -511,6 +511,93 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-waterfront-isle-500043467",
         "review_file": "raw_analysis.json"
       }
+    },
+    {
+      "evaluated_at": "2026-12-22",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "A low-floor 1,152 sqft 3BR/2-bath in block 736, asking $1.97M ($1,710 psf). An identical-size unit on floors 01-05 sold at $2.05M this month and a 1,163 sqft one at $2.05M in May, so the ask is about 3-4% under its closest comps, and the expected $1.94M close about 5% under. Block 736 is the interior block with no reservoir frontage, and this unit has sat since 6 October with only a $10K cut while a same-size unit sold for $80K more, which suggests buyers see it as the weaker one.",
+      "rating_rationale": "Fair price, not a clear discount. The two closest low-floor prints ($1,763-1,780 psf) put a typical unit at $2.03-2.05M, while the block's own ground-floor sale ($1.82M for 1,173 sqft, $1,551 psf) sets the weak end at about $1.79M for this size. The size suggests a balcony unit on floors 2-5 rather than a ground-floor patio unit, but that is inferred, and the facing is unknown. Against D16 peers adjusted for age and size it is 4% dear, so the strongest forward signal is not in its favour. Exit evidence is good: 298 of 303 resale pairs sold at a profit, and the 561-unit project trades about 19-24 times a year. At $1.90M it would be 7% under the identical-size December sale and level with district peers ($1,644 psf x 1,152 = $1.894M), enough margin for the unknown floor and facing. That needs a 3.6% cut, just inside the strong-negotiation case (3.8%) and beyond the typical 1.6%.",
+      "red_flags": [
+        "Exact floor, stack and facing undisclosed. If it is actually #01, the block's own comp is $1,551 psf (about $1.79M at this size), 9% below the ask.",
+        "No reservoir frontage: the site plan puts block 736 behind block 730. The reservoir-front stacks are 03-06 and 11-14 in blocks 730 and 732. The listing markets a 'reservoir lifestyle' but claims no reservoir view.",
+        "Unsold since at least 6 Oct 2026 ($1.98M, now $1.97M) while an identical-size low-floor unit sold at $2.05M in December. Ask why.",
+        "4% above the age-adjusted, same-size D16 median ($1,644 psf).",
+        "Weak carry: 3.2% gross, 1.9% net on $5,200/month. 1,100-1,200 sqft units rented at $4,500-5,500 in 2026, so about $5,000 (3.0% gross) is the safer figure.",
+        "About 82 years of lease left (99 years from 26 Nov 2009; the dossier's 85 is wrong), about 75 at a 7-year exit.",
+        "score_1000 of 762 is flattered by 10.2 points of trailing growth and by a 113m MRT distance; the listing says 270m and realsmart measures 501m in a straight line.",
+        "Exit competition from Waterfront Key, Gold and Waves resales, Pinery Residences, Vela Bay and Bedok Rise Residences."
+      ],
+      "catalysts": [
+        "Identical-size low-floor print of $2.05M in Dec-26 and $2.05M for 1,163 sqft in May-26, against an expected close near $1.94M.",
+        "Strong exit record: 98.7% of 303 resale pairs profitable (298 up, 5 down). This is downside evidence, not a forecast.",
+        "OCR location with a deep HDB-upgrader pool (42% HDB buyers) and a quantum under $2M.",
+        "D16 new-launch prices imply about $1,892 psf for this age, 10% above the ask. This is supportive only, since launches also compete at exit.",
+        "Pool-side stacks (19-22) would make it a better unit than the interior-block average; one photo from the balcony settles it."
+      ],
+      "as_of": {
+        "price": 1970000,
+        "psf": 1710.07,
+        "beds": 3,
+        "sqft": 1152.0
+      },
+      "key_facts": {
+        "appreciation_pct": 7.4,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 3.17,
+        "nearest_mrt": "Bedok Reservoir",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 85,
+        "negotiation": {
+          "ask_vs_own_prints_pct": -0.2,
+          "expected_discount_pct": 1.6,
+          "expected_close_price": 1939000,
+          "strong_discount_pct": 3.8,
+          "strong_close_price": 1894000,
+          "basis": "80 sales whose ask sat -2% to +2% vs own prints",
+          "calibration": "707 matched sales, 2026-06 to 2026-10, built 2026-12-22",
+          "expected_discount_psf": 27,
+          "strong_discount_psf": 66
+        }
+      },
+      "agent_evaluation": {
+        "summary": "A low-floor 1,152 sqft 3BR/2-bath in block 736, asking $1.97M ($1,710 psf). An identical-size unit on floors 01-05 sold at $2.05M this month and a 1,163 sqft one at $2.05M in May, so the ask is about 3-4% under its closest comps, and the expected $1.94M close about 5% under. Block 736 is the interior block with no reservoir frontage, and this unit has sat since 6 October with only a $10K cut while a same-size unit sold for $80K more, which suggests buyers see it as the weaker one.",
+        "rating": "Neutral",
+        "rating_rationale": "Fair price, not a clear discount. The two closest low-floor prints ($1,763-1,780 psf) put a typical unit at $2.03-2.05M, while the block's own ground-floor sale ($1.82M for 1,173 sqft, $1,551 psf) sets the weak end at about $1.79M for this size. The size suggests a balcony unit on floors 2-5 rather than a ground-floor patio unit, but that is inferred, and the facing is unknown. Against D16 peers adjusted for age and size it is 4% dear, so the strongest forward signal is not in its favour. Exit evidence is good: 298 of 303 resale pairs sold at a profit, and the 561-unit project trades about 19-24 times a year. At $1.90M it would be 7% under the identical-size December sale and level with district peers ($1,644 psf x 1,152 = $1.894M), enough margin for the unknown floor and facing. That needs a 3.6% cut, just inside the strong-negotiation case (3.8%) and beyond the typical 1.6%.",
+        "red_flags": [
+          "Exact floor, stack and facing undisclosed. If it is actually #01, the block's own comp is $1,551 psf (about $1.79M at this size), 9% below the ask.",
+          "No reservoir frontage: the site plan puts block 736 behind block 730. The reservoir-front stacks are 03-06 and 11-14 in blocks 730 and 732. The listing markets a 'reservoir lifestyle' but claims no reservoir view.",
+          "Unsold since at least 6 Oct 2026 ($1.98M, now $1.97M) while an identical-size low-floor unit sold at $2.05M in December. Ask why.",
+          "4% above the age-adjusted, same-size D16 median ($1,644 psf).",
+          "Weak carry: 3.2% gross, 1.9% net on $5,200/month. 1,100-1,200 sqft units rented at $4,500-5,500 in 2026, so about $5,000 (3.0% gross) is the safer figure.",
+          "About 82 years of lease left (99 years from 26 Nov 2009; the dossier's 85 is wrong), about 75 at a 7-year exit.",
+          "score_1000 of 762 is flattered by 10.2 points of trailing growth and by a 113m MRT distance; the listing says 270m and realsmart measures 501m in a straight line.",
+          "Exit competition from Waterfront Key, Gold and Waves resales, Pinery Residences, Vela Bay and Bedok Rise Residences."
+        ],
+        "catalysts": [
+          "Identical-size low-floor print of $2.05M in Dec-26 and $2.05M for 1,163 sqft in May-26, against an expected close near $1.94M.",
+          "Strong exit record: 98.7% of 303 resale pairs profitable (298 up, 5 down). This is downside evidence, not a forecast.",
+          "OCR location with a deep HDB-upgrader pool (42% HDB buyers) and a quantum under $2M.",
+          "D16 new-launch prices imply about $1,892 psf for this age, 10% above the ask. This is supportive only, since launches also compete at exit.",
+          "Pool-side stacks (19-22) would make it a better unit than the interior-block average; one photo from the balcony settles it."
+        ],
+        "rental_assessment": "Well evidenced and modest. 33 URA 3BR contracts in 12 months have a $5,200 median; the 1,100-1,200 sqft band ran $4,500-5,500 in 2026. Expect about $5,000-5,200, or 3.0-3.2% gross and under 2% net.",
+        "appreciation_assessment": "No override. The 7.4% five-year rate comes from one bull market and has little forecasting power. OCR region is a mild positive, and the 4% premium to age-adjusted peers a mild negative; the regional 4.2% baseline is a more sensible planning figure.",
+        "stack_notes": "Block 736 (towers C1-C3, stacks 17-28), interior. Stacks 19-22 face the lap pool; 17, 18, 23 and 24 face the site boundary. This unit's stack is unknown. 1,152 sqft also prints on floors 06-10, so it is a tower size with a balcony, probably floors 2-5 here. The development's best stacks are 03-06 and 11-14, above about floor 4.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": null,
+        "appreciation_rate_source": null,
+        "realscore": 3.6,
+        "realsmart_pct_profitable": 98.7,
+        "realsmart_annual_return_pct": 4.1,
+        "max_buy_price": 1900000,
+        "realsmart_note": "98.7% and 4.1% confirmed on today's page (title and project match). REALSCORE is not shown on today's page: 3.6 is the 2026-09-24 read. Based on 303 matched resale pairs, 865 total transactions."
+      },
+      "source": {
+        "run_dir": "output/run_148_500283147",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-waterfront-isle-500283147",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
