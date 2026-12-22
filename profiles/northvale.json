@@ -1,0 +1,90 @@
+{
+  "condo": "Northvale",
+  "slug": "northvale",
+  "district": "D23",
+  "researched_at": "2026-12-22",
+  "revision": 1,
+  "confidence": "low",
+  "sources": [
+    {
+      "url": "https://realsmart.sg/p/northvale",
+      "type": "listing",
+      "note": "762 homes, completed 1998, 99-yr lease from 1 Mar 1995, unit sizes 689-4,101 sqft, station straight-line 124m"
+    },
+    {
+      "url": "https://www.edgeprop.sg/listing/apartment-condo/condominium/northvale/m_2236884",
+      "type": "listing",
+      "note": "1,292 sqft 3BR/3BA, balcony, corner, high floor; no facing given"
+    },
+    {
+      "url": "https://www.propertyguru.com.sg/singapore-condo-reviews/northvale-227",
+      "type": "forum",
+      "note": "Via search extract only: resident ratings, 2021 maintenance complaint"
+    },
+    {
+      "url": "data/ura_district_D23.csv",
+      "type": "listing",
+      "note": "URA transacted sizes"
+    }
+  ],
+  "development": {
+    "total_units": 762,
+    "blocks": 7,
+    "max_floor": 12,
+    "tenure": "99 yrs from 1 Mar 1995",
+    "top_year": 1998,
+    "developer": "CapitaLand (per PropertyGuru)",
+    "orientation_notes": "Blocks 61-73 Choa Chu Kang Loop (odd numbers). Site is close to the elevated Choa Chu Kang MRT; one 1,033 sqft listing is marketed as 'quiet facing, away from MRT track', which implies some stacks do face it. No site plan or per-stack facing was found.",
+    "known_issues": [
+      "Oct 2021 review: poor maintenance, landscape lights and water features out of service",
+      "Possible MRT track noise on some stacks; which ones is not established"
+    ]
+  },
+  "stacks": [],
+  "layouts": [
+    {
+      "type": "1BR/small 2BR",
+      "sqft": [
+        689,
+        721
+      ],
+      "efficiency": null,
+      "notes": "Bedroom type inferred from size and URA rental filings"
+    },
+    {
+      "type": "2BR",
+      "sqft": [
+        1033,
+        1087
+      ],
+      "efficiency": null,
+      "notes": "Marketed as 2BR"
+    },
+    {
+      "type": "3BR",
+      "sqft": [
+        1259,
+        1270,
+        1281,
+        1292,
+        1302
+      ],
+      "efficiency": null,
+      "notes": "1,270 marketed as 3BR/2BA + utility; 1,292 as 3BR/3BA. Some rental filings at 1,200-1,300 sqft say 2BR"
+    },
+    {
+      "type": "Large/other (bed count unverified)",
+      "sqft": [
+        1356,
+        1518,
+        1615,
+        1733,
+        1798,
+        2702
+      ],
+      "efficiency": null,
+      "notes": "1,518 and 2,702 are marketed as 4BR; largest sizes are probably duplex/penthouse/patio formats"
+    }
+  ],
+  "first_researched_at": "2026-12-22"
+}
