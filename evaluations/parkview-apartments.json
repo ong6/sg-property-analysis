@@ -76,6 +76,88 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-parkview-apartments-500225659",
         "review_file": "raw_analysis.json"
       }
+    },
+    {
+      "evaluated_at": "2026-12-22",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "A 1,130 sqft, 3-bath 3BR at Parkview Apartments (1998, Far East Organization, 532 units, Bukit Batok East) asking $1.10M ($973 psf). The ask is now level with the project's own 2026 sales, after a cut from $1.15M in October. It is a fair price for steady rent on a short lease in a project whose prices have not risen since 2023. It is not a discount.",
+      "rating_rationale": "PRICE: fair, not cheap. The 15 sales of 1,087-1,130 sqft units in 2026 have a median of $1.10M, exactly the ask (floors 1-5: $1.10M on 9 sales; floors 6-10: $1.12M on 6). The two 2026 sales at this exact size were lower, at $1.07M (Feb, floors 1-5) and $1.06M (Apr, floors 6-10). The expected close of $1.086M is about 1% under the median. The floor is not disclosed, so no discount can be credited. SCORE: the 795 leans on age_value (+17.2), from a 25% gap to age-adjusted D23 peers. That gap is mostly Bukit Batok East versus Hillview, a lasting location difference rather than mispricing. TREND: median psf for 1,000-1,300 sqft units went from $1,012 in 2023 to $983 in 2026 (-3%). Over the same period Northvale rose 14%, Guilin View 10%, Hilltop Grove 11% and Hillview Regency 8%; Regent Heights and Palm Gardens rose only 2-3%. The 6.4% five-year growth rate is the 2021-23 jump. LEASE: 99 years from 1 May 1994 leaves about 66.4 years now, 61.4 at a 5-year exit and 59.4 at 7 years (the listing data's 68 is too high). CPF use is tested on whether the lease covers the youngest buyer to 95, so a 59-year lease would limit buyers under about 36. EXIT RECORD: 67.0% of 740 matched resales made a profit, so 246 sellers lost money. WHY NOT AVOID: the October Avoid was at $1.15M, about 5% over these sales, and that premium is gone. Rent is well evidenced (about $4,000/month on 37 contracts, 4.4% gross, 2.6% net) and the project sells about 19 units a year. WALK-AWAY: $1.03M ($912 psf) is about 6% under the 2026 median and 3-4% under the two same-size sales, which pays for the unknown floor, the lease and the flat trend. The model's strong close is $1.06M, so a typical negotiation does not reach it.",
+      "red_flags": [
+        "Lease from May 1994: about 66.4 years left, falling to about 59.4 at a 7-year exit. That narrows CPF use for younger buyers.",
+        "Prices flat to down since 2023 (1,000-1,300 sqft median $1,012 to $983 psf) while most nearby 1990s condos rose.",
+        "246 of 740 matched resales (33%) lost money.",
+        "Floor, stack and facing are not disclosed, and the project has no researched profile.",
+        "1.4 km from Bukit Batok MRT, so residents depend on buses. The nearest future station in the data is 2.2 km away.",
+        "Heavy competition: 8+ similar 3BR units were on the market in October, against about 15 sales of this type a year.",
+        "28-year-old estate. Older resident reviews (mostly 2010-14) mention water seepage and rusty tap water; current condition is unverified."
+      ],
+      "catalysts": [
+        "Steady rent: about $4,000/month median on 37 contracts in 12 months, 4.4% gross.",
+        "Regular resale activity: 19 sales in each of 2025 and 2026, in a 532-unit project.",
+        "Low price for a 3-bath, 1,130 sqft 3BR, within reach of HDB upgraders and inside the 'his' budget.",
+        "Seller has moved: the same listing was cut from $1.15M (20 Oct) to $1.10M (22 Dec)."
+      ],
+      "as_of": {
+        "price": 1100000,
+        "psf": 973.45,
+        "beds": 3,
+        "sqft": 1130.0
+      },
+      "key_facts": {
+        "appreciation_pct": 6.42,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 4.36,
+        "nearest_mrt": "Bukit Batok",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 68,
+        "negotiation": {
+          "ask_vs_own_prints_pct": -1.1,
+          "expected_discount_pct": 1.3,
+          "expected_close_price": 1086000,
+          "strong_discount_pct": 3.7,
+          "strong_close_price": 1060000,
+          "basis": "80 sales whose ask sat -4% to +1% vs own prints",
+          "calibration": "707 matched sales, 2026-06 to 2026-10, built 2026-12-22",
+          "expected_discount_psf": 13,
+          "strong_discount_psf": 36
+        }
+      },
+      "agent_evaluation": {
+        "summary": "A 1,130 sqft, 3-bath 3BR at Parkview Apartments (1998, Far East Organization, 532 units, Bukit Batok East) asking $1.10M ($973 psf). The ask is now level with the project's own 2026 sales, after a cut from $1.15M in October. It is a fair price for steady rent on a short lease in a project whose prices have not risen since 2023. It is not a discount.",
+        "rating": "Neutral",
+        "rating_rationale": "PRICE: fair, not cheap. The 15 sales of 1,087-1,130 sqft units in 2026 have a median of $1.10M, exactly the ask (floors 1-5: $1.10M on 9 sales; floors 6-10: $1.12M on 6). The two 2026 sales at this exact size were lower, at $1.07M (Feb, floors 1-5) and $1.06M (Apr, floors 6-10). The expected close of $1.086M is about 1% under the median. The floor is not disclosed, so no discount can be credited. SCORE: the 795 leans on age_value (+17.2), from a 25% gap to age-adjusted D23 peers. That gap is mostly Bukit Batok East versus Hillview, a lasting location difference rather than mispricing. TREND: median psf for 1,000-1,300 sqft units went from $1,012 in 2023 to $983 in 2026 (-3%). Over the same period Northvale rose 14%, Guilin View 10%, Hilltop Grove 11% and Hillview Regency 8%; Regent Heights and Palm Gardens rose only 2-3%. The 6.4% five-year growth rate is the 2021-23 jump. LEASE: 99 years from 1 May 1994 leaves about 66.4 years now, 61.4 at a 5-year exit and 59.4 at 7 years (the listing data's 68 is too high). CPF use is tested on whether the lease covers the youngest buyer to 95, so a 59-year lease would limit buyers under about 36. EXIT RECORD: 67.0% of 740 matched resales made a profit, so 246 sellers lost money. WHY NOT AVOID: the October Avoid was at $1.15M, about 5% over these sales, and that premium is gone. Rent is well evidenced (about $4,000/month on 37 contracts, 4.4% gross, 2.6% net) and the project sells about 19 units a year. WALK-AWAY: $1.03M ($912 psf) is about 6% under the 2026 median and 3-4% under the two same-size sales, which pays for the unknown floor, the lease and the flat trend. The model's strong close is $1.06M, so a typical negotiation does not reach it.",
+        "red_flags": [
+          "Lease from May 1994: about 66.4 years left, falling to about 59.4 at a 7-year exit. That narrows CPF use for younger buyers.",
+          "Prices flat to down since 2023 (1,000-1,300 sqft median $1,012 to $983 psf) while most nearby 1990s condos rose.",
+          "246 of 740 matched resales (33%) lost money.",
+          "Floor, stack and facing are not disclosed, and the project has no researched profile.",
+          "1.4 km from Bukit Batok MRT, so residents depend on buses. The nearest future station in the data is 2.2 km away.",
+          "Heavy competition: 8+ similar 3BR units were on the market in October, against about 15 sales of this type a year.",
+          "28-year-old estate. Older resident reviews (mostly 2010-14) mention water seepage and rusty tap water; current condition is unverified."
+        ],
+        "catalysts": [
+          "Steady rent: about $4,000/month median on 37 contracts in 12 months, 4.4% gross.",
+          "Regular resale activity: 19 sales in each of 2025 and 2026, in a 532-unit project.",
+          "Low price for a 3-bath, 1,130 sqft 3BR, within reach of HDB upgraders and inside the 'his' budget.",
+          "Seller has moved: the same listing was cut from $1.15M (20 Oct) to $1.10M (22 Dec)."
+        ],
+        "rental_assessment": "Well evidenced. The 3BR median was $4,000 in 2025 (37 contracts) and $4,025 in 2026 (36). The range is wide, and the two November 2026 leases were soft at $3,250 and $3,800. Net yield is about 2.6%. Count it as income, not a sign of price growth.",
+        "appreciation_assessment": "Expect roughly 0-2% a year (a judgement, not a model output). Prices have been flat for three years and the lease drag grows during the hold. The model's 6.4% rate, and the 6.7-6.8% ROI built on it, rest on the 2021-23 jump and should not be relied on.",
+        "stack_notes": "Floor and facing unknown; no profile exists. The listed address, 1 Bukit Batok Street 25, may be a project default. In 2026, floors 6-10 sold for about 2% more than floors 1-5 on this size. The bedroom check passes: 1,130 sqft sits in the project's 3BR rental band.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": null,
+        "appreciation_rate_source": null,
+        "realscore": null,
+        "realsmart_pct_profitable": 67.0,
+        "realsmart_annual_return_pct": 2.9,
+        "max_buy_price": 1030000
+      },
+      "source": {
+        "run_dir": "output/run_146_500288356",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-parkview-apartments-500288356",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
