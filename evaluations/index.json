@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-10-20",
+  "updated_at": "2026-12-22",
   "condos": {
     "blossom-residences": {
       "condo": "Blossom Residences",
@@ -882,6 +882,13 @@
       "latest_rating": "Neutral",
       "latest_date": "2026-06-15",
       "eval_count": 2
+    },
+    "parc-botannia": {
+      "condo": "Parc Botannia",
+      "district": "D28",
+      "latest_rating": "Neutral",
+      "latest_date": "2026-12-22",
+      "eval_count": 1
     },
     "78-guan-chuan-street": {
       "condo": "78 Guan Chuan Street",

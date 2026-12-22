@@ -1,0 +1,85 @@
+{
+  "condo": "Parc Botannia",
+  "slug": "parc-botannia",
+  "district": "D28",
+  "history": [
+    {
+      "evaluated_at": "2026-12-22",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "861 sqft compact 3BR in a 735-unit 2022 OCR project beside Thanggam LRT, asking $1.35M ($1,568 psf). It looks cheap against the tower stock, but 861 sqft is a low-floor size here and the ask is the median of that size's own last four sales. A sound, liquid project at a fair price, with no real discount at the ask.",
+      "rating_rationale": "All five URA resales of the 861 sqft size are on floors 01-05; the last four closed at $1.295M (Aug-25), $1.36M (Sep-25), $1.34M (Nov-25) and $1.38M (May-26), median $1.35M, which is the ask. The 872 sqft version, sold only from floor 06 up, closed at $1.46-1.51M in Jul-Sep 2026, so the -6.2% age-adjusted discount is mostly a floor difference. Rolling the low-floor sales forward at about 3%/yr gives roughly $1.39M, so the $1.333M expected close is about 4% under: a small edge that does not cover an unverified floor, stack and facing. High Park Residences across the park, an older substitute, sold 872 sqft units on floors 01-05 at $1.30M in Apr and Oct 2026. Rent of about $3,800-3,900 is a 3.4-3.5% gross yield, ordinary carry. At $1.30M or less, the bottom of its own sales and level with High Park, it becomes a Buy; that needs a strong negotiation (strong close $1.299M), not a typical one.",
+      "red_flags": [
+        "Apparent discount is mostly a low-floor effect: every 861 sqft sale is on floors 01-05",
+        "Floor, stack and facing not stated in the listing; one EdgeProp rental ad calls an 861 sqft unit high floor, so confirm",
+        "LRT only: needs a transfer at Sengkang for the MRT, yet the score credits Thanggam as an MRT",
+        "Close, cheaper substitute: High Park 872 sqft low-floor sales at $1.30M, high-floor at about $1.37M",
+        "Heavy competing stock: 21 Parc Botannia 3BR listings seen in today's poll (some are duplicates), including a 775 sqft 3BR at $1.27M",
+        "Stacks near the tennis court (12, 27, 28) and childcare centre (10, 11, 16-18) are noisier on low floors; forested land beside Blks 10/12 may be developed"
+      ],
+      "catalysts": [
+        "235 profitable and 0 unprofitable resales on realsmart: strong downside record",
+        "Low $1.35M quantum for a 2022 3BR suits HDB upgraders; three primary schools within 1km",
+        "OCR region and a young lease (about 89 years left, 83-84 at exit)"
+      ],
+      "as_of": {
+        "price": 1350000,
+        "psf": 1567.94,
+        "beds": 3,
+        "sqft": 861.0
+      },
+      "key_facts": {
+        "appreciation_pct": 2.53,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 3.47,
+        "nearest_mrt": null,
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 92,
+        "negotiation": {
+          "ask_vs_own_prints_pct": -1.6,
+          "expected_discount_pct": 1.3,
+          "expected_close_price": 1333000,
+          "strong_discount_pct": 3.8,
+          "strong_close_price": 1299000,
+          "basis": "80 sales whose ask sat -4% to +1% vs own prints",
+          "calibration": "707 matched sales, 2026-06 to 2026-10, built 2026-12-22",
+          "expected_discount_psf": 20,
+          "strong_discount_psf": 59
+        }
+      },
+      "agent_evaluation": {
+        "summary": "861 sqft compact 3BR in a 735-unit 2022 OCR project beside Thanggam LRT, asking $1.35M ($1,568 psf). It looks cheap against the tower stock, but 861 sqft is a low-floor size here and the ask is the median of that size's own last four sales. A sound, liquid project at a fair price, with no real discount at the ask.",
+        "rating": "Neutral",
+        "rating_rationale": "All five URA resales of the 861 sqft size are on floors 01-05; the last four closed at $1.295M (Aug-25), $1.36M (Sep-25), $1.34M (Nov-25) and $1.38M (May-26), median $1.35M, which is the ask. The 872 sqft version, sold only from floor 06 up, closed at $1.46-1.51M in Jul-Sep 2026, so the -6.2% age-adjusted discount is mostly a floor difference. Rolling the low-floor sales forward at about 3%/yr gives roughly $1.39M, so the $1.333M expected close is about 4% under: a small edge that does not cover an unverified floor, stack and facing. High Park Residences across the park, an older substitute, sold 872 sqft units on floors 01-05 at $1.30M in Apr and Oct 2026. Rent of about $3,800-3,900 is a 3.4-3.5% gross yield, ordinary carry. At $1.30M or less, the bottom of its own sales and level with High Park, it becomes a Buy; that needs a strong negotiation (strong close $1.299M), not a typical one.",
+        "red_flags": [
+          "Apparent discount is mostly a low-floor effect: every 861 sqft sale is on floors 01-05",
+          "Floor, stack and facing not stated in the listing; one EdgeProp rental ad calls an 861 sqft unit high floor, so confirm",
+          "LRT only: needs a transfer at Sengkang for the MRT, yet the score credits Thanggam as an MRT",
+          "Close, cheaper substitute: High Park 872 sqft low-floor sales at $1.30M, high-floor at about $1.37M",
+          "Heavy competing stock: 21 Parc Botannia 3BR listings seen in today's poll (some are duplicates), including a 775 sqft 3BR at $1.27M",
+          "Stacks near the tennis court (12, 27, 28) and childcare centre (10, 11, 16-18) are noisier on low floors; forested land beside Blks 10/12 may be developed"
+        ],
+        "catalysts": [
+          "235 profitable and 0 unprofitable resales on realsmart: strong downside record",
+          "Low $1.35M quantum for a 2022 3BR suits HDB upgraders; three primary schools within 1km",
+          "OCR region and a young lease (about 89 years left, 83-84 at exit)"
+        ],
+        "rental_assessment": "URA 3BR contracts for 800-900 sqft ran $3,800-4,100 in 2026, latest $3,800 (Nov-26). Gross yield about 3.4-3.5%, net about 2.2%. 3BR leasing is thin (5 contracts in 12 months) and rents have been flat to slightly lower since late 2023.",
+        "appreciation_assessment": "Low-floor 861 sqft sales went from $1.295M (Jan-23) to $1.38M (May-26), about 2%/yr on a thin set. Project median psf rose from $1,591 (2023) to $1,672 (2026), also about 2%/yr. OCR is a mild tailwind, but the project is still in the early-age stretch where forward returns are weakest. No dated local catalyst found; the nearest CRL station is about 3km away.",
+        "stack_notes": "Stack, floor and facing unknown. Treat as floors 01-05 until shown otherwise. The address '10 Fernvale Street' is the project's default and does not identify the block. No evidence of a PES. If it is confirmed on floor 06 or above and free of defects, it should be re-judged against the $1.46-1.51M tower sales.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": null,
+        "appreciation_rate_source": null,
+        "realscore": null,
+        "realsmart_pct_profitable": 100,
+        "realsmart_annual_return_pct": 3.5,
+        "max_buy_price": 1300000
+      },
+      "source": {
+        "run_dir": "output/run_142_500312163",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-parc-botannia-500312163",
+        "review_file": "raw_analysis.json"
+      }
+    }
+  ]
+}

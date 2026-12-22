@@ -1,0 +1,55 @@
+{
+  "condo": "Parc Botannia",
+  "slug": "parc-botannia",
+  "district": "D28",
+  "researched_at": "2026-12-22",
+  "revision": 1,
+  "confidence": "low",
+  "sources": [
+    {
+      "url": "https://sg.news.yahoo.com/unbiased-launch-review-parc-botannia-124641428.html",
+      "type": "other",
+      "note": "Propwise 2018 launch review: blocks, stack noise/facing notes (pre-completion)"
+    },
+    {
+      "url": "https://realsmart.sg/p/parc-botannia",
+      "type": "other",
+      "note": "735 units, completed 2022, 99yr from 28 Dec 2016"
+    },
+    {
+      "url": "data/ura_district_D28.csv",
+      "type": "other",
+      "note": "URA caveats: floor level by exact strata size (2022-2026)"
+    }
+  ],
+  "development": {
+    "total_units": 735,
+    "tenure": "99-year leasehold from 28 Dec 2016",
+    "orientation_notes": "Slightly off North-South. As of 2018: Blks 10/12 face the pool or the forested land towards the TPE (review expects that outlook to be blocked if the land is developed); Blks 16/18 face the pool or the park between it and High Park Residences. Block count and numbering differ between sources.",
+    "known_issues": [
+      "Stacks 12, 27, 28 nearest the tennis court (low floors noisier)",
+      "Stacks 10, 11, 16, 17, 18 nearest the childcare centre playground",
+      "Stacks 3-6 get some afternoon sun",
+      "Stacks 29-32 nearest the side gate to Thanggam LRT",
+      "Pool-facing blocks may be close to each other"
+    ]
+  },
+  "stacks": [],
+  "layouts": [
+    {
+      "type": "3BR compact, low-floor size",
+      "sqft": [
+        861
+      ],
+      "notes": "80 sqm. All 5 URA resales (2023-2026) are on floors 01-05; the 872 sqft (81 sqm) size has 20 sales, none on 01-05. Inferred to be the low-floor version of the same layout; no floor plan seen, no evidence of a PES. One EdgeProp rental ad calls an 861 sqft unit high floor."
+    },
+    {
+      "type": "3BR compact, tower size",
+      "sqft": [
+        872
+      ],
+      "notes": "81 sqm. All 20 URA resale/sub-sale prints are on floor 06 and above."
+    }
+  ],
+  "first_researched_at": "2026-12-22"
+}
