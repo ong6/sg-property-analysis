@@ -422,6 +422,90 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-mi-casa-500218596",
         "review_file": "raw_analysis.json"
       }
+    },
+    {
+      "evaluated_at": "2026-12-22",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "Mi Casa (2012, 457 units, 99yr from Aug-2008) 1,281 sqft, 3-bath 3BR+study at block 323, asking $1,688,000 / $1,318 psf, about 380m from Choa Chu Kang MRT. This is the same unit as listing 500218596 (marketed there as a 4BR), judged Neutral earlier today; new evidence does not change that. It is fairly priced for an undisclosed floor: 2-6% above the 2026 low-floor prints and 2-6% below the floor 06+ prints.",
+      "rating_rationale": "The unknown floor decides the value. 2026 prints at 1,259-1,324 sqft: floors 01-05 at $1,246 / $1,288 / $1,286 psf ($1.62-1.65M); floors 06-15 at $1,342 / $1,382 / $1,405 psf ($1.73-1.80M). The expected close of $1,665,000 ($1,300 psf) is still above every 2026 low-floor print, and 4 of the 6 exact-size 1,281 sqft resales since 2022 were on floors 01-05, including the latest (Apr-26, $1.65M). On a low floor this is fair value with no edge; on floor 06+ the expected close would be about 3-7% under recent prints. The 779 score leans on a -13% gap to a D23 median set largely by Hillview-side stock, not on a discount to Mi Casa itself (-1.2%). The exit record is strong (301 of 315 resales profitable) but carry is thin at 3.06% gross / 1.81% net. A Buy has to work even on a low floor: $1.62M ($1,265 psf), about 2% under the Apr-26 same-size low-floor print and 4% under the ask, versus a typical 1.4% negotiation (strong: 3.8%, $1.624M).",
+      "red_flags": [
+        "Floor and facing undisclosed. 4 of 6 recorded 1,281 sqft resales since 2022 were floors 01-05.",
+        "Same unit listed twice by one agent: as a 3BR here and as a 4BR under id 500218596 (score 804). An older ad snippet calls it '3 Bedroom + Study'. Another data site's 4-bed range starts at 1,281 sqft, so it may be a compact 4BR on the original plan; the price comparison is the same either way. See the floor plan.",
+        "The $1,688,000 to $1,729,999 to $1,688,000 history is partly an artifact: the first entry belongs to a different 1,270 sqft listing (500207671). The verified path is one cut, $1,729,999 to $1,688,000 (-2.4%).",
+        "score_1000 779's largest component (age_value 10.1) compares with a D23 median dominated by a dearer sub-market. 2026 resale median psf: Mi Casa $1,287, The Warren $1,201, Northvale $1,093, Palm Gardens $1,058, Regent Grove $1,010.",
+        "Thin carry: $4,300/mo 3BR median (22 contracts) is 3.06% gross, 1.81% net. The return depends on price growth.",
+        "Only 8 resales in 2026, down from 12 in 2025 and 19 in 2024. The new highs rest on two prints (Sep-26 and Nov-26).",
+        "Exit competition: one site counts 17 active 3-bed listings at Mi Casa across four portals (may include duplicates), and Tengah Garden Residences (863 units) sold 853 at launch in Apr-26 to the same western upgrader pool."
+      ],
+      "catalysts": [
+        "Ask cut 2.4% since August after at least four months on the market, so the seller may negotiate.",
+        "New project highs: $1,382 psf (Sep-26, floor 11-15) and $1,405 psf (Nov-26, floor 06-10).",
+        "About 380m to Choa Chu Kang MRT, a Jurong Region Line interchange from mid-2028. Largely priced in; the infrastructure score has no measured forward power.",
+        "Tengah Garden Residences averaged $2,120 psf at launch, a wide gap to Mi Casa resale psf, though new-launch and resale psf are not directly comparable.",
+        "OCR region prior (+3.7%/yr realized in the panel) and a deep HDB-upgrader price band."
+      ],
+      "as_of": {
+        "price": 1688000,
+        "psf": 1317.72,
+        "beds": 3,
+        "sqft": 1281.0
+      },
+      "key_facts": {
+        "appreciation_pct": 5.41,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 3.06,
+        "nearest_mrt": "Choa Chu Kang",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 83,
+        "negotiation": {
+          "ask_vs_own_prints_pct": -1.2,
+          "expected_discount_pct": 1.4,
+          "expected_close_price": 1665000,
+          "strong_discount_pct": 3.8,
+          "strong_close_price": 1624000,
+          "basis": "80 sales whose ask sat -4% to +1% vs own prints",
+          "calibration": "707 matched sales, 2026-06 to 2026-10, built 2026-12-22",
+          "expected_discount_psf": 18,
+          "strong_discount_psf": 50
+        }
+      },
+      "agent_evaluation": {
+        "summary": "Mi Casa (2012, 457 units, 99yr from Aug-2008) 1,281 sqft, 3-bath 3BR+study at block 323, asking $1,688,000 / $1,318 psf, about 380m from Choa Chu Kang MRT. This is the same unit as listing 500218596 (marketed there as a 4BR), judged Neutral earlier today; new evidence does not change that. It is fairly priced for an undisclosed floor: 2-6% above the 2026 low-floor prints and 2-6% below the floor 06+ prints.",
+        "rating": "Neutral",
+        "rating_rationale": "The unknown floor decides the value. 2026 prints at 1,259-1,324 sqft: floors 01-05 at $1,246 / $1,288 / $1,286 psf ($1.62-1.65M); floors 06-15 at $1,342 / $1,382 / $1,405 psf ($1.73-1.80M). The expected close of $1,665,000 ($1,300 psf) is still above every 2026 low-floor print, and 4 of the 6 exact-size 1,281 sqft resales since 2022 were on floors 01-05, including the latest (Apr-26, $1.65M). On a low floor this is fair value with no edge; on floor 06+ the expected close would be about 3-7% under recent prints. The 779 score leans on a -13% gap to a D23 median set largely by Hillview-side stock, not on a discount to Mi Casa itself (-1.2%). The exit record is strong (301 of 315 resales profitable) but carry is thin at 3.06% gross / 1.81% net. A Buy has to work even on a low floor: $1.62M ($1,265 psf), about 2% under the Apr-26 same-size low-floor print and 4% under the ask, versus a typical 1.4% negotiation (strong: 3.8%, $1.624M).",
+        "red_flags": [
+          "Floor and facing undisclosed. 4 of 6 recorded 1,281 sqft resales since 2022 were floors 01-05.",
+          "Same unit listed twice by one agent: as a 3BR here and as a 4BR under id 500218596 (score 804). An older ad snippet calls it '3 Bedroom + Study'. Another data site's 4-bed range starts at 1,281 sqft, so it may be a compact 4BR on the original plan; the price comparison is the same either way. See the floor plan.",
+          "The $1,688,000 to $1,729,999 to $1,688,000 history is partly an artifact: the first entry belongs to a different 1,270 sqft listing (500207671). The verified path is one cut, $1,729,999 to $1,688,000 (-2.4%).",
+          "score_1000 779's largest component (age_value 10.1) compares with a D23 median dominated by a dearer sub-market. 2026 resale median psf: Mi Casa $1,287, The Warren $1,201, Northvale $1,093, Palm Gardens $1,058, Regent Grove $1,010.",
+          "Thin carry: $4,300/mo 3BR median (22 contracts) is 3.06% gross, 1.81% net. The return depends on price growth.",
+          "Only 8 resales in 2026, down from 12 in 2025 and 19 in 2024. The new highs rest on two prints (Sep-26 and Nov-26).",
+          "Exit competition: one site counts 17 active 3-bed listings at Mi Casa across four portals (may include duplicates), and Tengah Garden Residences (863 units) sold 853 at launch in Apr-26 to the same western upgrader pool."
+        ],
+        "catalysts": [
+          "Ask cut 2.4% since August after at least four months on the market, so the seller may negotiate.",
+          "New project highs: $1,382 psf (Sep-26, floor 11-15) and $1,405 psf (Nov-26, floor 06-10).",
+          "About 380m to Choa Chu Kang MRT, a Jurong Region Line interchange from mid-2028. Largely priced in; the infrastructure score has no measured forward power.",
+          "Tengah Garden Residences averaged $2,120 psf at launch, a wide gap to Mi Casa resale psf, though new-launch and resale psf are not directly comparable.",
+          "OCR region prior (+3.7%/yr realized in the panel) and a deep HDB-upgrader price band."
+        ],
+        "rental_assessment": "$4,300/mo from 22 URA 3BR contracts over 12 months, 3.06% gross at the ask; realsmart shows a 3.0% project yield. The latest 1,200-1,300 sqft 3BR lease was $4,600 (Nov-26). The 4BR median of $4,900 (13 leases) is upside only if the extra room lets as a bedroom.",
+        "appreciation_assessment": "Annual median psf: $1,032 (2022), $1,150 (2023), $1,233 (2024), $1,310 (2025), $1,287 (2026, 8 sales). The 2026 dip is mostly mix: a 2,185 sqft unit and three low-floor sales. Trailing 5.4%/yr is not a forecast; expect roughly the OCR base rate with no value edge at this price.",
+        "stack_notes": "Block 323 is supported by the matching EdgeProp listing's postal code (689865). An older SRX ad snippet for a matching 1,281 sqft unit at $1,729,999 says 'Pool View, Quiet'; that is unverified marketing and gives no floor. No Mi Casa profile exists; floor-plan sources (cos.sg, SRX, 99.co) refused access this run, so no stack is assigned. Ask first for floor, facing and floor plan: a confirmed floor 06+ with a clean pool facing would justify paying more than $1.62M.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": null,
+        "appreciation_rate_source": null,
+        "realscore": null,
+        "realsmart_pct_profitable": 95.6,
+        "realsmart_annual_return_pct": 4.3,
+        "max_buy_price": 1620000
+      },
+      "source": {
+        "run_dir": "output/run_144_500218589",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-mi-casa-500218589",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
