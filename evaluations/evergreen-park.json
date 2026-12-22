@@ -72,6 +72,88 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-evergreen-park-500140628",
         "review_file": "raw_analysis.json"
       }
+    },
+    {
+      "evaluated_at": "2026-12-22",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "A genuine 1,087sf 3BR in a liquid 394-unit, 1999-built Hougang leasehold, asking $1.258M ($1,157psf). The ask is fair, not cheap: the project's own prints put this size at about $1.24M on a low floor to $1.29M on floors 11-15, and the two actual 1,087sf prints were $1.19M (Jun-25) and $1.219M (Nov-25). The floor is undisclosed, and about 68 years of lease remain.",
+      "rating_rationale": "Neutral at $1.258M. VALUE: fitting the project's 29 resale prints since 2024 for date, size and floor gives about $1.24M (floors 01-05), $1.27M (06-10) and $1.29M (11-15), +/-4.5% per sale and slightly extrapolated in time. The expected close of $1.239M is therefore roughly fair value for a low floor and 2-4% under it for a higher one: no clear margin. The nearest evidence is no kinder: same-size units sold at $1.219M (Nov-25, floor 01-05) and $1.19M (Jun-25, floor 11-15), a 1,076sf low-floor unit at $1.22M (Sep-26), and a larger 1,173sf unit at only $1.228M (Oct-26, floor 06-10), though another 1,173sf made $1.355M in Sep-26. SCORE: the 797 leans on age_value (+14.9 MMR), i.e. the -20.7% gap to age-adjusted D19 peers. That looks like a standing price level for this pocket of Hougang rather than a mispricing. EXIT: resale demand is steady (6 sales in 2026, 11 in 2025), but the lease started Oct 1995, so about 68 years remain (not the 69 in the DB) and 61-63 at a 5-7yr exit, close to the 60-year mark where financing and CPF use get harder for more buyers. realsmart shows 77.6% of resales profitable (488 of 629), so 141 sellers lost money. CARRY: 3.7% gross, about 2.3% net. A Buy needs a real margin for the unknown floor and the lease: $1.18M, about 5% under low-floor fair value and just below both same-size prints. That is 6.2% under the ask, beyond the 3.9% a strong negotiation typically gets.",
+      "red_flags": [
+        "About 68 years of lease left (99 years from Oct 1995; the DB's 69 is overstated), 61-63 at a 5-7yr exit",
+        "Floor, stack and facing undisclosed; low vs floors 11-15 is worth roughly $45k on this size",
+        "A larger 1,173sf unit sold for $1.228M in Oct-26 (floor 06-10), $30k less than this ask",
+        "141 of 629 matched resales (22%) lost money",
+        "score_1000 of 797 is lifted by a persistent location discount",
+        "27-year-old estate: maintenance and sinking-fund exposure not checked",
+        "Hougang Central (830 units, integrated with the MRT) will compete for buyers and tenants around the exit window"
+      ],
+      "catalysts": [
+        "Defu station on Cross Island Line phase 1, about 2030: 464-668m straight-line depending on source",
+        "Hougang Central launch, which market estimates put above $2,500psf, could widen the price gap to older resale stock; narrative, not a measured edge",
+        "Low absolute price for a true 3BR in the OCR, with regular resale turnover",
+        "This listing's own ask was cut from $1.28M (6 Oct) to $1.258M; about 11 weeks on the market suggests some room"
+      ],
+      "as_of": {
+        "price": 1258000,
+        "psf": 1157.31,
+        "beds": 3,
+        "sqft": 1087.0
+      },
+      "key_facts": {
+        "appreciation_pct": 7.49,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 3.72,
+        "nearest_mrt": "Hougang",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 69,
+        "negotiation": {
+          "ask_vs_own_prints_pct": 3.2,
+          "expected_discount_pct": 1.5,
+          "expected_close_price": 1239000,
+          "strong_discount_pct": 3.9,
+          "strong_close_price": 1209000,
+          "basis": "80 sales whose ask sat +2% to +4% vs own prints",
+          "calibration": "707 matched sales, 2026-06 to 2026-10, built 2026-12-22",
+          "expected_discount_psf": 17,
+          "strong_discount_psf": 45
+        }
+      },
+      "agent_evaluation": {
+        "summary": "A genuine 1,087sf 3BR in a liquid 394-unit, 1999-built Hougang leasehold, asking $1.258M ($1,157psf). The ask is fair, not cheap: the project's own prints put this size at about $1.24M on a low floor to $1.29M on floors 11-15, and the two actual 1,087sf prints were $1.19M (Jun-25) and $1.219M (Nov-25). The floor is undisclosed, and about 68 years of lease remain.",
+        "rating": "Neutral",
+        "rating_rationale": "Neutral at $1.258M. VALUE: fitting the project's 29 resale prints since 2024 for date, size and floor gives about $1.24M (floors 01-05), $1.27M (06-10) and $1.29M (11-15), +/-4.5% per sale and slightly extrapolated in time. The expected close of $1.239M is therefore roughly fair value for a low floor and 2-4% under it for a higher one: no clear margin. The nearest evidence is no kinder: same-size units sold at $1.219M (Nov-25, floor 01-05) and $1.19M (Jun-25, floor 11-15), a 1,076sf low-floor unit at $1.22M (Sep-26), and a larger 1,173sf unit at only $1.228M (Oct-26, floor 06-10), though another 1,173sf made $1.355M in Sep-26. SCORE: the 797 leans on age_value (+14.9 MMR), i.e. the -20.7% gap to age-adjusted D19 peers. That looks like a standing price level for this pocket of Hougang rather than a mispricing. EXIT: resale demand is steady (6 sales in 2026, 11 in 2025), but the lease started Oct 1995, so about 68 years remain (not the 69 in the DB) and 61-63 at a 5-7yr exit, close to the 60-year mark where financing and CPF use get harder for more buyers. realsmart shows 77.6% of resales profitable (488 of 629), so 141 sellers lost money. CARRY: 3.7% gross, about 2.3% net. A Buy needs a real margin for the unknown floor and the lease: $1.18M, about 5% under low-floor fair value and just below both same-size prints. That is 6.2% under the ask, beyond the 3.9% a strong negotiation typically gets.",
+        "red_flags": [
+          "About 68 years of lease left (99 years from Oct 1995; the DB's 69 is overstated), 61-63 at a 5-7yr exit",
+          "Floor, stack and facing undisclosed; low vs floors 11-15 is worth roughly $45k on this size",
+          "A larger 1,173sf unit sold for $1.228M in Oct-26 (floor 06-10), $30k less than this ask",
+          "141 of 629 matched resales (22%) lost money",
+          "score_1000 of 797 is lifted by a persistent location discount",
+          "27-year-old estate: maintenance and sinking-fund exposure not checked",
+          "Hougang Central (830 units, integrated with the MRT) will compete for buyers and tenants around the exit window"
+        ],
+        "catalysts": [
+          "Defu station on Cross Island Line phase 1, about 2030: 464-668m straight-line depending on source",
+          "Hougang Central launch, which market estimates put above $2,500psf, could widen the price gap to older resale stock; narrative, not a measured edge",
+          "Low absolute price for a true 3BR in the OCR, with regular resale turnover",
+          "This listing's own ask was cut from $1.28M (6 Oct) to $1.258M; about 11 weeks on the market suggests some room"
+        ],
+        "rental_assessment": "Solid but modest: 37 URA 3BR contracts in 12 months, median $3,900. Recent 1,000-1,100sf leases (Sep-Nov 2026) ran $3,600-4,000. About 3.7% gross and 2.3% net at the ask, which is carry rather than a growth argument.",
+        "appreciation_assessment": "Project median rose from $968psf (2023) to $1,146psf (2026), in line with the bull market and helped by a low base. Do not project the 7.5% trailing CAGR: the tool's $1.77M 5-year exit price rests on it. Similar-age D19 projects have cooled (Regentville $1,182 to $1,174, Rio Vista $1,202 to $1,222 from 2025 to 2026), and the shortening lease argues for less than the OCR baseline.",
+        "stack_notes": "No profile exists, and this listing gives no floor, stack or facing, so researched stack data could not be joined to it; profile research was skipped. The '31 Hougang Avenue 7' address is the portal default for the project. A likely EdgeProp cross-listing (same size and psf) says corner unit and renovated, also with no floor. Bedroom check at 1,087sf: ok, a real 3BR.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": null,
+        "appreciation_rate_source": null,
+        "realscore": null,
+        "realsmart_pct_profitable": 77.6,
+        "realsmart_annual_return_pct": 6.2,
+        "max_buy_price": 1180000
+      },
+      "source": {
+        "run_dir": "output/run_145_500276063",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-evergreen-park-500276063",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }
