@@ -1,71 +1,88 @@
 Project Name,Transacted Price ($),Area (SQFT),Unit Price ($ PSF),Sale Date,Street Name,Type of Sale,Type of Area,Area (SQM),Unit Price ($ PSM),Nett Price($),Property Type,Number of Units,Tenure,Postal District,Market Segment,Floor Level
+NORWOOD GRAND,"2,737,000","1,313.21","2,084",Dec-26,CHAMPIONS WAY,New Sale,Strata,122,"22,434",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+WOODGROVE CONDOMINIUM,"2,200,000","2,023.63","1,087",Dec-26,WOODGROVE DRIVE,Resale,Strata,188,"11,702",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
+CASABLANCA,"1,310,000","1,119.46","1,170",Nov-26,ROSEWOOD DRIVE,Resale,Strata,104,"12,596",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,11 to 15
+ROSEWOOD,"1,000,000","1,011.82",988,Nov-26,ROSEWOOD DRIVE,Resale,Strata,94,"10,638",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"2,722,000","1,313.21","2,073",Nov-26,CHAMPIONS WAY,New Sale,Strata,122,"22,311",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"2,722,000","1,313.21","2,073",Nov-26,CHAMPIONS WAY,New Sale,Strata,122,"22,311",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"2,726,000","1,334.74","2,042",Nov-26,CHAMPIONS WAY,New Sale,Strata,124,"21,984",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"1,000,000","1,334.74",749,Nov-26,ROSEWOOD DRIVE,Resale,Strata,124,"8,065",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+WOODHAVEN,"1,921,930","1,173.28","1,638",Nov-26,WOODGROVE AVENUE,Resale,Strata,109,"17,632",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+ROSEWOOD SUITES,"1,200,000","1,097.93","1,093",Oct-26,ROSEWOOD DRIVE,Resale,Strata,102,"11,765",-,Condominium,1,99 yrs lease commencing from 2008,25,Outside Central Region,01 to 05
 ROSEWOOD SUITES,"1,180,000","1,205.57",979,Oct-26,ROSEWOOD DRIVE,Resale,Strata,112,"10,536",-,Condominium,1,99 yrs lease commencing from 2008,25,Outside Central Region,01 to 05
+CASABLANCA,"1,045,000",925.7,"1,129",Oct-26,ROSEWOOD DRIVE,Resale,Strata,86,"12,151",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,06 to 10
+CASABLANCA,"1,370,000","1,184.04","1,157",Oct-26,ROSEWOOD DRIVE,Resale,Strata,110,"12,455",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,06 to 10
+ROSEWOOD,"1,060,000","1,011.82","1,048",Oct-26,ROSEWOOD DRIVE,Resale,Strata,94,"11,277",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,06 to 10
+ROSEWOOD,"1,330,000","1,173.28","1,134",Oct-26,ROSEWOOD DRIVE,Resale,Strata,109,"12,202",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,06 to 10
+ROSEWOOD,"1,065,000","1,033.34","1,031",Oct-26,ROSEWOOD DRIVE,Resale,Strata,96,"11,094",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"2,776,000","1,313.21","2,114",Oct-26,CHAMPIONS WAY,New Sale,Strata,122,"22,754",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
 ROSEWOOD,"1,180,000","1,173.28","1,006",Sep-26,ROSEWOOD DRIVE,Resale,Strata,109,"10,826",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"2,749,000","1,313.21","2,093",Sep-26,CHAMPIONS WAY,New Sale,Strata,122,"22,533",-,Apartment,1,99 years leasehold,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"2,776,000","1,313.21","2,114",Sep-26,CHAMPIONS WAY,New Sale,Strata,122,"22,754",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
 NORWOOD GRAND,"2,763,000","1,313.21","2,104",Sep-26,CHAMPIONS WAY,New Sale,Strata,122,"22,648",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"2,736,000","1,313.21","2,083",Sep-26,CHAMPIONS WAY,New Sale,Strata,122,"22,426",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"2,674,000","1,334.74","2,003",Sep-26,CHAMPIONS WAY,New Sale,Strata,124,"21,565",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"2,740,000","1,334.74","2,053",Sep-26,CHAMPIONS WAY,New Sale,Strata,124,"22,097",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"2,695,000","1,313.21","2,052",Sep-26,CHAMPIONS WAY,New Sale,Strata,122,"22,090",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"2,776,000","1,313.21","2,114",Sep-26,CHAMPIONS WAY,New Sale,Strata,122,"22,754",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
+NORWOOD GRAND,"2,749,000","1,313.21","2,093",Sep-26,CHAMPIONS WAY,New Sale,Strata,122,"22,533",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 PARC ROSEWOOD,"630,000",430.56,"1,463",Sep-26,ROSEWOOD DRIVE,Resale,Strata,40,"15,750",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-WOODHAVEN,"980,000",699.66,"1,401",Sep-26,WOODGROVE AVENUE,Resale,Strata,65,"15,077",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"1,860,000","1,173.28","1,585",Sep-26,WOODGROVE AVENUE,Resale,Strata,109,"17,064",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+WOODHAVEN,"980,000",699.66,"1,401",Sep-26,WOODGROVE AVENUE,Resale,Strata,65,"15,077",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+ROSEWOOD SUITES,"1,320,000","1,259.39","1,048",Aug-26,ROSEWOOD DRIVE,Resale,Strata,117,"11,282",-,Condominium,1,99 yrs lease commencing from 2008,25,Outside Central Region,01 to 05
 ROSEWOOD,"1,035,000","1,011.82","1,023",Aug-26,ROSEWOOD DRIVE,Resale,Strata,94,"11,011",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"2,682,000","1,313.21","2,042",Aug-26,CHAMPIONS WAY,New Sale,Strata,122,"21,984",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"2,753,000","1,334.74","2,063",Aug-26,CHAMPIONS WAY,New Sale,Strata,124,"22,202",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"2,709,000","1,313.21","2,063",Aug-26,CHAMPIONS WAY,New Sale,Strata,122,"22,205",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"2,793,000","1,334.74","2,093",Aug-26,CHAMPIONS WAY,New Sale,Strata,124,"22,524",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"2,753,000","1,334.74","2,063",Aug-26,CHAMPIONS WAY,New Sale,Strata,124,"22,202",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"2,682,000","1,313.21","2,042",Aug-26,CHAMPIONS WAY,New Sale,Strata,122,"21,984",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 WOODGROVE CONDOMINIUM,"1,610,000","1,517.72","1,061",Aug-26,WOODGROVE DRIVE,Resale,Strata,141,"11,418",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"650,000",430.56,"1,510",Aug-26,ROSEWOOD DRIVE,Resale,Strata,40,"16,250",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"1,638,000","1,765.3",928,Aug-26,ROSEWOOD DRIVE,Resale,Strata,164,"9,988",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 ROSEWOOD,"1,650,000","1,636.13","1,008",Jul-26,ROSEWOOD DRIVE,Resale,Strata,152,"10,855",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"2,778,000","1,334.74","2,081",Jul-26,CHAMPIONS WAY,New Sale,Strata,124,"22,403",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
 NORWOOD GRAND,"2,686,000","1,334.74","2,012",Jul-26,CHAMPIONS WAY,New Sale,Strata,124,"21,661",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"2,673,000","1,334.74","2,003",Jul-26,CHAMPIONS WAY,New Sale,Strata,124,"21,556",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"2,721,000","1,313.21","2,072",Jul-26,CHAMPIONS WAY,New Sale,Strata,122,"22,303",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"2,778,000","1,334.74","2,081",Jul-26,CHAMPIONS WAY,New Sale,Strata,124,"22,403",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
-PARC ROSEWOOD,"1,850,000","2,249.68",822,Jul-26,ROSEWOOD DRIVE,Resale,Strata,209,"8,852",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"820,000",602.78,"1,360",Jul-26,ROSEWOOD DRIVE,Resale,Strata,56,"14,643",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-WOODHAVEN,"1,941,560","1,345.5","1,443",Jul-26,WOODGROVE AVENUE,Resale,Strata,125,"15,532",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"1,850,000","2,249.68",822,Jul-26,ROSEWOOD DRIVE,Resale,Strata,209,"8,852",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"1,695,960","1,119.46","1,515",Jul-26,WOODGROVE AVENUE,Resale,Strata,104,"16,307",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+WOODHAVEN,"1,941,560","1,345.5","1,443",Jul-26,WOODGROVE AVENUE,Resale,Strata,125,"15,532",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 ROSEWOOD,"1,355,000","1,184.04","1,144",Jun-26,ROSEWOOD DRIVE,Resale,Strata,110,"12,318",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,16 to 20
 ROSEWOOD,"1,060,000","1,011.82","1,048",Jun-26,ROSEWOOD DRIVE,Resale,Strata,94,"11,277",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"2,765,000","1,334.74","2,072",Jun-26,CHAMPIONS WAY,New Sale,Strata,124,"22,298",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"2,739,000","1,334.74","2,052",Jun-26,CHAMPIONS WAY,New Sale,Strata,124,"22,089",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"2,735,000","1,313.21","2,083",Jun-26,CHAMPIONS WAY,New Sale,Strata,122,"22,418",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"2,765,000","1,334.74","2,072",Jun-26,CHAMPIONS WAY,New Sale,Strata,124,"22,298",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-PARC ROSEWOOD,"655,000",516.67,"1,268",Jun-26,ROSEWOOD DRIVE,Resale,Strata,48,"13,646",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"800,000",581.26,"1,376",Jun-26,ROSEWOOD DRIVE,Resale,Strata,54,"14,815",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-WOODHAVEN,"1,711,710","1,119.46","1,529",Jun-26,WOODGROVE AVENUE,Resale,Strata,104,"16,459",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-WOODHAVEN,"1,580,000","1,119.46","1,411",Jun-26,WOODGROVE AVENUE,Resale,Strata,104,"15,192",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"655,000",516.67,"1,268",Jun-26,ROSEWOOD DRIVE,Resale,Strata,48,"13,646",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"950,000",699.66,"1,358",Jun-26,WOODGROVE AVENUE,Resale,Strata,65,"14,615",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"1,872,360","1,173.28","1,596",Jun-26,WOODGROVE AVENUE,Resale,Strata,109,"17,178",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+WOODHAVEN,"1,711,710","1,119.46","1,529",Jun-26,WOODGROVE AVENUE,Resale,Strata,104,"16,459",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"1,694,520","1,119.46","1,514",Jun-26,WOODGROVE AVENUE,Resale,Strata,104,"16,293",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+WOODHAVEN,"1,580,000","1,119.46","1,411",Jun-26,WOODGROVE AVENUE,Resale,Strata,104,"15,192",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 CASABLANCA,"1,380,000","1,184.04","1,166",May-26,ROSEWOOD DRIVE,Resale,Strata,110,"12,545",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,06 to 10
 CASABLANCA,"1,280,000","1,119.46","1,143",May-26,ROSEWOOD DRIVE,Resale,Strata,104,"12,308",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,11 to 15
+ROSEWOOD,"1,280,000","1,173.28","1,091",May-26,ROSEWOOD DRIVE,Resale,Strata,109,"11,743",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,06 to 10
 ROSEWOOD,"1,970,000","2,152.8",915,May-26,ROSEWOOD DRIVE,Resale,Strata,200,"9,850",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,16 to 20
 ROSEWOOD,"1,320,000","1,173.28","1,125",May-26,ROSEWOOD DRIVE,Resale,Strata,109,"12,110",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,01 to 05
-ROSEWOOD,"1,280,000","1,173.28","1,091",May-26,ROSEWOOD DRIVE,Resale,Strata,109,"11,743",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"2,752,000","1,334.74","2,062",May-26,CHAMPIONS WAY,New Sale,Strata,124,"22,194",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"2,778,000","1,334.74","2,081",May-26,CHAMPIONS WAY,New Sale,Strata,124,"22,403",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
 NORWOOD GRAND,"2,668,000","1,313.21","2,032",May-26,CHAMPIONS WAY,New Sale,Strata,122,"21,869",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"2,786,000","1,313.21","2,122",May-26,CHAMPIONS WAY,New Sale,Strata,122,"22,836",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
 PARC ROSEWOOD,"660,000",430.56,"1,533",May-26,ROSEWOOD DRIVE,Resale,Strata,40,"16,500",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"1,807,900","1,173.28","1,541",May-26,WOODGROVE AVENUE,Resale,Strata,109,"16,586",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-WOODHAVEN,"1,805,940","1,173.28","1,539",May-26,WOODGROVE AVENUE,Resale,Strata,109,"16,568",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"1,847,970","1,173.28","1,575",May-26,WOODGROVE AVENUE,Resale,Strata,109,"16,954",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+WOODHAVEN,"1,805,940","1,173.28","1,539",May-26,WOODGROVE AVENUE,Resale,Strata,109,"16,568",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 CASABLANCA,"1,270,000","1,194.8","1,063",Apr-26,ROSEWOOD DRIVE,Resale,Strata,111,"11,441",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,01 to 05
 CASABLANCA,"996,000",893.41,"1,115",Apr-26,ROSEWOOD DRIVE,Resale,Strata,83,"12,000",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,11 to 15
 ROSEWOOD,"1,600,000","1,474.67","1,085",Apr-26,ROSEWOOD DRIVE,Resale,Strata,137,"11,679",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,06 to 10
 THE WOODGROVE,"968,000","1,033.34",937,Apr-26,WOODGROVE DRIVE,Resale,Strata,96,"10,083",-,Apartment,1,99 yrs lease commencing from 1996,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"2,712,000","1,334.74","2,032",Apr-26,CHAMPIONS WAY,New Sale,Strata,124,"21,871",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-PARC ROSEWOOD,"1,645,000","1,765.3",932,Apr-26,ROSEWOOD DRIVE,Resale,Strata,164,"10,030",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"900,000",775.01,"1,161",Apr-26,ROSEWOOD DRIVE,Resale,Strata,72,"12,500",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"693,888",527.44,"1,316",Apr-26,ROSEWOOD DRIVE,Resale,Strata,49,"14,161",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"1,680,000","1,625.36","1,034",Apr-26,ROSEWOOD DRIVE,Resale,Strata,151,"11,126",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"658,000",430.56,"1,528",Apr-26,ROSEWOOD DRIVE,Resale,Strata,40,"16,450",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"1,930,000","2,325.02",830,Apr-26,ROSEWOOD DRIVE,Resale,Strata,216,"8,935",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-CASABLANCA,"1,288,888","1,119.46","1,151",Mar-26,ROSEWOOD DRIVE,Resale,Strata,104,"12,393",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,11 to 15
+PARC ROSEWOOD,"1,645,000","1,765.3",932,Apr-26,ROSEWOOD DRIVE,Resale,Strata,164,"10,030",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"693,888",527.44,"1,316",Apr-26,ROSEWOOD DRIVE,Resale,Strata,49,"14,161",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"1,680,000","1,625.36","1,034",Apr-26,ROSEWOOD DRIVE,Resale,Strata,151,"11,126",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"900,000",775.01,"1,161",Apr-26,ROSEWOOD DRIVE,Resale,Strata,72,"12,500",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 CASABLANCA,"1,280,000","1,119.46","1,143",Mar-26,ROSEWOOD DRIVE,Resale,Strata,104,"12,308",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,11 to 15
+CASABLANCA,"1,288,888","1,119.46","1,151",Mar-26,ROSEWOOD DRIVE,Resale,Strata,104,"12,393",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,11 to 15
 ROSEWOOD,"2,420,000","2,744.82",882,Mar-26,ROSEWOOD DRIVE,Resale,Strata,255,"9,490",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,16 to 20
 NORWOOD GRAND,"2,694,000","1,313.21","2,051",Mar-26,CHAMPIONS WAY,New Sale,Strata,122,"22,082",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"2,760,000","1,313.21","2,102",Mar-26,CHAMPIONS WAY,New Sale,Strata,122,"22,623",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
@@ -111,10 +128,10 @@ ROSEWOOD,"1,568,888","1,625.36",965,Oct-25,ROSEWOOD DRIVE,Resale,Strata,151,"10,
 THE WOODGROVE,"900,000",893.41,"1,007",Oct-25,WOODGROVE DRIVE,Resale,Strata,83,"10,843",-,Apartment,1,99 yrs lease commencing from 1996,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"2,773,000","1,313.21","2,112",Oct-25,CHAMPIONS WAY,New Sale,Strata,122,"22,730",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"2,707,000","1,313.21","2,061",Oct-25,CHAMPIONS WAY,New Sale,Strata,122,"22,189",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"893,000",742.72,"1,202",Oct-25,ROSEWOOD DRIVE,Resale,Strata,69,"12,942",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"650,000",430.56,"1,510",Oct-25,ROSEWOOD DRIVE,Resale,Strata,40,"16,250",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"665,000",505.91,"1,314",Oct-25,ROSEWOOD DRIVE,Resale,Strata,47,"14,149",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"1,130,000","1,259.39",897,Oct-25,ROSEWOOD DRIVE,Resale,Strata,117,"9,658",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"893,000",742.72,"1,202",Oct-25,ROSEWOOD DRIVE,Resale,Strata,69,"12,942",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"650,000",430.56,"1,510",Oct-25,ROSEWOOD DRIVE,Resale,Strata,40,"16,250",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"900,000",742.72,"1,212",Oct-25,ROSEWOOD DRIVE,Resale,Strata,69,"13,043",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"930,000",753.48,"1,234",Oct-25,ROSEWOOD DRIVE,Resale,Strata,70,"13,286",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"685,000",430.56,"1,591",Oct-25,ROSEWOOD DRIVE,Resale,Strata,40,"17,125",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
@@ -183,22 +200,22 @@ ROSEWOOD SUITES,"1,880,000","1,894.46",992,Feb-25,ROSEWOOD DRIVE,Resale,Strata,1
 NORWOOD GRAND,"2,707,000","1,313.21","2,061",Feb-25,CHAMPIONS WAY,New Sale,Strata,122,"22,189",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 WOODGROVE CONDOMINIUM,"1,171,000","1,184.04",989,Feb-25,WOODGROVE DRIVE,Resale,Strata,110,"10,645",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"680,000",516.67,"1,316",Feb-25,ROSEWOOD DRIVE,Resale,Strata,48,"14,167",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"825,000",602.78,"1,369",Feb-25,ROSEWOOD DRIVE,Resale,Strata,56,"14,732",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"670,000",430.56,"1,556",Feb-25,ROSEWOOD DRIVE,Resale,Strata,40,"16,750",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"652,000",430.56,"1,514",Feb-25,ROSEWOOD DRIVE,Resale,Strata,40,"16,300",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"1,088,000","1,259.39",864,Feb-25,ROSEWOOD DRIVE,Resale,Strata,117,"9,299",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"825,000",602.78,"1,369",Feb-25,ROSEWOOD DRIVE,Resale,Strata,56,"14,732",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 CASABLANCA,"1,320,000","1,184.04","1,115",Jan-25,ROSEWOOD DRIVE,Resale,Strata,110,"12,000",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,11 to 15
 WOODGROVE CONDOMINIUM,"1,580,000","1,614.6",979,Jan-25,WOODGROVE DRIVE,Resale,Strata,150,"10,533",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
 WOODGROVE CONDOMINIUM,"1,950,000","1,980.58",985,Jan-25,WOODGROVE DRIVE,Resale,Strata,184,"10,598",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"1,160,000",968.76,"1,197",Jan-25,ROSEWOOD DRIVE,Resale,Strata,90,"12,889",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 ROSEWOOD SUITES,"1,060,000",990.29,"1,070",Dec-24,ROSEWOOD DRIVE,Resale,Strata,92,"11,522",-,Condominium,1,99 yrs lease commencing from 2008,25,Outside Central Region,01 to 05
-CASABLANCA,"1,240,000","1,130.22","1,097",Dec-24,ROSEWOOD DRIVE,Resale,Strata,105,"11,810",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,01 to 05
 CASABLANCA,"1,035,000",925.7,"1,118",Dec-24,ROSEWOOD DRIVE,Resale,Strata,86,"12,035",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,16 to 20
+CASABLANCA,"1,240,000","1,130.22","1,097",Dec-24,ROSEWOOD DRIVE,Resale,Strata,105,"11,810",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"2,142,000","1,044.11","2,052",Dec-24,CHAMPIONS WAY,New Sale,Strata,97,"22,082",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 WOODGROVE CONDOMINIUM,"1,200,000","1,184.04","1,013",Dec-24,WOODGROVE DRIVE,Resale,Strata,110,"10,909",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"640,800",430.56,"1,488",Dec-24,ROSEWOOD DRIVE,Resale,Strata,40,"16,020",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"665,000",430.56,"1,545",Dec-24,ROSEWOOD DRIVE,Resale,Strata,40,"16,625",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"780,000",581.26,"1,342",Dec-24,ROSEWOOD DRIVE,Resale,Strata,54,"14,444",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"640,800",430.56,"1,488",Dec-24,ROSEWOOD DRIVE,Resale,Strata,40,"16,020",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"890,000",699.66,"1,272",Dec-24,WOODGROVE AVENUE,Resale,Strata,65,"13,692",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 CASABLANCA,"980,000",925.7,"1,059",Nov-24,ROSEWOOD DRIVE,Resale,Strata,86,"11,395",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,06 to 10
 CASABLANCA,"1,200,000","1,130.22","1,062",Nov-24,ROSEWOOD DRIVE,Resale,Strata,105,"11,429",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,01 to 05
@@ -231,6 +248,42 @@ NORWOOD GRAND,"2,046,000","1,044.11","1,960",Oct-24,CHAMPIONS WAY,New Sale,Strat
 NORWOOD GRAND,"2,163,000","1,044.11","2,072",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"22,299",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
 NORWOOD GRAND,"2,147,000","1,044.11","2,056",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"22,134",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"2,030,000","1,044.11","1,944",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"20,928",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"2,361,000","1,173.28","2,012",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"21,661",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"2,283,000","1,173.28","1,946",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"20,945",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"2,322,000","1,173.28","1,979",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"21,303",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"2,296,000","1,173.28","1,957",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"21,064",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"2,348,000","1,173.28","2,001",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"21,541",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"2,387,000","1,173.28","2,034",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"21,899",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"2,374,000","1,173.28","2,023",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"21,780",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"2,693,000","1,313.21","2,051",Oct-24,CHAMPIONS WAY,New Sale,Strata,122,"22,074",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"2,719,000","1,313.21","2,071",Oct-24,CHAMPIONS WAY,New Sale,Strata,122,"22,287",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"2,706,000","1,313.21","2,061",Oct-24,CHAMPIONS WAY,New Sale,Strata,122,"22,180",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"2,667,000","1,313.21","2,031",Oct-24,CHAMPIONS WAY,New Sale,Strata,122,"21,861",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,531,000",710.42,"2,155",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,197",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,555,000",710.42,"2,189",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,561",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,507,000",710.42,"2,121",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,833",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,523,000",710.42,"2,144",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,076",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,539,000",710.42,"2,166",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,318",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,491,000",710.42,"2,099",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,591",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,515,000",710.42,"2,133",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,955",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,563,000",710.42,"2,200",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,682",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
+NORWOOD GRAND,"1,372,000",667.37,"2,056",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"22,129",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,364,000",667.37,"2,044",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"22,000",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,338,000",667.37,"2,005",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"21,581",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,499,000",710.42,"2,110",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,712",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,483,000",710.42,"2,087",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,470",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,547,000",710.42,"2,178",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,439",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,570,000",710.42,"2,210",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,788",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
+NORWOOD GRAND,"1,562,000",710.42,"2,199",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,667",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,490,000",710.42,"2,097",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,576",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,498,000",710.42,"2,109",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,697",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,538,000",710.42,"2,165",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,303",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,522,000",710.42,"2,142",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,061",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,506,000",710.42,"2,120",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,818",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,530,000",710.42,"2,154",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,182",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,546,000",710.42,"2,176",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,424",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,514,000",710.42,"2,131",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,939",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,554,000",710.42,"2,187",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,545",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"1,832,000",871.88,"2,101",Oct-24,CHAMPIONS WAY,New Sale,Strata,81,"22,617",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"1,791,000",871.88,"2,054",Oct-24,CHAMPIONS WAY,New Sale,Strata,81,"22,111",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"1,782,000",871.88,"2,044",Oct-24,CHAMPIONS WAY,New Sale,Strata,81,"22,000",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
@@ -253,6 +306,43 @@ NORWOOD GRAND,"1,915,000",904.18,"2,118",Oct-24,CHAMPIONS WAY,New Sale,Strata,84
 NORWOOD GRAND,"1,885,000",904.18,"2,085",Oct-24,CHAMPIONS WAY,New Sale,Strata,84,"22,440",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"1,935,000",904.18,"2,140",Oct-24,CHAMPIONS WAY,New Sale,Strata,84,"23,036",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"1,905,000",904.18,"2,107",Oct-24,CHAMPIONS WAY,New Sale,Strata,84,"22,679",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,388,000",667.37,"2,080",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"22,387",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,404,000",667.37,"2,104",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"22,645",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,420,000",667.37,"2,128",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"22,903",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
+NORWOOD GRAND,"1,380,000",667.37,"2,068",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"22,258",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,396,000",667.37,"2,092",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"22,516",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,078,000",495.14,"2,177",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,435",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,043,000",495.14,"2,106",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"22,674",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,036,000",495.14,"2,092",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"22,522",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,050,000",495.14,"2,121",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"22,826",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,079,000",495.14,"2,179",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,457",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,064,000",495.14,"2,149",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,130",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,071,000",495.14,"2,163",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,283",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,085,000",495.14,"2,191",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,587",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
+NORWOOD GRAND,"1,022,000",495.14,"2,064",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"22,217",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,029,000",495.14,"2,078",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"22,370",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,303,000",624.31,"2,087",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,466",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,295,000",624.31,"2,074",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,328",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,313,000",624.31,"2,103",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,638",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,327,000",624.31,"2,126",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,879",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,311,000",624.31,"2,100",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,603",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,271,000",624.31,"2,036",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"21,914",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,343,000",624.31,"2,151",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,155",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,351,000",624.31,"2,164",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,293",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
+NORWOOD GRAND,"1,279,000",624.31,"2,049",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,052",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,287,000",624.31,"2,061",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,190",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,335,000",624.31,"2,138",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,017",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"2,413,000","1,173.28","2,057",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"22,138",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
+NORWOOD GRAND,"2,400,000","1,173.28","2,046",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"22,018",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"2,309,000","1,173.28","1,968",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"21,183",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"2,331,000","1,173.28","1,987",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"21,385",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"2,108,000","1,044.11","2,019",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"21,732",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"2,058,000","1,044.11","1,971",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"21,216",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"2,131,000","1,044.11","2,041",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"21,969",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,998,000","1,044.11","1,914",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"20,598",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"2,014,000","1,044.11","1,929",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"20,763",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"2,672,000","1,334.74","2,002",Oct-24,CHAMPIONS WAY,New Sale,Strata,124,"21,548",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"2,620,000","1,334.74","1,963",Oct-24,CHAMPIONS WAY,New Sale,Strata,124,"21,129",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"1,925,000",904.18,"2,129",Oct-24,CHAMPIONS WAY,New Sale,Strata,84,"22,917",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"1,895,000",904.18,"2,096",Oct-24,CHAMPIONS WAY,New Sale,Strata,84,"22,560",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"1,865,000",904.18,"2,063",Oct-24,CHAMPIONS WAY,New Sale,Strata,84,"22,202",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
@@ -264,13 +354,6 @@ NORWOOD GRAND,"2,646,000","1,334.74","1,982",Oct-24,CHAMPIONS WAY,New Sale,Strat
 NORWOOD GRAND,"1,412,000",667.37,"2,116",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"22,774",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"1,356,000",667.37,"2,032",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"21,871",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"1,348,000",667.37,"2,020",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"21,742",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"2,108,000","1,044.11","2,019",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"21,732",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"2,058,000","1,044.11","1,971",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"21,216",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"2,131,000","1,044.11","2,041",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"21,969",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,998,000","1,044.11","1,914",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"20,598",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"2,014,000","1,044.11","1,929",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"20,763",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"2,672,000","1,334.74","2,002",Oct-24,CHAMPIONS WAY,New Sale,Strata,124,"21,548",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"2,620,000","1,334.74","1,963",Oct-24,CHAMPIONS WAY,New Sale,Strata,124,"21,129",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"1,837,000",904.18,"2,032",Oct-24,CHAMPIONS WAY,New Sale,Strata,84,"21,869",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"1,897,000",904.18,"2,098",Oct-24,CHAMPIONS WAY,New Sale,Strata,84,"22,583",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"1,857,000",904.18,"2,054",Oct-24,CHAMPIONS WAY,New Sale,Strata,84,"22,107",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
@@ -329,14 +412,6 @@ NORWOOD GRAND,"1,525,000",710.42,"2,147",Oct-24,CHAMPIONS WAY,New Sale,Strata,66
 NORWOOD GRAND,"1,541,000",710.42,"2,169",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,348",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"1,549,000",710.42,"2,180",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,470",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
 NORWOOD GRAND,"1,493,000",710.42,"2,102",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,621",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"2,361,000","1,173.28","2,012",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"21,661",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"2,283,000","1,173.28","1,946",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"20,945",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"2,322,000","1,173.28","1,979",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"21,303",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"2,296,000","1,173.28","1,957",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"21,064",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"2,348,000","1,173.28","2,001",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"21,541",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"2,387,000","1,173.28","2,034",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"21,899",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"2,374,000","1,173.28","2,023",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"21,780",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"2,693,000","1,313.21","2,051",Oct-24,CHAMPIONS WAY,New Sale,Strata,122,"22,074",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"2,706,000","1,313.21","2,061",Oct-24,CHAMPIONS WAY,New Sale,Strata,122,"22,180",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"2,654,000","1,313.21","2,021",Oct-24,CHAMPIONS WAY,New Sale,Strata,122,"21,754",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"2,719,000","1,313.21","2,071",Oct-24,CHAMPIONS WAY,New Sale,Strata,122,"22,287",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
@@ -356,59 +431,6 @@ NORWOOD GRAND,"1,268,000",624.31,"2,031",Oct-24,CHAMPIONS WAY,New Sale,Strata,58
 NORWOOD GRAND,"1,326,000",624.31,"2,124",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,862",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"1,265,000",624.31,"2,026",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"21,810",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"1,255,000",624.31,"2,010",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"21,638",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,372,000",667.37,"2,056",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"22,129",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,364,000",667.37,"2,044",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"22,000",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,338,000",667.37,"2,005",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"21,581",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,388,000",667.37,"2,080",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"22,387",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,404,000",667.37,"2,104",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"22,645",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,420,000",667.37,"2,128",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"22,903",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
-NORWOOD GRAND,"1,380,000",667.37,"2,068",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"22,258",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,396,000",667.37,"2,092",Oct-24,CHAMPIONS WAY,New Sale,Strata,62,"22,516",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,078,000",495.14,"2,177",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,435",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,043,000",495.14,"2,106",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"22,674",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,036,000",495.14,"2,092",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"22,522",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,050,000",495.14,"2,121",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"22,826",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,079,000",495.14,"2,179",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,457",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,064,000",495.14,"2,149",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,130",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,071,000",495.14,"2,163",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,283",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,085,000",495.14,"2,191",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,587",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
-NORWOOD GRAND,"1,022,000",495.14,"2,064",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"22,217",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,029,000",495.14,"2,078",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"22,370",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,303,000",624.31,"2,087",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,466",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,295,000",624.31,"2,074",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,328",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,313,000",624.31,"2,103",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,638",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,327,000",624.31,"2,126",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,879",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,311,000",624.31,"2,100",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,603",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,271,000",624.31,"2,036",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"21,914",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,343,000",624.31,"2,151",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,155",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,351,000",624.31,"2,164",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,293",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
-NORWOOD GRAND,"1,279,000",624.31,"2,049",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,052",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,287,000",624.31,"2,061",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,190",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"2,719,000","1,313.21","2,071",Oct-24,CHAMPIONS WAY,New Sale,Strata,122,"22,287",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"2,706,000","1,313.21","2,061",Oct-24,CHAMPIONS WAY,New Sale,Strata,122,"22,180",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"2,667,000","1,313.21","2,031",Oct-24,CHAMPIONS WAY,New Sale,Strata,122,"21,861",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,531,000",710.42,"2,155",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,197",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,555,000",710.42,"2,189",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,561",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,507,000",710.42,"2,121",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,833",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,523,000",710.42,"2,144",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,076",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,539,000",710.42,"2,166",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,318",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,491,000",710.42,"2,099",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,591",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,515,000",710.42,"2,133",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,955",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,563,000",710.42,"2,200",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,682",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
-NORWOOD GRAND,"1,499,000",710.42,"2,110",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,712",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,483,000",710.42,"2,087",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,470",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,547,000",710.42,"2,178",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,439",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,570,000",710.42,"2,210",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,788",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
-NORWOOD GRAND,"1,562,000",710.42,"2,199",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,667",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,490,000",710.42,"2,097",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,576",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,498,000",710.42,"2,109",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,697",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,538,000",710.42,"2,165",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,303",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,522,000",710.42,"2,142",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,061",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,506,000",710.42,"2,120",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,818",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,530,000",710.42,"2,154",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,182",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,546,000",710.42,"2,176",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,424",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,514,000",710.42,"2,131",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"22,939",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,554,000",710.42,"2,187",Oct-24,CHAMPIONS WAY,New Sale,Strata,66,"23,545",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"1,238,000",624.31,"1,983",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"21,345",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"1,274,000",624.31,"2,041",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"21,966",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"1,338,000",624.31,"2,143",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,069",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
@@ -422,14 +444,21 @@ NORWOOD GRAND,"1,042,000",495.14,"2,104",Oct-24,CHAMPIONS WAY,New Sale,Strata,46
 NORWOOD GRAND,"1,024,000",495.14,"2,068",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"22,261",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"1,033,000",495.14,"2,086",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"22,457",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"1,060,000",495.14,"2,141",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,043",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,335,000",624.31,"2,138",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,017",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"2,413,000","1,173.28","2,057",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"22,138",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
-NORWOOD GRAND,"2,400,000","1,173.28","2,046",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"22,018",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"2,309,000","1,173.28","1,968",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"21,183",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"2,331,000","1,173.28","1,987",Oct-24,CHAMPIONS WAY,New Sale,Strata,109,"21,385",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,383,000",624.31,"2,215",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,845",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
+NORWOOD GRAND,"1,087,000",495.14,"2,195",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,630",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,115,000",495.14,"2,252",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"24,239",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
+NORWOOD GRAND,"1,066,000",495.14,"2,153",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,174",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,088,000",495.14,"2,197",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,652",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,094,000",495.14,"2,209",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,783",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,080,000",495.14,"2,181",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,478",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,108,000",495.14,"2,238",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"24,087",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,052,000",495.14,"2,125",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"22,870",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,052,000",495.14,"2,125",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"22,870",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,073,000",495.14,"2,167",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,326",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"1,339,000",624.31,"2,145",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,086",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"1,283,000",624.31,"2,055",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,121",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"1,353,000",624.31,"2,167",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,328",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"2,123,000","1,044.11","2,033",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"21,887",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"1,307,000",624.31,"2,094",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,534",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"1,384,000",624.31,"2,217",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,862",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
 NORWOOD GRAND,"1,299,000",624.31,"2,081",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,397",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
@@ -455,6 +484,11 @@ NORWOOD GRAND,"1,361,000",624.31,"2,180",Oct-24,CHAMPIONS WAY,New Sale,Strata,58
 NORWOOD GRAND,"1,327,000",624.31,"2,126",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,879",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"1,329,000",624.31,"2,129",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,914",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"1,375,000",624.31,"2,202",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,707",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,352,000",624.31,"2,166",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,310",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,335,000",624.31,"2,138",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,017",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,369,000",624.31,"2,193",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,603",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
+NORWOOD GRAND,"1,337,000",624.31,"2,142",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,052",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
+NORWOOD GRAND,"1,321,000",624.31,"2,116",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,776",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"2,068,000","1,044.11","1,981",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"21,320",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"2,090,000","1,044.11","2,002",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"21,546",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
 NORWOOD GRAND,"2,101,000","1,044.11","2,012",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"21,660",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
@@ -486,31 +520,14 @@ NORWOOD GRAND,"1,307,000",624.31,"2,094",Oct-24,CHAMPIONS WAY,New Sale,Strata,58
 NORWOOD GRAND,"1,323,000",624.31,"2,119",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,810",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"1,342,000",624.31,"2,150",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,138",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 NORWOOD GRAND,"1,347,000",624.31,"2,158",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,224",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,352,000",624.31,"2,166",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,310",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,335,000",624.31,"2,138",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,017",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,369,000",624.31,"2,193",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,603",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,337,000",624.31,"2,142",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,052",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,321,000",624.31,"2,116",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"22,776",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,383,000",624.31,"2,215",Oct-24,CHAMPIONS WAY,New Sale,Strata,58,"23,845",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
-NORWOOD GRAND,"1,087,000",495.14,"2,195",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,630",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,115,000",495.14,"2,252",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"24,239",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,11 to 15
-NORWOOD GRAND,"1,066,000",495.14,"2,153",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,174",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,088,000",495.14,"2,197",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,652",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,094,000",495.14,"2,209",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,783",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,080,000",495.14,"2,181",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,478",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,108,000",495.14,"2,238",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"24,087",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
-NORWOOD GRAND,"1,052,000",495.14,"2,125",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"22,870",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,052,000",495.14,"2,125",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"22,870",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"1,073,000",495.14,"2,167",Oct-24,CHAMPIONS WAY,New Sale,Strata,46,"23,326",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,01 to 05
-NORWOOD GRAND,"2,123,000","1,044.11","2,033",Oct-24,CHAMPIONS WAY,New Sale,Strata,97,"21,887",-,Apartment,1,99 yrs lease commencing from 2023,25,Outside Central Region,06 to 10
 WOODGROVE CONDOMINIUM,"1,300,000","1,625.36",800,Oct-24,WOODGROVE DRIVE,Resale,Strata,151,"8,609",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
 WOODGROVE CONDOMINIUM,"1,200,000","1,194.8","1,004",Oct-24,WOODGROVE DRIVE,Resale,Strata,111,"10,811",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"653,000",430.56,"1,517",Oct-24,ROSEWOOD DRIVE,Resale,Strata,40,"16,325",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"1,610,000","1,711.48",941,Oct-24,ROSEWOOD DRIVE,Resale,Strata,159,"10,126",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"688,888",430.56,"1,600",Oct-24,ROSEWOOD DRIVE,Resale,Strata,40,"17,222",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"653,000",430.56,"1,517",Oct-24,ROSEWOOD DRIVE,Resale,Strata,40,"16,325",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"615,000",430.56,"1,428",Oct-24,ROSEWOOD DRIVE,Resale,Strata,40,"15,375",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"1,140,000",968.76,"1,177",Oct-24,ROSEWOOD DRIVE,Resale,Strata,90,"12,667",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"675,000",430.56,"1,568",Oct-24,ROSEWOOD DRIVE,Resale,Strata,40,"16,875",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"1,140,000",968.76,"1,177",Oct-24,ROSEWOOD DRIVE,Resale,Strata,90,"12,667",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"660,000",430.56,"1,533",Oct-24,ROSEWOOD DRIVE,Resale,Strata,40,"16,500",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 ROSEWOOD SUITES,"810,000",656.6,"1,234",Sep-24,ROSEWOOD DRIVE,Resale,Strata,61,"13,279",-,Condominium,1,99 yrs lease commencing from 2008,25,Outside Central Region,01 to 05
 CASABLANCA,"930,000",936.47,993,Sep-24,ROSEWOOD DRIVE,Resale,Strata,87,"10,690",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,11 to 15
@@ -522,8 +539,8 @@ WOODGROVE CONDOMINIUM,"2,130,000","2,357.32",904,Sep-24,WOODGROVE DRIVE,Resale,S
 PARC ROSEWOOD,"670,888",505.91,"1,326",Sep-24,ROSEWOOD DRIVE,Resale,Strata,47,"14,274",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"680,000",516.67,"1,316",Sep-24,ROSEWOOD DRIVE,Resale,Strata,48,"14,167",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"806,000",602.78,"1,337",Sep-24,ROSEWOOD DRIVE,Resale,Strata,56,"14,393",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"668,000",430.56,"1,551",Sep-24,ROSEWOOD DRIVE,Resale,Strata,40,"16,700",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"638,888",430.56,"1,484",Sep-24,ROSEWOOD DRIVE,Resale,Strata,40,"15,972",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"668,000",430.56,"1,551",Sep-24,ROSEWOOD DRIVE,Resale,Strata,40,"16,700",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"692,000",527.44,"1,312",Sep-24,ROSEWOOD DRIVE,Resale,Strata,49,"14,122",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"890,000",699.66,"1,272",Sep-24,WOODGROVE AVENUE,Resale,Strata,65,"13,692",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"1,400,888","1,173.28","1,194",Sep-24,WOODGROVE AVENUE,Resale,Strata,109,"12,852",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
@@ -537,8 +554,8 @@ ROSEWOOD,"1,078,000","1,011.82","1,065",Aug-24,ROSEWOOD DRIVE,Resale,Strata,94,"
 WOODGROVE CONDOMINIUM,"1,860,000","2,012.87",924,Aug-24,WOODGROVE DRIVE,Resale,Strata,187,"9,947",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"661,888",516.67,"1,281",Aug-24,ROSEWOOD DRIVE,Resale,Strata,48,"13,789",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"645,000",430.56,"1,498",Aug-24,ROSEWOOD DRIVE,Resale,Strata,40,"16,125",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-WOODHAVEN,"1,068,000",850.36,"1,256",Aug-24,WOODGROVE AVENUE,Resale,Strata,79,"13,519",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"1,058,000",850.36,"1,244",Aug-24,WOODGROVE AVENUE,Resale,Strata,79,"13,392",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+WOODHAVEN,"1,068,000",850.36,"1,256",Aug-24,WOODGROVE AVENUE,Resale,Strata,79,"13,519",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"1,075,000",850.36,"1,264",Aug-24,WOODGROVE AVENUE,Resale,Strata,79,"13,608",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"1,070,000",850.36,"1,258",Aug-24,WOODGROVE AVENUE,Resale,Strata,79,"13,544",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"772,000",592.02,"1,304",Aug-24,WOODGROVE AVENUE,Resale,Strata,55,"14,036",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
@@ -547,8 +564,8 @@ CASABLANCA,"996,000",936.47,"1,064",Jul-24,ROSEWOOD DRIVE,Resale,Strata,87,"11,4
 ROSEWOOD,"1,070,000","1,011.82","1,058",Jul-24,ROSEWOOD DRIVE,Resale,Strata,94,"11,383",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,11 to 15
 ROSEWOOD,"1,268,888","1,173.28","1,081",Jul-24,ROSEWOOD DRIVE,Resale,Strata,109,"11,641",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,06 to 10
 PARC ROSEWOOD,"660,000",516.67,"1,277",Jul-24,ROSEWOOD DRIVE,Resale,Strata,48,"13,750",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"670,000",430.56,"1,556",Jul-24,ROSEWOOD DRIVE,Resale,Strata,40,"16,750",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"865,000",764.24,"1,132",Jul-24,ROSEWOOD DRIVE,Resale,Strata,71,"12,183",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"670,000",430.56,"1,556",Jul-24,ROSEWOOD DRIVE,Resale,Strata,40,"16,750",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"648,000",430.56,"1,505",Jul-24,ROSEWOOD DRIVE,Resale,Strata,40,"16,200",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"1,385,000","1,302.44","1,063",Jul-24,WOODGROVE AVENUE,Resale,Strata,121,"11,446",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"770,000",592.02,"1,301",Jul-24,WOODGROVE AVENUE,Resale,Strata,55,"14,000",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
@@ -566,8 +583,8 @@ CASABLANCA,"1,278,888","1,184.04","1,080",May-24,ROSEWOOD DRIVE,Resale,Strata,11
 ROSEWOOD,"1,200,000","1,184.04","1,013",May-24,ROSEWOOD DRIVE,Resale,Strata,110,"10,909",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,06 to 10
 PARC ROSEWOOD,"643,000",430.56,"1,493",May-24,ROSEWOOD DRIVE,Resale,Strata,40,"16,075",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"635,000",430.56,"1,475",May-24,ROSEWOOD DRIVE,Resale,Strata,40,"15,875",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"790,000",581.26,"1,359",May-24,ROSEWOOD DRIVE,Resale,Strata,54,"14,630",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"950,000",828.83,"1,146",May-24,ROSEWOOD DRIVE,Resale,Strata,77,"12,338",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"790,000",581.26,"1,359",May-24,ROSEWOOD DRIVE,Resale,Strata,54,"14,630",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"868,000",807.3,"1,075",May-24,ROSEWOOD DRIVE,Resale,Strata,75,"11,573",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 ROSEWOOD SUITES,"1,370,000","1,550.02",884,Apr-24,ROSEWOOD DRIVE,Resale,Strata,144,"9,514",-,Condominium,1,99 yrs lease commencing from 2008,25,Outside Central Region,01 to 05
 CASABLANCA,"1,220,000","1,108.69","1,100",Apr-24,ROSEWOOD DRIVE,Resale,Strata,103,"11,845",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,11 to 15
@@ -625,8 +642,8 @@ PARC ROSEWOOD,"640,000",430.56,"1,486",Oct-23,ROSEWOOD DRIVE,Resale,Strata,40,"1
 PARC ROSEWOOD,"650,000",430.56,"1,510",Oct-23,ROSEWOOD DRIVE,Resale,Strata,40,"16,250",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"1,000,000",828.83,"1,207",Oct-23,ROSEWOOD DRIVE,Resale,Strata,77,"12,987",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"645,000",430.56,"1,498",Oct-23,ROSEWOOD DRIVE,Resale,Strata,40,"16,125",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"1,820,000","2,314.26",786,Oct-23,ROSEWOOD DRIVE,Resale,Strata,215,"8,465",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"680,000",527.44,"1,289",Oct-23,ROSEWOOD DRIVE,Resale,Strata,49,"13,878",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"1,820,000","2,314.26",786,Oct-23,ROSEWOOD DRIVE,Resale,Strata,215,"8,465",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"1,025,000",807.3,"1,270",Oct-23,WOODGROVE AVENUE,Resale,Strata,75,"13,667",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"800,000",624.31,"1,281",Oct-23,WOODGROVE AVENUE,Resale,Strata,58,"13,793",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 CASABLANCA,"920,000",893.41,"1,030",Sep-23,ROSEWOOD DRIVE,Resale,Strata,83,"11,084",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,06 to 10
@@ -661,8 +678,8 @@ WOODGROVE CONDOMINIUM,"1,500,000","1,550.02",968,Jun-23,WOODGROVE DRIVE,Resale,S
 PARC ROSEWOOD,"622,000",430.56,"1,445",Jun-23,ROSEWOOD DRIVE,Resale,Strata,40,"15,550",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"646,800",505.91,"1,278",Jun-23,ROSEWOOD DRIVE,Resale,Strata,47,"13,762",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"725,000",592.02,"1,225",Jun-23,WOODGROVE AVENUE,Resale,Strata,55,"13,182",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-WOODHAVEN,"1,010,000",850.36,"1,188",Jun-23,WOODGROVE AVENUE,Resale,Strata,79,"12,785",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"730,000",592.02,"1,233",Jun-23,WOODGROVE AVENUE,Resale,Strata,55,"13,273",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+WOODHAVEN,"1,010,000",850.36,"1,188",Jun-23,WOODGROVE AVENUE,Resale,Strata,79,"12,785",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 CASABLANCA,"1,150,000","1,130.22","1,018",May-23,ROSEWOOD DRIVE,Resale,Strata,105,"10,952",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,01 to 05
 CASABLANCA,"998,000",904.18,"1,104",May-23,ROSEWOOD DRIVE,Resale,Strata,84,"11,881",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,16 to 20
 CASABLANCA,"955,000",925.7,"1,032",May-23,ROSEWOOD DRIVE,Resale,Strata,86,"11,105",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,11 to 15
@@ -672,9 +689,9 @@ ROSEWOOD,"960,000","1,011.82",949,May-23,ROSEWOOD DRIVE,Resale,Strata,94,"10,213
 ROSEWOOD,"958,000","1,011.82",947,May-23,ROSEWOOD DRIVE,Resale,Strata,94,"10,191",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,01 to 05
 WOODGROVE CONDOMINIUM,"1,900,000","2,152.8",883,May-23,WOODGROVE DRIVE,Resale,Strata,200,"9,500",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
 WOODGROVE CONDOMINIUM,"1,080,000","1,237.86",872,May-23,WOODGROVE DRIVE,Resale,Strata,115,"9,391",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"639,000",430.56,"1,484",May-23,ROSEWOOD DRIVE,Resale,Strata,40,"15,975",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"760,000",602.78,"1,261",May-23,ROSEWOOD DRIVE,Resale,Strata,56,"13,571",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"929,000",828.83,"1,121",May-23,ROSEWOOD DRIVE,Resale,Strata,77,"12,065",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"639,000",430.56,"1,484",May-23,ROSEWOOD DRIVE,Resale,Strata,40,"15,975",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"610,000",430.56,"1,417",May-23,ROSEWOOD DRIVE,Resale,Strata,40,"15,250",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"630,000",430.56,"1,463",May-23,ROSEWOOD DRIVE,Resale,Strata,40,"15,750",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"980,000",850.36,"1,152",May-23,WOODGROVE AVENUE,Resale,Strata,79,"12,405",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
@@ -687,9 +704,9 @@ THE WOODGROVE,"832,000",893.41,931,Apr-23,WOODGROVE DRIVE,Resale,Strata,83,"10,0
 WOODGROVE CONDOMINIUM,"1,970,000","2,152.8",915,Apr-23,WOODGROVE DRIVE,Resale,Strata,200,"9,850",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
 WOODGROVE CONDOMINIUM,"1,350,000","1,517.72",889,Apr-23,WOODGROVE DRIVE,Resale,Strata,141,"9,574",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"1,500,000","1,700.71",882,Apr-23,ROSEWOOD DRIVE,Resale,Strata,158,"9,494",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"1,135,000",968.76,"1,172",Apr-23,ROSEWOOD DRIVE,Resale,Strata,90,"12,611",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"640,000",505.91,"1,265",Apr-23,ROSEWOOD DRIVE,Resale,Strata,47,"13,617",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"620,000",430.56,"1,440",Apr-23,ROSEWOOD DRIVE,Resale,Strata,40,"15,500",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"1,135,000",968.76,"1,172",Apr-23,ROSEWOOD DRIVE,Resale,Strata,90,"12,611",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"631,000",430.56,"1,466",Apr-23,ROSEWOOD DRIVE,Resale,Strata,40,"15,775",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 CASABLANCA,"1,040,000","1,119.46",929,Mar-23,ROSEWOOD DRIVE,Resale,Strata,104,"10,000",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,16 to 20
 CASABLANCA,"1,160,000","1,184.04",980,Mar-23,ROSEWOOD DRIVE,Resale,Strata,110,"10,545",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,11 to 15
@@ -725,9 +742,9 @@ CASABLANCA,"880,000",947.23,929,Oct-22,ROSEWOOD DRIVE,Resale,Strata,88,"10,000",
 CASABLANCA,"1,150,000","1,119.46","1,027",Oct-22,ROSEWOOD DRIVE,Resale,Strata,104,"11,058",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,01 to 05
 ROSEWOOD,"1,421,888","1,463.9",971,Oct-22,ROSEWOOD DRIVE,Resale,Strata,136,"10,455",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,11 to 15
 WOODGROVE CONDOMINIUM,"1,050,000","1,237.86",848,Oct-22,WOODGROVE DRIVE,Resale,Strata,115,"9,130",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"755,000",602.78,"1,253",Oct-22,ROSEWOOD DRIVE,Resale,Strata,56,"13,482",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"1,450,000","1,915.99",757,Oct-22,ROSEWOOD DRIVE,Resale,Strata,178,"8,146",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"600,000",516.67,"1,161",Oct-22,ROSEWOOD DRIVE,Resale,Strata,48,"12,500",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"755,000",602.78,"1,253",Oct-22,ROSEWOOD DRIVE,Resale,Strata,56,"13,482",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"615,000",430.56,"1,428",Oct-22,ROSEWOOD DRIVE,Resale,Strata,40,"15,375",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"760,000",624.31,"1,217",Oct-22,WOODGROVE AVENUE,Resale,Strata,58,"13,103",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 CASABLANCA,"1,120,000","1,119.46","1,000",Sep-22,ROSEWOOD DRIVE,Resale,Strata,104,"10,769",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,01 to 05
@@ -741,8 +758,8 @@ PARC ROSEWOOD,"590,000",430.56,"1,370",Sep-22,ROSEWOOD DRIVE,Resale,Strata,40,"1
 ROSEWOOD SUITES,"2,000,000","2,755.58",726,Aug-22,ROSEWOOD DRIVE,Resale,Strata,256,"7,813",-,Condominium,1,99 yrs lease commencing from 2008,25,Outside Central Region,01 to 05
 CASABLANCA,"1,100,000","1,119.46",983,Aug-22,ROSEWOOD DRIVE,Resale,Strata,104,"10,577",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,11 to 15
 CASABLANCA,"1,058,000","1,130.22",936,Aug-22,ROSEWOOD DRIVE,Resale,Strata,105,"10,076",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,01 to 05
-ROSEWOOD,"1,000,000","1,173.28",852,Aug-22,ROSEWOOD DRIVE,Resale,Strata,109,"9,174",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,01 to 05
 ROSEWOOD,"1,490,000","1,646.89",905,Aug-22,ROSEWOOD DRIVE,Resale,Strata,153,"9,739",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,01 to 05
+ROSEWOOD,"1,000,000","1,173.28",852,Aug-22,ROSEWOOD DRIVE,Resale,Strata,109,"9,174",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"1,599,599","2,325.02",688,Aug-22,ROSEWOOD DRIVE,Resale,Strata,216,"7,406",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"585,000",430.56,"1,359",Aug-22,ROSEWOOD DRIVE,Resale,Strata,40,"14,625",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"583,000",430.56,"1,354",Aug-22,ROSEWOOD DRIVE,Resale,Strata,40,"14,575",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
@@ -764,14 +781,14 @@ ROSEWOOD,"1,000,000","1,184.04",845,Jun-22,ROSEWOOD DRIVE,Resale,Strata,110,"9,0
 ROSEWOOD,"1,010,000","1,184.04",853,Jun-22,ROSEWOOD DRIVE,Resale,Strata,110,"9,182",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,06 to 10
 PARC ROSEWOOD,"600,000",505.91,"1,186",Jun-22,ROSEWOOD DRIVE,Resale,Strata,47,"12,766",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"588,000",430.56,"1,366",Jun-22,ROSEWOOD DRIVE,Resale,Strata,40,"14,700",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"555,000",430.56,"1,289",Jun-22,ROSEWOOD DRIVE,Resale,Strata,40,"13,875",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"568,000",430.56,"1,319",Jun-22,ROSEWOOD DRIVE,Resale,Strata,40,"14,200",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+PARC ROSEWOOD,"570,000",430.56,"1,324",Jun-22,ROSEWOOD DRIVE,Resale,Strata,40,"14,250",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"570,000",430.56,"1,324",Jun-22,ROSEWOOD DRIVE,Resale,Strata,40,"14,250",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"575,000",430.56,"1,335",Jun-22,ROSEWOOD DRIVE,Resale,Strata,40,"14,375",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"565,000",430.56,"1,312",Jun-22,ROSEWOOD DRIVE,Resale,Strata,40,"14,125",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"568,000",430.56,"1,319",Jun-22,ROSEWOOD DRIVE,Resale,Strata,40,"14,200",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"721,000",602.78,"1,196",Jun-22,ROSEWOOD DRIVE,Resale,Strata,56,"12,875",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"555,000",430.56,"1,289",Jun-22,ROSEWOOD DRIVE,Resale,Strata,40,"13,875",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"568,000",430.56,"1,319",Jun-22,ROSEWOOD DRIVE,Resale,Strata,40,"14,200",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"570,000",430.56,"1,324",Jun-22,ROSEWOOD DRIVE,Resale,Strata,40,"14,250",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"1,340,000","1,765.3",759,Jun-22,ROSEWOOD DRIVE,Resale,Strata,164,"8,171",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"745,000",645.84,"1,154",Jun-22,WOODGROVE AVENUE,Resale,Strata,60,"12,417",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"926,000",850.36,"1,089",Jun-22,WOODGROVE AVENUE,Resale,Strata,79,"11,722",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
@@ -781,17 +798,17 @@ PARC ROSEWOOD,"686,000",602.78,"1,138",May-22,ROSEWOOD DRIVE,Resale,Strata,56,"1
 PARC ROSEWOOD,"608,000",527.44,"1,153",May-22,ROSEWOOD DRIVE,Resale,Strata,49,"12,408",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"1,070,000","1,270.15",842,May-22,ROSEWOOD DRIVE,Resale,Strata,118,"9,068",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"1,658,000","2,249.68",737,May-22,ROSEWOOD DRIVE,Resale,Strata,209,"7,933",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-WOODHAVEN,"690,000",592.02,"1,166",May-22,WOODGROVE AVENUE,Resale,Strata,55,"12,545",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"685,000",592.02,"1,157",May-22,WOODGROVE AVENUE,Resale,Strata,55,"12,455",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
+WOODHAVEN,"690,000",592.02,"1,166",May-22,WOODGROVE AVENUE,Resale,Strata,55,"12,545",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 ROSEWOOD SUITES,"1,128,000","1,270.15",888,Apr-22,ROSEWOOD DRIVE,Resale,Strata,118,"9,559",-,Condominium,1,99 yrs lease commencing from 2008,25,Outside Central Region,01 to 05
 ROSEWOOD SUITES,"1,200,000","1,259.39",953,Apr-22,ROSEWOOD DRIVE,Resale,Strata,117,"10,256",-,Condominium,1,99 yrs lease commencing from 2008,25,Outside Central Region,01 to 05
 CASABLANCA,"998,000","1,119.46",892,Apr-22,ROSEWOOD DRIVE,Resale,Strata,104,"9,596",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,11 to 15
 CASABLANCA,"815,000",947.23,860,Apr-22,ROSEWOOD DRIVE,Resale,Strata,88,"9,261",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,01 to 05
 CASABLANCA,"1,200,000","1,323.97",906,Apr-22,ROSEWOOD DRIVE,Resale,Strata,123,"9,756",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,01 to 05
 ROSEWOOD,"1,020,000","1,173.28",869,Apr-22,ROSEWOOD DRIVE,Resale,Strata,109,"9,358",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,06 to 10
+PARC ROSEWOOD,"550,000",430.56,"1,277",Apr-22,ROSEWOOD DRIVE,Resale,Strata,40,"13,750",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"1,308,000","1,851.41",706,Apr-22,ROSEWOOD DRIVE,Resale,Strata,172,"7,605",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"1,280,000","1,765.3",725,Apr-22,ROSEWOOD DRIVE,Resale,Strata,164,"7,805",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"550,000",430.56,"1,277",Apr-22,ROSEWOOD DRIVE,Resale,Strata,40,"13,750",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"588,000",430.56,"1,366",Apr-22,ROSEWOOD DRIVE,Resale,Strata,40,"14,700",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"830,000",731.95,"1,134",Apr-22,WOODGROVE AVENUE,Resale,Strata,68,"12,206",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"688,000",635.08,"1,083",Apr-22,WOODGROVE AVENUE,Resale,Strata,59,"11,661",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
@@ -831,41 +848,7 @@ PARC ROSEWOOD,"695,000",602.78,"1,153",Jan-22,ROSEWOOD DRIVE,Resale,Strata,56,"1
 PARC ROSEWOOD,"1,250,000","1,711.48",730,Jan-22,ROSEWOOD DRIVE,Resale,Strata,159,"7,862",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"790,000",699.66,"1,129",Jan-22,WOODGROVE AVENUE,Resale,Strata,65,"12,154",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 WOODHAVEN,"1,025,000","1,033.34",992,Jan-22,WOODGROVE AVENUE,Resale,Strata,96,"10,677",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-ROSEWOOD SUITES,"1,340,000","1,926.76",695,Dec-21,ROSEWOOD DRIVE,Resale,Strata,179,"7,486",-,Condominium,1,99 yrs lease commencing from 2008,25,Outside Central Region,01 to 05
-CASABLANCA,"800,000",936.47,854,Dec-21,ROSEWOOD DRIVE,Resale,Strata,87,"9,195",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,01 to 05
-ROSEWOOD,"1,180,000","1,431.61",824,Dec-21,ROSEWOOD DRIVE,Resale,Strata,133,"8,872",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,11 to 15
 THE WOODGROVE,"690,000",828.83,833,Dec-21,WOODGROVE DRIVE,Resale,Strata,77,"8,961",-,Apartment,1,99 yrs lease commencing from 1996,25,Outside Central Region,06 to 10
-THE WOODGROVE,"770,000",893.41,862,Dec-21,WOODGROVE DRIVE,Resale,Strata,83,"9,277",-,Apartment,1,99 yrs lease commencing from 1996,25,Outside Central Region,06 to 10
-PARC ROSEWOOD,"595,000",505.91,"1,176",Dec-21,ROSEWOOD DRIVE,Resale,Strata,47,"12,660",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"545,000",430.56,"1,266",Dec-21,ROSEWOOD DRIVE,Resale,Strata,40,"13,625",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"710,000",807.3,879,Dec-21,ROSEWOOD DRIVE,Resale,Strata,75,"9,467",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"545,000",430.56,"1,266",Dec-21,ROSEWOOD DRIVE,Resale,Strata,40,"13,625",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"603,000",516.67,"1,167",Dec-21,ROSEWOOD DRIVE,Resale,Strata,48,"12,563",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
 PARC ROSEWOOD,"570,000",430.56,"1,324",Dec-21,ROSEWOOD DRIVE,Resale,Strata,40,"14,250",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-WOODHAVEN,"670,000",592.02,"1,132",Dec-21,WOODGROVE AVENUE,Resale,Strata,55,"12,182",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-WOODHAVEN,"745,000",624.31,"1,193",Dec-21,WOODGROVE AVENUE,Resale,Strata,58,"12,845",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-ROSEWOOD SUITES,"640,000",667.37,959,Nov-21,ROSEWOOD DRIVE,Resale,Strata,62,"10,323",-,Condominium,1,99 yrs lease commencing from 2008,25,Outside Central Region,01 to 05
-ROSEWOOD SUITES,"670,000",688.9,973,Nov-21,ROSEWOOD DRIVE,Resale,Strata,64,"10,469",-,Condominium,1,99 yrs lease commencing from 2008,25,Outside Central Region,01 to 05
-ROSEWOOD,"980,000","1,173.28",835,Nov-21,ROSEWOOD DRIVE,Resale,Strata,109,"8,991",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,11 to 15
-ROSEWOOD,"925,000","1,173.28",788,Nov-21,ROSEWOOD DRIVE,Resale,Strata,109,"8,486",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,11 to 15
-ROSEWOOD,"910,000","1,173.28",776,Nov-21,ROSEWOOD DRIVE,Resale,Strata,109,"8,349",-,Condominium,1,99 yrs lease commencing from 2000,25,Outside Central Region,06 to 10
-THE WOODGROVE,"772,000","1,033.34",747,Nov-21,WOODGROVE DRIVE,Resale,Strata,96,"8,042",-,Apartment,1,99 yrs lease commencing from 1996,25,Outside Central Region,06 to 10
-WOODGROVE CONDOMINIUM,"1,460,000","2,034.4",718,Nov-21,WOODGROVE DRIVE,Resale,Strata,189,"7,725",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
-WOODGROVE CONDOMINIUM,"1,535,000","1,969.81",779,Nov-21,WOODGROVE DRIVE,Resale,Strata,183,"8,388",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"800,000",828.83,965,Nov-21,ROSEWOOD DRIVE,Resale,Strata,77,"10,390",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"820,000",753.48,"1,088",Nov-21,ROSEWOOD DRIVE,Resale,Strata,70,"11,714",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"980,000","1,270.15",772,Nov-21,ROSEWOOD DRIVE,Resale,Strata,118,"8,305",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"563,888",430.56,"1,310",Nov-21,ROSEWOOD DRIVE,Resale,Strata,40,"14,097",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"566,888",430.56,"1,317",Nov-21,ROSEWOOD DRIVE,Resale,Strata,40,"14,172",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"1,150,000","1,625.36",708,Nov-21,ROSEWOOD DRIVE,Resale,Strata,151,"7,616",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-WOODHAVEN,"693,000",635.08,"1,091",Nov-21,WOODGROVE AVENUE,Resale,Strata,59,"11,746",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-WOODHAVEN,"905,000",850.36,"1,064",Nov-21,WOODGROVE AVENUE,Resale,Strata,79,"11,456",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-WOODHAVEN,"1,216,000","1,119.46","1,086",Nov-21,WOODGROVE AVENUE,Resale,Strata,104,"11,692",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-WOODHAVEN,"683,000",602.78,"1,133",Nov-21,WOODGROVE AVENUE,Resale,Strata,56,"12,196",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-CASABLANCA,"1,050,000","1,184.04",887,Oct-21,ROSEWOOD DRIVE,Resale,Strata,110,"9,545",-,Condominium,1,99 yrs lease commencing from 2001,25,Outside Central Region,06 to 10
-WOODGROVE CONDOMINIUM,"1,200,000","1,517.72",791,Oct-21,WOODGROVE DRIVE,Resale,Strata,141,"8,511",-,Condominium,1,99 yrs lease commencing from 1997,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"560,000",430.56,"1,301",Oct-21,ROSEWOOD DRIVE,Resale,Strata,40,"14,000",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"815,000",828.83,983,Oct-21,ROSEWOOD DRIVE,Resale,Strata,77,"10,584",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"1,290,000","1,915.99",673,Oct-21,ROSEWOOD DRIVE,Resale,Strata,178,"7,247",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-PARC ROSEWOOD,"655,000",581.26,"1,127",Oct-21,ROSEWOOD DRIVE,Resale,Strata,54,"12,130",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
-WOODHAVEN,"810,000",699.66,"1,158",Oct-21,WOODGROVE AVENUE,Resale,Strata,65,"12,462",-,Condominium,1,99 yrs lease commencing from 2011,25,Outside Central Region,01 to 05
