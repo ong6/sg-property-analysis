@@ -268,6 +268,90 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-centro-residences-500075630",
         "review_file": "raw_analysis.json"
       }
+    },
+    {
+      "evaluated_at": "2026-12-22",
+      "rating": "Avoid",
+      "confidence": "medium",
+      "summary": "1,561 sqft '3BR/2-bath' at Centro Residences asking $2,456,640 ($1,574 psf). The 17-18% psf discount is a format effect: the only 1,561 sqft sale in the URA file went at $2,359,031 ($1,511 psf, floors 06-10, Dec 2025), so the ask is 4.1% ABOVE its true comp. The extra area earns no rent, and similar money has bought 1,206 sqft tower 3BRs that let for about $1,000/month more.",
+      "rating_rationale": "Overpriced against its own format. Same-size comp: $2.359M in Dec 2025; the modelled expected close ($2.438M) is 3.3% above it and even the strong close ($2.372M) is above it. That model uses the at-or-below-prints bucket because it compares this unit with ordinary apartments, so its 0.8% discount is probably too small, but a 4% cut only gets back to par with the comp. URA leases at 1,500-1,600 sqft are $4,800-5,000, the same as Centro's 1,000-1,100 sqft 3BRs ($5,000 median) and below its 1,100-1,200 sqft 3BRs ($5,800), which points to a compact 3BR plus terrace/enclosed outdoor space. Gross yield is 2.3%, net 1.35%. A 1,206 sqft tower unit on floors 31-35 sold for $2.398M in Nov 2025 (others $2.51-2.62M), with better rent and a more liquid size. Same structure as the Sep 2026 Avoid on a 1,356 sqft unit here. Confidence is medium because the exact comp is one sale and this unit's floor and layout are not confirmed. The $2.18M Buy price is a judgement: about 7.5% under the single comp, to cover the thin exit, unconfirmed floor/layout and weak carry.",
+      "red_flags": [
+        "Ask is 4.1% above the only same-size URA sale ($2,359,031, $1,511 psf, floors 06-10, Dec 2025); the nearest large-format sale is also low: 1,367 sqft at $1,503 psf, floors 06-10, Mar 2026.",
+        "Algo discount is not real value: relative_value -17.0% and psf premium -17.7% compare it with ordinary apartments (psf_cohort_txns = 1). Those channels supply about +19 MMR of the 754 score.",
+        "Extra area does not rent: 1,500-1,600 sqft leases were $4,900 (Mar 2024), $5,000 (Jul 2024) and $4,800 (Mar 2026), versus a $5,800 median for 1,100-1,200 sqft 3BRs since 2025.",
+        "Thin exit: two sales of 1,300-1,600 sqft units among the project's 72 URA prints; several large-format listings compete, though many are the same units multi-listed.",
+        "Probably tenanted: URA shows a 1,500-1,600 sqft lease starting Mar 2026 at $4,800, and a search extract of an EdgeProp ad for this size says tenancy runs to Mar 2028. If this is that unit, rent is locked at a 2.3% gross yield and vacant possession is delayed. Not confirmed for this listing.",
+        "Floor, facing and layout unconfirmed. Secondary sources place 1,561 sqft on level 7 with private enclosed space; that fits the 06-10 URA print. A low level beside the MRT and bus interchange means noise exposure.",
+        "Lease runs from 11 Dec 2007: about 80 years left now (the scorer says 84) and 73-75 at a 5-7 year exit.",
+        "Project prices have flattened: median $2,008 psf in 2025, $2,018 in 2026."
+      ],
+      "catalysts": [
+        "About 100-140m from Ang Mo Kio NSL station, beside AMK Hub and the bus interchange; Cross Island Line interchange planned for about 2030 (story, not a measured return signal).",
+        "Project exit record is decent: realsmart 86.5% of resales profitable; propertyhowmuch cross-check 142 of 166 resellers in profit. This covers mostly ordinary apartments, not this format.",
+        "OCR by URA market segment, the stronger forward region in the repo's panel.",
+        "Regular project turnover: 17 sales so far in 2026 across 329 homes."
+      ],
+      "as_of": {
+        "price": 2456640,
+        "psf": 1573.76,
+        "beds": 3,
+        "sqft": 1561.0
+      },
+      "key_facts": {
+        "appreciation_pct": 5.45,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 2.34,
+        "nearest_mrt": "Ang Mo Kio",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 84,
+        "negotiation": {
+          "ask_vs_own_prints_pct": -17.7,
+          "expected_discount_pct": 0.8,
+          "expected_close_price": 2438000,
+          "strong_discount_pct": 3.4,
+          "strong_close_price": 2372000,
+          "basis": "80 sales whose ask sat -27% to +0% vs own prints",
+          "calibration": "707 matched sales, 2026-06 to 2026-10, built 2026-12-22",
+          "expected_discount_psf": 12,
+          "strong_discount_psf": 54
+        }
+      },
+      "agent_evaluation": {
+        "summary": "1,561 sqft '3BR/2-bath' at Centro Residences asking $2,456,640 ($1,574 psf). The 17-18% psf discount is a format effect: the only 1,561 sqft sale in the URA file went at $2,359,031 ($1,511 psf, floors 06-10, Dec 2025), so the ask is 4.1% ABOVE its true comp. The extra area earns no rent, and similar money has bought 1,206 sqft tower 3BRs that let for about $1,000/month more.",
+        "rating": "Avoid",
+        "rating_rationale": "Overpriced against its own format. Same-size comp: $2.359M in Dec 2025; the modelled expected close ($2.438M) is 3.3% above it and even the strong close ($2.372M) is above it. That model uses the at-or-below-prints bucket because it compares this unit with ordinary apartments, so its 0.8% discount is probably too small, but a 4% cut only gets back to par with the comp. URA leases at 1,500-1,600 sqft are $4,800-5,000, the same as Centro's 1,000-1,100 sqft 3BRs ($5,000 median) and below its 1,100-1,200 sqft 3BRs ($5,800), which points to a compact 3BR plus terrace/enclosed outdoor space. Gross yield is 2.3%, net 1.35%. A 1,206 sqft tower unit on floors 31-35 sold for $2.398M in Nov 2025 (others $2.51-2.62M), with better rent and a more liquid size. Same structure as the Sep 2026 Avoid on a 1,356 sqft unit here. Confidence is medium because the exact comp is one sale and this unit's floor and layout are not confirmed. The $2.18M Buy price is a judgement: about 7.5% under the single comp, to cover the thin exit, unconfirmed floor/layout and weak carry.",
+        "red_flags": [
+          "Ask is 4.1% above the only same-size URA sale ($2,359,031, $1,511 psf, floors 06-10, Dec 2025); the nearest large-format sale is also low: 1,367 sqft at $1,503 psf, floors 06-10, Mar 2026.",
+          "Algo discount is not real value: relative_value -17.0% and psf premium -17.7% compare it with ordinary apartments (psf_cohort_txns = 1). Those channels supply about +19 MMR of the 754 score.",
+          "Extra area does not rent: 1,500-1,600 sqft leases were $4,900 (Mar 2024), $5,000 (Jul 2024) and $4,800 (Mar 2026), versus a $5,800 median for 1,100-1,200 sqft 3BRs since 2025.",
+          "Thin exit: two sales of 1,300-1,600 sqft units among the project's 72 URA prints; several large-format listings compete, though many are the same units multi-listed.",
+          "Probably tenanted: URA shows a 1,500-1,600 sqft lease starting Mar 2026 at $4,800, and a search extract of an EdgeProp ad for this size says tenancy runs to Mar 2028. If this is that unit, rent is locked at a 2.3% gross yield and vacant possession is delayed. Not confirmed for this listing.",
+          "Floor, facing and layout unconfirmed. Secondary sources place 1,561 sqft on level 7 with private enclosed space; that fits the 06-10 URA print. A low level beside the MRT and bus interchange means noise exposure.",
+          "Lease runs from 11 Dec 2007: about 80 years left now (the scorer says 84) and 73-75 at a 5-7 year exit.",
+          "Project prices have flattened: median $2,008 psf in 2025, $2,018 in 2026."
+        ],
+        "catalysts": [
+          "About 100-140m from Ang Mo Kio NSL station, beside AMK Hub and the bus interchange; Cross Island Line interchange planned for about 2030 (story, not a measured return signal).",
+          "Project exit record is decent: realsmart 86.5% of resales profitable; propertyhowmuch cross-check 142 of 166 resellers in profit. This covers mostly ordinary apartments, not this format.",
+          "OCR by URA market segment, the stronger forward region in the repo's panel.",
+          "Regular project turnover: 17 sales so far in 2026 across 329 homes."
+        ],
+        "rental_assessment": "Tenant demand for the project is strong, but not for this unit's extra area. Expect about $4,800-5,000/month: 2.3-2.4% gross, about 1.35% net. Negative cash flow with a normal mortgage.",
+        "appreciation_assessment": "No override. The 5.45% trailing CAGR comes mostly from ordinary apartments and has little forward power; momentum is -0.99. With one same-size sale there is no price trend for this format. Buying above the last print means the first few percent of growth only recovers the overpayment.",
+        "stack_notes": "No confirmed stack, floor or facing. The listing has no floor field. 1,561 sqft last sold on floors 06-10; a secondary source lists it as #07-07 '3BR Compact' (page now 404, read via search extract). Rent suggests a compact 3BR core of roughly 1,000 sqft plus outdoor area, but that is an inference. Get the floor plan and the strata area split before any viewing.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": null,
+        "appreciation_rate_source": null,
+        "realscore": null,
+        "realsmart_pct_profitable": 86.5,
+        "realsmart_annual_return_pct": 4.3,
+        "max_buy_price": 2180000
+      },
+      "source": {
+        "run_dir": "output/run_149_500328479",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-centro-residences-500328479",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }

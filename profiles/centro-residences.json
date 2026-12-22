@@ -1,0 +1,120 @@
+{
+  "condo": "Centro Residences",
+  "slug": "centro-residences",
+  "district": "D20",
+  "researched_at": "2026-12-22",
+  "revision": 1,
+  "confidence": "low",
+  "sources": [
+    {
+      "url": "data/ura_district_D20.csv",
+      "type": "listing",
+      "note": "URA transacted sizes and floor bands"
+    },
+    {
+      "url": "data/ura_rental_D20.csv",
+      "type": "listing",
+      "note": "URA rents by size band and bedroom count"
+    },
+    {
+      "url": "https://realsmart.sg/p/centro-residences",
+      "type": "listing",
+      "note": "329 homes, one 34-storey tower, completed 2014, 99 yrs from 11 Dec 2007"
+    },
+    {
+      "url": "https://www.propertyhowmuch.sg/condo/centro-residences__50283",
+      "type": "listing",
+      "note": "Unit mix by sales record; 3BR 904-1,561 sqft; address 59 AMK Ave 8"
+    },
+    {
+      "url": "https://cos.sg/product/centro-residences-rental/",
+      "type": "listing",
+      "note": "Via search extract only (page 403): level-07 (p) types have private enclosed space"
+    },
+    {
+      "url": "https://propertylioncity.com/project/centro-residences/",
+      "type": "listing",
+      "note": "Via search extract only (page 404): #07-06 1,367 sqft, #07-07 1,561 sqft, #07-08 1,744 sqft"
+    }
+  ],
+  "development": {
+    "total_units": 329,
+    "blocks": 1,
+    "max_floor": 34,
+    "tenure": "99 yrs from 11 Dec 2007",
+    "top_year": 2014,
+    "developer": "Far East Organization (via Eunos Link Technology Park Ltd)",
+    "orientation_notes": "Single tower at 59 Ang Mo Kio Avenue 8 beside the MRT, bus interchange and AMK Hub. No site plan or per-stack facing found.",
+    "known_issues": [
+      "Residents mention MRT, bus interchange and street noise",
+      "Large 1,356-1,561 sqft '3BR/2-bath' units look like low-level units with outdoor area; they sell near $1,505 psf and rent like units of about 1,000 sqft",
+      "Unit mix sources conflict: launch mix 124x2BR/136 compact 3BR/36 standard 3BR/28x4BR/5 penthouses vs propertyhowmuch 109x2BR/161x3BR/25x4BR plus 34 with no sale on record"
+    ]
+  },
+  "stacks": [],
+  "layouts": [
+    {
+      "type": "2BR",
+      "sqft": [
+        743,
+        764,
+        818,
+        829,
+        872,
+        883
+      ],
+      "efficiency": null,
+      "notes": "Floors 06-35 in URA prints"
+    },
+    {
+      "type": "3BR compact",
+      "sqft": [
+        904,
+        926,
+        1001
+      ],
+      "efficiency": null,
+      "notes": "904 is sometimes marketed as 2BR"
+    },
+    {
+      "type": "3BR standard",
+      "sqft": [
+        1173,
+        1206
+      ],
+      "efficiency": null,
+      "notes": "Tower floors"
+    },
+    {
+      "type": "4BR",
+      "sqft": [
+        1281
+      ],
+      "efficiency": null,
+      "notes": "Tower floors"
+    },
+    {
+      "type": "3BR large format (likely level-7 terrace/PES)",
+      "sqft": [
+        1356,
+        1367,
+        1561
+      ],
+      "efficiency": "low (inferred from rent)",
+      "notes": "Both URA prints are floors 06-10. Core size not confirmed"
+    },
+    {
+      "type": "Penthouse/other large",
+      "sqft": [
+        1733,
+        1744,
+        2067,
+        2400,
+        2486
+      ],
+      "efficiency": null,
+      "notes": "From listings; 1,744 may be a level-7 unit"
+    }
+  ],
+  "first_researched_at": "2026-12-22"
+}
