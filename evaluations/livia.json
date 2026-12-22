@@ -382,6 +382,92 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-livia-500207030",
         "review_file": "raw_analysis.json"
       }
+    },
+    {
+      "evaluated_at": "2026-12-22",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "A genuine 1,259 sqft 3-bedroom at Livia (block 75, stack 31), a deeply traded Pasir Ris condo where 92% of resales made money. It fits the $1.8M 3BR budget and the ask is down from $1.80M to $1.70M since September, but $1.70M is still a high-floor price and the photos suggest a low-to-mid floor.",
+      "rating_rationale": "The $1,700,000 ask ($1,350 psf) is $10k below the highest price this unit type has ever fetched ($1,710,000, Feb-26, floors 11-15). The other four 2026 sales of the type, all on floors 1-10, were $1,450,000-$1,600,000. Adjusting 38 Livia 3BR and 3BR+study sales since 2024 for date and floor puts fair value today at about $1.57M on floors 2-5, $1.61M on floors 6-10 and $1.67M on floors 11+. The listing photos look out just above the treetops with taller HDB blocks opposite, which points to a low-to-mid floor and a fair value near $1.59M, so the ask is about 7% high. A typical negotiation from here closes near $1.65M, still 4% over. It is not an Avoid because the project is sound, liquid and has a strong exit record, the seller has already cut $100k, and even at the ask the overpayment is modest. It becomes a Buy at $1.58M or less; if the floor proves to be 11 or above, about $1.65M would be fair to pay.",
+      "red_flags": [
+        "Ask is about 7% above floor-adjusted fair value. 2026 sales of the 1,259 sqft type: Jan $1,530,000 (floors 1-5), Feb $1,522,000 (6-10), Feb $1,710,000 (11-15), Apr $1,600,000 (1-5), May $1,450,000 (1-5). None since May.",
+        "Floor is not stated in any listing. The low-to-mid read is an estimate from photos, not a confirmed fact; the agent's copy does not claim a high floor.",
+        "In July 2026 $1,750,000 bought a larger 1,324 sqft 3BR+study in the same project.",
+        "Position: developer's plan puts stack 31 on the Pasir Ris Drive 1 side of block 75, behind the tennis courts and near the sub-station and side gate, not on the pool side. Expect road and court noise; check on site.",
+        "The -7.9% gap to the age-adjusted D18 median is a long-standing Pasir Ris Grove price level, not a discount to capture.",
+        "The scorer's negotiation block assumes the ask is only 2.1% over comparable sales because it pools larger units; against this exact type it is about 7%.",
+        "99-year lease from Jan 2008: about 74-76 years left at a 5-7 year exit.",
+        "Advertised 3 bathrooms are 2 bathrooms plus a yard WC per the developer's floor plan. Interior renovation looks dated."
+      ],
+      "catalysts": [
+        "Strong exit record: 92.3% of 572 resales profitable (528 vs 44), 1,273 recorded sales, 34 in the last 12 months. This is evidence against losses, not a growth forecast.",
+        "Honest bedroom label: the developer's C1b plan is a 3-bedroom, and URA rental filings agree.",
+        "Seller has moved: $1,800,000 on 18-Sep-2026 to $1,700,000 on 22-Dec-2026, same listing and same agent.",
+        "Fits the 3BR budget of up to $1.8M, in OCR, the region with the best measured forward returns.",
+        "Cross Island Line interchange at Pasir Ris around 2030; long announced and largely priced in, so given no weight in the rating."
+      ],
+      "as_of": {
+        "price": 1700000,
+        "psf": 1350.28,
+        "beds": 3,
+        "sqft": 1259.0
+      },
+      "key_facts": {
+        "appreciation_pct": 5.92,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 3.21,
+        "nearest_mrt": "Pasir Ris",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 81,
+        "negotiation": {
+          "ask_vs_own_prints_pct": 2.1,
+          "expected_discount_pct": 1.8,
+          "expected_close_price": 1669000,
+          "strong_discount_pct": 4.0,
+          "strong_close_price": 1632000,
+          "basis": "80 sales whose ask sat +1% to +3% vs own prints",
+          "calibration": "707 matched sales, 2026-06 to 2026-10, built 2026-12-22",
+          "expected_discount_psf": 25,
+          "strong_discount_psf": 54
+        }
+      },
+      "agent_evaluation": {
+        "summary": "A genuine 1,259 sqft 3-bedroom at Livia (block 75, stack 31), a deeply traded Pasir Ris condo where 92% of resales made money. It fits the $1.8M 3BR budget and the ask is down from $1.80M to $1.70M since September, but $1.70M is still a high-floor price and the photos suggest a low-to-mid floor.",
+        "rating": "Neutral",
+        "rating_rationale": "The $1,700,000 ask ($1,350 psf) is $10k below the highest price this unit type has ever fetched ($1,710,000, Feb-26, floors 11-15). The other four 2026 sales of the type, all on floors 1-10, were $1,450,000-$1,600,000. Adjusting 38 Livia 3BR and 3BR+study sales since 2024 for date and floor puts fair value today at about $1.57M on floors 2-5, $1.61M on floors 6-10 and $1.67M on floors 11+. The listing photos look out just above the treetops with taller HDB blocks opposite, which points to a low-to-mid floor and a fair value near $1.59M, so the ask is about 7% high. A typical negotiation from here closes near $1.65M, still 4% over. It is not an Avoid because the project is sound, liquid and has a strong exit record, the seller has already cut $100k, and even at the ask the overpayment is modest. It becomes a Buy at $1.58M or less; if the floor proves to be 11 or above, about $1.65M would be fair to pay.",
+        "red_flags": [
+          "Ask is about 7% above floor-adjusted fair value. 2026 sales of the 1,259 sqft type: Jan $1,530,000 (floors 1-5), Feb $1,522,000 (6-10), Feb $1,710,000 (11-15), Apr $1,600,000 (1-5), May $1,450,000 (1-5). None since May.",
+          "Floor is not stated in any listing. The low-to-mid read is an estimate from photos, not a confirmed fact; the agent's copy does not claim a high floor.",
+          "In July 2026 $1,750,000 bought a larger 1,324 sqft 3BR+study in the same project.",
+          "Position: developer's plan puts stack 31 on the Pasir Ris Drive 1 side of block 75, behind the tennis courts and near the sub-station and side gate, not on the pool side. Expect road and court noise; check on site.",
+          "The -7.9% gap to the age-adjusted D18 median is a long-standing Pasir Ris Grove price level, not a discount to capture.",
+          "The scorer's negotiation block assumes the ask is only 2.1% over comparable sales because it pools larger units; against this exact type it is about 7%.",
+          "99-year lease from Jan 2008: about 74-76 years left at a 5-7 year exit.",
+          "Advertised 3 bathrooms are 2 bathrooms plus a yard WC per the developer's floor plan. Interior renovation looks dated."
+        ],
+        "catalysts": [
+          "Strong exit record: 92.3% of 572 resales profitable (528 vs 44), 1,273 recorded sales, 34 in the last 12 months. This is evidence against losses, not a growth forecast.",
+          "Honest bedroom label: the developer's C1b plan is a 3-bedroom, and URA rental filings agree.",
+          "Seller has moved: $1,800,000 on 18-Sep-2026 to $1,700,000 on 22-Dec-2026, same listing and same agent.",
+          "Fits the 3BR budget of up to $1.8M, in OCR, the region with the best measured forward returns.",
+          "Cross Island Line interchange at Pasir Ris around 2030; long announced and largely priced in, so given no weight in the rating."
+        ],
+        "rental_assessment": "$4,550/month from 39 URA 3-bedroom contracts in 12 months; a 1,200-1,300 sqft unit let at $4,600 in Nov-26. That is 3.2% gross and about 1.9% net at the ask. Steady family demand, but income alone does not cover the entry premium.",
+        "appreciation_assessment": "Livia's median psf rose about 5% a year in 2024-2026, slowing from 10-14% in 2022-23. Forward rate set to the OCR long-run realised average of 3.7% rather than the 5.9% trailing figure. Paying 7% over fair value costs roughly two years of that growth.",
+        "stack_notes": "Block 75 stack 31, identified from the C1b floor plan in the agent's own listing (#02-31 to #16-31) plus the block 75 portal address. Not a ground-floor unit: those are 1,604 sqft. Tennis-court and Pasir Ris Drive 1 side of the block; the pool side is the 4BR stacks 29/30. Listing claims no west sun; compass facing is not published. Floor probably low-to-mid from photos, unconfirmed.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": 3.7,
+        "appreciation_rate_source": "OCR realised forward average (repo backtest), used in place of the single-bull-market trailing CAGR",
+        "realscore": null,
+        "realsmart_pct_profitable": 92.3,
+        "realsmart_annual_return_pct": 4.8,
+        "max_buy_price": 1580000
+      },
+      "source": {
+        "run_dir": "output/run_153_500256876",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-livia-500256876",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }

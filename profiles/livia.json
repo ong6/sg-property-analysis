@@ -1,0 +1,154 @@
+{
+  "condo": "Livia",
+  "slug": "livia",
+  "district": "D18",
+  "researched_at": "2026-12-22",
+  "revision": 1,
+  "confidence": "medium",
+  "sources": [
+    {
+      "url": "https://directory.stackedhomes.com/condo/livia/site-plan/",
+      "type": "site_plan",
+      "note": "Developer site plan (stack key plan, compass) and schematic diagram (unit type per stack per storey)."
+    },
+    {
+      "url": "https://www.edgeprop.sg/listing/apartment-condo/condominium/livia/m_2281235",
+      "type": "listing",
+      "note": "Carries the developer's C1b floor plan: 1,259 sqft, blk 61 stack 03, blk 63 stack 07, blk 75 stack 31, blk 77 stack 35, all #02-#16."
+    },
+    {
+      "url": "https://buycondo.sg/property/livia-condominium/",
+      "type": "brochure",
+      "note": "Unit mix with sizes and counts, including PES sizes."
+    },
+    {
+      "url": "https://stackedhomes.com/debunking-property-myths-how-much-does-a-bad-condo-view-really-cost-you/",
+      "type": "stackedhomes",
+      "note": "Names stacks 35 and 36 as genset-facing."
+    }
+  ],
+  "development": {
+    "total_units": 724,
+    "blocks": 10,
+    "block_numbers": [
+      "61",
+      "63",
+      "65",
+      "69",
+      "71",
+      "73",
+      "75",
+      "77",
+      "79",
+      "81"
+    ],
+    "max_floor": 16,
+    "top_year": 2011,
+    "tenure": "99-year leasehold from 07/01/2008 (~81 yrs remaining at 2026-12)",
+    "developer": "Hong Realty (Private) Limited, City Developments Limited, Hong Leong Holdings Limited (JV)",
+    "address": "61-81 Pasir Ris Grove",
+    "orientation_notes": "Developer plan is drawn with NORTH POINTING DOWN. Pasir Ris Drive 1 runs along the bottom (north) edge, Pasir Ris Grove on one side. Pools and clubhouse are in the middle. In blocks 75 and 77 the 3BR stacks (31/32, 35/36) are on the Drive 1 side; the 4BR stacks (29/30, 33/34) are on the pool side. Block 75 has the tennis courts between it and Drive 1; block 77 has the sub-station and bin centre in front. Side gate is between the sub-station and the tennis courts, nearest blocks 75/77. Sources vary on block count (some say 11); the plan shows 10 numbers.",
+    "known_issues": [
+      "Stacks 35/36 (blk 77) are named genset-facing by Stacked Homes; the sub-station and bin centre sit in front of them on the plan.",
+      "Ground-floor (PES) versions are separate, larger strata sizes: 3BR PES 1,604, 3BR+S PES 1,636-1,744, 4BR PES 1,927. A 1,259 sqft unit is never ground floor.",
+      "1,410 sqft is a 3BR+study type but is often listed as 4BR.",
+      "C1b has 2 bathrooms plus a yard WC; portals count it as 3 baths."
+    ]
+  },
+  "stacks": [
+    {
+      "stack": "31",
+      "beds": 3,
+      "sqft": 1259,
+      "facing": null,
+      "view": "Tennis courts, then Pasir Ris Drive 1 and HDB blocks (position read off site plan)",
+      "desirability": "mid",
+      "flags": [
+        "road_facing"
+      ],
+      "notes": "Blk 75, type C1b, #02-#16. Facing not stated by any source; on the plan it is on the block's Drive 1 (north) side.",
+      "_size_band": "1050-1400"
+    },
+    {
+      "stack": "32",
+      "beds": 3,
+      "sqft": 1259,
+      "facing": null,
+      "view": "Tennis courts and side-gate driveway (position read off site plan)",
+      "desirability": "mid",
+      "flags": [
+        "road_facing"
+      ],
+      "notes": "Blk 75, type C1a, #02-#16. Facing not stated by any source.",
+      "_size_band": "1050-1400"
+    }
+  ],
+  "layouts": [
+    {
+      "type": "2BR",
+      "sqft": [
+        883
+      ],
+      "efficiency": null,
+      "notes": "Type A, blk 81 stacks 46/47."
+    },
+    {
+      "type": "2BR+S",
+      "sqft": [
+        915
+      ],
+      "efficiency": null,
+      "notes": "Type B, blks 71, 73, 79."
+    },
+    {
+      "type": "3BR",
+      "sqft": [
+        1259,
+        1270
+      ],
+      "efficiency": null,
+      "notes": "147 units. 1,259 = C1a/C1b, blks 61/63/75/77. 1,270 = C2, blks 71/73/79/81 (inferred: remaining 3BR size)."
+    },
+    {
+      "type": "3BR+S",
+      "sqft": [
+        1324,
+        1346,
+        1410
+      ],
+      "efficiency": null,
+      "notes": "Type D, 225 units."
+    },
+    {
+      "type": "4BR",
+      "sqft": [
+        1539
+      ],
+      "efficiency": null,
+      "notes": "Type E, 160 units, blks 61/63/65/69/75/77."
+    },
+    {
+      "type": "PES",
+      "sqft": [
+        1119,
+        1152,
+        1604,
+        1636,
+        1744,
+        1927
+      ],
+      "efficiency": null,
+      "notes": "First-storey variants of each type."
+    },
+    {
+      "type": "Penthouse",
+      "sqft": [
+        2422,
+        2594
+      ],
+      "efficiency": null,
+      "notes": "Type F, 12 units."
+    }
+  ],
+  "first_researched_at": "2026-12-22"
+}
