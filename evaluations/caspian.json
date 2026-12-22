@@ -66,6 +66,80 @@
         "url": "https://www.propertyguru.com.sg/listing/for-sale-caspian-500271288",
         "review_file": "raw_analysis.json"
       }
+    },
+    {
+      "evaluated_at": "2026-12-22",
+      "rating": "Neutral",
+      "confidence": "medium",
+      "summary": "A genuine 1,216 sqft low-floor 3BR in a liquid 712-unit project next to Lakeside MRT, asking $1.938M ($1,594 psf). That is the same psf low-floor twins have just closed at, so the price is fair with no discount for a stack and facing the listing does not disclose.",
+      "rating_rationale": "The ask matches the market rather than beating it. The three 2026 sales of the near-identical 1,238 sqft 3BR on floors 1-5 closed at $1,575, $1,600 and $1,591 psf (Jul-Oct). Their average, $1,589, puts this unit at about $1.932M against a $1.938M ask. The last two 1,216 sqft sales ($1.97M Nov-25, $1.975M Mar-26) were higher, but on floors 11-15. The expected close of $1.907M is only about 1.3% under the low-floor sales. The scraper's '+4% over own prints' does not reproduce by hand: the 14 sales of 2025-26 within 7% of this size have a median of $1,584 psf, so the ask is +0.6%. The project itself is sound: 98.5% of resales profitable (572 of 582), 18 resales in the past year, Lakeside MRT about 250m away, and 4% below the age-adjusted district median. The Sep-26 Buy here does not carry over, because that unit asked $1,551 psf, under every recent same-size sale. The walk-away price of $1.89M is the $1.932M low-floor value less about 2% for the unknown stack and facing; it needs a 2.5% cut, more than the typical 1.6% but inside the strong 3.4%.",
+      "red_flags": [
+        "Low floor, with stack and facing undisclosed; no published floor plan found for the 1,216 sqft type",
+        "Ask has no discount to recent low-floor sales of the 1,238 sqft twin",
+        "Lease runs from March 2008: about 80 years left now (not the 83 in the listing data) and about 73 at a 7-year exit",
+        "Thin carry: about 3.2% gross, 1.9% net",
+        "Lucerne Grand (570 units, same street, launched Oct 2026) offers new 3BRs from about $2.0M, close to this price though for only about 870-1,000 sqft"
+      ],
+      "catalysts": [
+        "New 3BR sales at Lucerne Grand around $2,490 psf leave a wide gap to Caspian resale prices",
+        "Jurong Region Line from 2028 and Jurong Lake District (no measured effect on forward returns)"
+      ],
+      "as_of": {
+        "price": 1938000,
+        "psf": 1593.75,
+        "beds": 3,
+        "sqft": 1216.0
+      },
+      "key_facts": {
+        "appreciation_pct": 5.58,
+        "appreciation_source": "ura_5yr_cagr",
+        "gross_yield_pct": 3.22,
+        "nearest_mrt": "Lakeside",
+        "tenure": "99-year Leasehold",
+        "remaining_lease": 83,
+        "negotiation": {
+          "ask_vs_own_prints_pct": 4.0,
+          "expected_discount_pct": 1.6,
+          "expected_close_price": 1907000,
+          "strong_discount_pct": 3.4,
+          "strong_close_price": 1872000,
+          "basis": "80 sales whose ask sat +3% to +5% vs own prints",
+          "calibration": "707 matched sales, 2026-06 to 2026-10, built 2026-12-22",
+          "expected_discount_psf": 26,
+          "strong_discount_psf": 54
+        }
+      },
+      "agent_evaluation": {
+        "summary": "A genuine 1,216 sqft low-floor 3BR in a liquid 712-unit project next to Lakeside MRT, asking $1.938M ($1,594 psf). That is the same psf low-floor twins have just closed at, so the price is fair with no discount for a stack and facing the listing does not disclose.",
+        "rating": "Neutral",
+        "rating_rationale": "The ask matches the market rather than beating it. The three 2026 sales of the near-identical 1,238 sqft 3BR on floors 1-5 closed at $1,575, $1,600 and $1,591 psf (Jul-Oct). Their average, $1,589, puts this unit at about $1.932M against a $1.938M ask. The last two 1,216 sqft sales ($1.97M Nov-25, $1.975M Mar-26) were higher, but on floors 11-15. The expected close of $1.907M is only about 1.3% under the low-floor sales. The scraper's '+4% over own prints' does not reproduce by hand: the 14 sales of 2025-26 within 7% of this size have a median of $1,584 psf, so the ask is +0.6%. The project itself is sound: 98.5% of resales profitable (572 of 582), 18 resales in the past year, Lakeside MRT about 250m away, and 4% below the age-adjusted district median. The Sep-26 Buy here does not carry over, because that unit asked $1,551 psf, under every recent same-size sale. The walk-away price of $1.89M is the $1.932M low-floor value less about 2% for the unknown stack and facing; it needs a 2.5% cut, more than the typical 1.6% but inside the strong 3.4%.",
+        "red_flags": [
+          "Low floor, with stack and facing undisclosed; no published floor plan found for the 1,216 sqft type",
+          "Ask has no discount to recent low-floor sales of the 1,238 sqft twin",
+          "Lease runs from March 2008: about 80 years left now (not the 83 in the listing data) and about 73 at a 7-year exit",
+          "Thin carry: about 3.2% gross, 1.9% net",
+          "Lucerne Grand (570 units, same street, launched Oct 2026) offers new 3BRs from about $2.0M, close to this price though for only about 870-1,000 sqft"
+        ],
+        "catalysts": [
+          "New 3BR sales at Lucerne Grand around $2,490 psf leave a wide gap to Caspian resale prices",
+          "Jurong Region Line from 2028 and Jurong Lake District (no measured effect on forward returns)"
+        ],
+        "rental_assessment": "$5,200/month from 51 URA 3BR contracts over 12 months: 3.2% gross, 1.9% net. Reliable demand beside the MRT, but it is carry only.",
+        "appreciation_assessment": "Median psf rose from $1,531 in 2025 to $1,620 in 2026, partly on size mix. The trailing 5.6%/yr reflects a bull market. I would assume the 3.5-4%/yr outer-region average, less some drag as the lease nears 70 years.",
+        "stack_notes": "Tower unit, not a ground-floor patio unit: first-storey 3BRs are 1,485 sqft in the developer's plans, and 1,216 sqft has sold on floors 1-5, 6-10 and 11-15. The listing address says block 60, on the Yuan Ching Road / Jurong Lake end, but PropertyGuru addresses are not proof of block. Confirm unit number, facing and road or MRT noise before offering.",
+        "confidence": "medium",
+        "appreciation_rate_override_pct": null,
+        "appreciation_rate_source": null,
+        "realscore": null,
+        "realsmart_pct_profitable": 98.5,
+        "realsmart_annual_return_pct": 6.0,
+        "max_buy_price": 1890000
+      },
+      "source": {
+        "run_dir": "output/run_151_500339508",
+        "url": "https://www.propertyguru.com.sg/listing/for-sale-caspian-500339508",
+        "review_file": "raw_analysis.json"
+      }
     }
   ]
 }

@@ -1,0 +1,141 @@
+{
+  "condo": "Caspian",
+  "slug": "caspian",
+  "district": "D22",
+  "researched_at": "2026-12-22",
+  "revision": 1,
+  "confidence": "medium",
+  "sources": [
+    {
+      "url": "https://directory.stackedhomes.com/condo/caspian/floor-plan/",
+      "type": "brochure",
+      "note": "15 developer plans with type, size, stack list and key map. Read in full: D1, D2a, D1p, D2p; other sizes from captions. No 1,216 sqft plan is published here."
+    },
+    {
+      "url": "https://www.homejourney.sg/projects/caspian",
+      "type": "listing",
+      "note": "Block and floor of recent sales (Aug-Dec 2026)."
+    },
+    {
+      "url": "https://realsmart.sg/p/caspian",
+      "type": "listing",
+      "note": "Lease start 17 Mar 2008, completed 2012, 712 units."
+    },
+    {
+      "url": "data/ura_district_D22.csv",
+      "type": "ura_prints",
+      "note": "Strata size by floor band."
+    }
+  ],
+  "development": {
+    "total_units": 712,
+    "blocks": 6,
+    "block_numbers": [
+      "50",
+      "52",
+      "54",
+      "56",
+      "58",
+      "60"
+    ],
+    "max_floor": 17,
+    "top_year": 2012,
+    "tenure": "99-year leasehold from 17/03/2008 (~80 yrs remaining at 2026-12)",
+    "developer": "Frasers Centrepoint (Yishun Land Pte Ltd)",
+    "address": "50-60 Lakeside Drive",
+    "orientation_notes": "Key map: blocks 54/56/58 line the Boon Lay Way side, 50/52 the opposite long side, block 60 (stacks 37-44) closes the Yuan Ching Road / Jurong Lake end. Per-stack compass facing not verified. Max floor 17 per 99.co.",
+    "known_issues": [
+      "First-storey 3BRs (D1p/D2p) are 1,485 sqft with the PES counted in strata, so they print low psf ($1,383 Jun-26). The 2BR PES (B1p) is 1,249 sqft and can pass for a 3BR by size ($1,253 psf Feb-25).",
+      "Lease runs from 2008, so PropertyGuru-derived remaining lease (83 yrs) is overstated by ~3 yrs."
+    ]
+  },
+  "stacks": [],
+  "layouts": [
+    {
+      "type": "2BR",
+      "sqft": [
+        936
+      ],
+      "efficiency": null,
+      "notes": "Type B1a."
+    },
+    {
+      "type": "2BR (ground/PES)",
+      "sqft": [
+        1249
+      ],
+      "efficiency": null,
+      "notes": "Type B1p."
+    },
+    {
+      "type": "3BR",
+      "sqft": [
+        1195
+      ],
+      "efficiency": null,
+      "notes": "Type D2a, floors 2-16; plan text lists stacks 03, 08, 11. Key map also shades 29, 34, 39, which the text omits. 2 baths + WC, utility, yard, bay windows."
+    },
+    {
+      "type": "3BR",
+      "sqft": [
+        1206,
+        1216
+      ],
+      "efficiency": null,
+      "notes": "No published plan found. Both sizes print at 01-05, 06-10 and 11-15 or higher, so tower units, not PES. Possibly the D2 variants at stacks 29/34/39 (inference, unverified)."
+    },
+    {
+      "type": "3BR",
+      "sqft": [
+        1238
+      ],
+      "efficiency": null,
+      "notes": "Type D1, floors 2-16, stacks 01, 06, 09, 14, 17, 22, 25, 30; stack 40 floors 2-15. 2 baths + WC, utility, yard, bay windows."
+    },
+    {
+      "type": "3BR (top floor)",
+      "sqft": [
+        1432,
+        1453
+      ],
+      "efficiency": null,
+      "notes": "Types D2t, D1t."
+    },
+    {
+      "type": "3BR (ground/PES)",
+      "sqft": [
+        1485
+      ],
+      "efficiency": null,
+      "notes": "Types D1p, D2p, #01 only."
+    },
+    {
+      "type": "4BR",
+      "sqft": [
+        1399,
+        1528
+      ],
+      "efficiency": null,
+      "notes": "Types E1, E2."
+    },
+    {
+      "type": "4BR (ground/PES)",
+      "sqft": [
+        1572,
+        1765
+      ],
+      "efficiency": null,
+      "notes": "Types E1p, E2p."
+    },
+    {
+      "type": "4BR (top floor)",
+      "sqft": [
+        1582,
+        1776
+      ],
+      "efficiency": null,
+      "notes": "Types E1t, E2t."
+    }
+  ],
+  "first_researched_at": "2026-12-22"
+}
