@@ -57,12 +57,15 @@ def _num(s):
 def _open(p):
     fh = open(p, encoding="utf-8")
     try:
-        fh.read(1 << 20)
+        fh.read()
         fh.seek(0)
         return fh
     except UnicodeDecodeError:
         fh.close()
         return open(p, encoding="windows-1252")
+    except Exception:
+        fh.close()
+        raise
 
 
 def sale_psf_by_district(window_years=1.0):

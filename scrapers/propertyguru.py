@@ -936,6 +936,10 @@ class PropertyGuruScraper:
         report: dict = {"ok": False, "scope": self._scope_label(params),
                         "checks": {}, "reason": None}
         try:
+            if getattr(self, "_page", None) is None and getattr(self, "_context", None) is not None:
+                self._page = (self._context.pages[0] if self._context.pages
+                              else self._context.new_page())
+                self._setup_interception()
             page = self._scrape_single_page(params, 1)
         except Exception as e:  # noqa: BLE001 — diagnostic, never fatal
             report["reason"] = f"page 1 raised {type(e).__name__}: {e}"
@@ -1036,7 +1040,8 @@ class PropertyGuruScraper:
         )
         return all_listings, combined_stats
 
-    def scrape_from_url(self, url: str, max_pages: int = 5) -> list[Listing]:
+    def scrape_from_url(self, url: str, max_pages: int = 5,
+                        allow_extend: bool = False) -> list[Listing]:
         """Scrape listings from an arbitrary PropertyGuru URL.
 
         Classifies the URL and routes:
@@ -1097,7 +1102,7 @@ class PropertyGuruScraper:
 
             all_listings.extend(new_listings)
 
-            if page_num == 1 and scraped.total_pages > effective_max:
+            if allow_extend and page_num == 1 and scraped.total_pages > effective_max:
                 effective_max = min(scraped.total_pages, MAX_PAGES_LIMIT)
 
             if len(scraped.listings) < LISTINGS_PER_PAGE:

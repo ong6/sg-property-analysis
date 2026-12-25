@@ -26,6 +26,7 @@ import shutil
 import subprocess
 import sys
 import time
+import urllib.parse
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, BASE)
@@ -256,7 +257,7 @@ def _render_map(project_name: str) -> str | None:
     logged-in profile; if the session has expired the output is the login shell
     and the caller simply records no score.
     """
-    q = project_name.upper().replace(" ", "%20")
+    q = urllib.parse.quote(project_name.upper(), safe="")
     url = f"https://realsmart.sg/map?id={q}&mode=c"
     if not os.path.exists(READER_TOOL):
         return None       # the store retired reader.py; no render rung today

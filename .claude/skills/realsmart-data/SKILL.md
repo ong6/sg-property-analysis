@@ -39,7 +39,8 @@ answer — never fall back to a guessed URL.
 **Then fetch the public project page. No login, no browser, one plain HTTP fetch:**
 
 ```bash
-python3 /Users/bytedance/Sideproject/personal-data-store/.claude/skills/web-extract/scripts/fetch.py \
+uv run --quiet --script \
+  "${PF_STORE:-$HOME/Code/personal-data-store}/.claude/skills/web-extract/scripts/fetch.py" \
   "https://realsmart.sg/p/<slug>"
 ```
 
@@ -56,7 +57,9 @@ mix, MRT/schools and project facts — verified 2026-07-28.
    retry for a flaky one.
 
 ```bash
-python3 /Users/bytedance/Sideproject/personal-data-store/.claude/skills/web-extract/scripts/reader.py \
+# Optional/retired in the store — when reader.py is present, run via uv:
+uv run --quiet --script \
+  "${PF_STORE:-$HOME/Code/personal-data-store}/.claude/skills/web-extract/scripts/reader.py" \
   "https://realsmart.sg/map?id=<PROJECT%20NAME%20UPPERCASE>&mode=c" --wait 8 --max 15000
 ```
 

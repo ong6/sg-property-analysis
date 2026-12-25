@@ -149,8 +149,12 @@ def fetch_rental_district(page, district: int, suffix: str = "",
             page.evaluate("document.querySelector('a.downloadCSV').click()")
         dl_info.value.save_as(csv_path)
 
-        with open(csv_path) as f:
-            return f.read(), None
+        try:
+            with open(csv_path, encoding="utf-8") as f:
+                return f.read(), None
+        except UnicodeDecodeError:
+            with open(csv_path, encoding="windows-1252") as f:
+                return f.read(), None
     except Exception as e:
         return None, str(e)
 
@@ -201,7 +205,10 @@ def main():
         print("All districts cached and fresh (use --force to re-fetch).", file=sys.stderr)
         return
 
-    from playwright.sync_api import sync_playwright
+    try:
+        from patchright.sync_api import sync_playwright
+    except ImportError:
+        from playwright.sync_api import sync_playwright
     DATA_DIR.mkdir(exist_ok=True)
 
     with sync_playwright() as p:

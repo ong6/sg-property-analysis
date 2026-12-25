@@ -568,8 +568,8 @@ class FullScorer:
             Tuple of (annual_rate_decimal, source)
             source: "ura_resale_only", "ura_5yr_cagr", "ura_3yr_avg", "transaction_data", "regional_baseline"
         """
-        project_name = listing.get("project_name") or listing.get("title", "")
-        district = listing.get("district", "")
+        project_name = listing.get("project_name") or listing.get("title") or ""
+        district = listing.get("district") or ""
         cache_key = f"{project_name}_{district}".lower()
         project_key = project_name.lower()
 
@@ -614,7 +614,7 @@ class FullScorer:
 
     def _get_regional_baseline(self, listing: dict) -> float:
         """Get regional baseline appreciation rate for a listing's location."""
-        district = listing.get("district", "")
+        district = listing.get("district") or ""
         d = district.upper().replace("D", "").strip()
         try:
             d_num = int(d)
@@ -1035,9 +1035,9 @@ class FullScorer:
 
     def _get_transaction_count(self, listing: dict) -> int:
         """Get transaction count for a listing from URA or transaction data."""
-        project_name = listing.get("project_name") or listing.get("title", "")
+        project_name = listing.get("project_name") or listing.get("title") or ""
         project_key = project_name.lower()
-        district = listing.get("district", "")
+        district = listing.get("district") or ""
 
         # Check URA data first (fuzzy)
         ura_entry = self._fuzzy_ura_lookup(project_key)
@@ -1060,7 +1060,7 @@ class FullScorer:
         trend = accelerating). Without the fallback this signal was always
         None — the cache builder never writes appreciation_momentum.
         """
-        project_name = listing.get("project_name") or listing.get("title", "")
+        project_name = listing.get("project_name") or listing.get("title") or ""
         project_key = project_name.lower()
 
         data = self._fuzzy_ura_lookup(project_key)
@@ -1299,9 +1299,9 @@ class FullScorer:
         scores = {"total": 0}
 
         # Transaction Volume (0-8 pts)
-        project_name = listing.get("project_name", "")
+        project_name = listing.get("project_name") or ""
         title = project_name or listing.get("title") or ""
-        district = listing.get("district", "")
+        district = listing.get("district") or ""
         # transaction_data is keyed by f"{project}_{district}".lower() from get_batch_appreciation
         txn_cache_key = f"{title}_{district}".lower()
         txn_data = self.transaction_data.get(txn_cache_key) or self.transaction_data.get(project_name.lower())

@@ -65,14 +65,14 @@ BACKTEST = {
     "run_date": "2026-06-11",
     "composite_rho": 0.288,
     "composite_n": 1460,
-    "optimal_rho": 0.241,
+    "effective_projects": 563,
     "model_r2": "0.06–0.13",
-    "tests": "122/122",
+    "tests": "700+",
     "signals": [
         # (name, std_beta, note)
         ("Cheap vs district peers", -0.25, "strongest robust signal — cheap wins"),
-        ("Region (CCR vs OCR)", -0.19, "structural: OCR>CCR in every regime since 2004"),
-        ("MRT distance", -0.16, "closer wins — suppressed univariately by CCR"),
+        ("Region (CCR vs OCR)", -0.19, "long-run tilt: OCR>CCR in 61/81 rolling windows since 2004 (CCR won 20)"),
+        ("MRT distance", -0.16, "closer wins — suppressed univariately by CCR (as-of-T β −0.11)"),
         ("Real-rent gross yield", -0.16, "carry is priced in: high yield → lower price growth"),
         ("Buyer-pool depth", +0.16, "real content beyond region"),
         ("Dev size (units)", +0.05, "mildly positive"),
@@ -115,8 +115,15 @@ def config_weights() -> list:
         ("mrt proximity", "9·tanh (mmr.py)", "validated forward signal (β −0.16)"),
         ("buyer_pool", "−3 .. +7 (mmr.py)", "evidence-backed (β +0.16)"),
         ("dev_size", "6·tanh (mmr.py)", "live via project_units.json"),
-        ("future (catalyst)", "0 .. +7, upside-only (mmr.py)",
-         "no measured power — kept small"),
+        ("region (OCR / RCR / CCR)",
+         f"{c.MMR_REGION_SLOPE:g} pts/pp vs mean baseline",
+         "long-run tilt (OCR > RCR > CCR, 61/81 rolling windows)"),
+        ("cost efficiency",
+         f"weight ×{c.MMR_COST_WEIGHT:g}",
+         "transaction/carry drag — halved"),
+        ("future (catalyst)",
+         f"weight ×{c.MMR_FUTURE_WEIGHT:g}" + (" (zeroed)" if c.MMR_FUTURE_WEIGHT == 0 else " (mmr.py)"),
+         "no measured power — zeroed out" if c.MMR_FUTURE_WEIGHT == 0 else "no measured power — kept small"),
         ("lease", "+1 freehold / − short lease", "tenure is not a forward edge"),
         ("momentum", f"{c.MMR_MOMENTUM_WEIGHT:g}", "killed by backtest"),
     ]
@@ -370,8 +377,8 @@ def _signal_bar(beta, scale=0.27):
 def render(s: dict) -> str:
     # KPI strip
     kpis = [
-        ("FORWARD ρ", f"+{BACKTEST['composite_rho']:.3f}", f"n={BACKTEST['composite_n']} · beats in-sample fit (+{BACKTEST['optimal_rho']:.3f})"),
-        ("TESTS", BACKTEST["tests"], "pytest, all green"),
+        ("FORWARD ρ", f"+{BACKTEST['composite_rho']:.3f}", f"in-sample single-regime · ~{BACKTEST['effective_projects']} effective projects"),
+        ("TESTS", BACKTEST["tests"], "offline pytest suite"),
         ("LISTINGS SCORED", f"{s['n_scored']:,}", f"of {s['n_listings']:,} in DB · {s['scored_at']}"),
         ("SCORE /1000", f"{s['score_mean']} ± {s['score_sd']}", "centered · tiers 450 / 650"),
         ("URA PANEL", f"{s['n_txns']:,}", f"txns · {s['n_districts_panel']}/28 districts · {s['n_cache_projects']:,} projects"),
@@ -640,7 +647,7 @@ a:hover {{ color:var(--green); text-decoration:underline; }}
 
   <section>
     <h2>Region tilt across regimes (2004–2026)</h2>
-    <div class="sub">81 rolling 2yr windows, URA non-landed index · fwd %/yr · OCR&gt;CCR in <b style="color:var(--green)">every</b> regime</div>
+    <div class="sub">81 rolling 2yr windows, URA non-landed index · fwd %/yr · OCR&gt;CCR in <b style="color:var(--green)">61/81</b> windows (CCR won 20, incl. 2004–08)</div>
     <table>
       <tr><th>regime</th><th>n</th><th>CCR</th><th>RCR</th><th>OCR</th><th>gap</th></tr>
       {regime_html}
@@ -679,10 +686,10 @@ a:hover {{ color:var(--green); text-decoration:underline; }}
 <div class="foot">
   <b>Honesty rails:</b> the full model explains &lt;13% of forward variance — small score gaps are noise;
   verdicts require research, not just the score. ROI figures are <b>all-cash</b> (no leverage), rent grows 2%/yr,
-  appreciation decays toward mean. Regional tilt is structural (every regime since 2004) but compressed below the
-  measured spread. Re-run <b>python backtest_ext.py --split-sample</b> after any data/weight change and
-  <b>python calibrate_forward.py</b> quarterly from 2027-03. Fresh-listings + arena UI
-  (auto-polls PropertyGuru): <b>python ui.py</b> → :8642.
+  appreciation decays toward mean. Regional tilt is long-run (61/81 rolling windows since 2004, not every regime)
+  and compressed below the measured spread. Re-run <b>python backtest_ext.py --split-sample</b> after any data/weight
+  change and <b>python calibrate_forward.py</b> quarterly from 2027-03. Fresh-listings + arena UI
+  (viewer-only by default): <b>python ui.py</b> → :8642.
 </div>
 
 </div>
@@ -690,9 +697,14 @@ a:hover {{ color:var(--green); text-decoration:underline; }}
 const CSRF = "{CSRF_TOKEN}";  // per-process token, required on mutating POSTs
 const WATCHING = {{}};  // slug -> button
 async function spawn(name, btn) {{
-  if (!name) return;
+  if (!name || btn.classList.contains("done") || btn.disabled) return;
   const orig = btn.textContent;
+  btn.disabled = true;
   btn.textContent = "STARTING…";
+  if (btn.id === "qgo") {{
+    const qmsg = document.getElementById("qmsg");
+    if (qmsg) qmsg.textContent = "";
+  }}
   try {{
     const r = await fetch("/analyze", {{ method:"POST",
       headers: {{"Content-Type":"application/x-www-form-urlencoded",
@@ -704,8 +716,8 @@ async function spawn(name, btn) {{
       btn.classList.add("done");
       WATCHING[job.slug] = btn;
       pollJobs();
-    }} else {{ btn.textContent = orig; alert(await r.text()); }}
-  }} catch (e) {{ btn.textContent = orig; alert(e); }}
+    }} else {{ btn.disabled = false; btn.textContent = orig; alert(await r.text()); }}
+  }} catch (e) {{ btn.disabled = false; btn.textContent = orig; alert(e); }}
 }}
 let pollTimer = null;
 async function pollJobs() {{
@@ -718,11 +730,24 @@ async function pollJobs() {{
       const j = jobs[slug];
       if (!j || j.status === "running") {{ pending++; continue; }}
       if (j.status === "done") {{
-        btn.outerHTML = `<a class="act done" href="/eval/${{slug}}">DONE ✓ VIEW</a>`;
+        if (btn.id === "qgo") {{
+          btn.disabled = false;
+          btn.textContent = "ANALYZE ▶";
+          btn.classList.remove("done");
+          const qmsg = document.getElementById("qmsg");
+          if (qmsg) qmsg.innerHTML = `<a class="act" style="color:var(--green);border-color:#1f4a34" href="/eval/${{slug}}">DONE ✓ VIEW</a>`;
+        }} else {{
+          btn.outerHTML = `<a class="act done" href="/eval/${{slug}}">DONE ✓ VIEW</a>`;
+        }}
       }} else {{
-        btn.textContent = "FAILED ✗";
+        btn.disabled = false;
+        btn.textContent = btn.id === "qgo" ? "ANALYZE ▶" : "FAILED ✗";
         btn.title = "see " + j.log;
         btn.classList.remove("done");
+        if (btn.id === "qgo") {{
+          const qmsg = document.getElementById("qmsg");
+          if (qmsg) qmsg.textContent = "FAILED ✗ (see " + j.log + ")";
+        }}
       }}
       delete WATCHING[slug];
     }}

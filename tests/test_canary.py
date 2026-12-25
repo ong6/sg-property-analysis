@@ -99,6 +99,67 @@ class TestCanary:
         s.canary(PARAMS)
         assert seen == [1]
 
+    def test_fresh_scraper_initializes_page_and_interception(self):
+        class _FakePage:
+            def __init__(self):
+                self.handlers = []
+
+            def on(self, event, fn):
+                self.handlers.append(event)
+
+        class _FakeContext:
+            def __init__(self):
+                self.pages = []
+                self.created = 0
+
+            def new_page(self):
+                self.created += 1
+                p = _FakePage()
+                self.pages.append(p)
+                return p
+
+        ctx = _FakeContext()
+        s = pg.PropertyGuruScraper(ctx)
+        assert s._page is None
+        seen_page = []
+
+        def fake_scrape_single(params, n):
+            seen_page.append(s._page)
+            return _page(_listings(20))
+
+        s._scrape_single_page = fake_scrape_single
+        r = s.canary(PARAMS)
+        assert r["ok"] is True
+        assert ctx.created == 1
+        assert seen_page[0] is ctx.pages[0]
+        assert "response" in ctx.pages[0].handlers
+
+    def test_scrape_from_url_respects_max_pages_by_default(self):
+        class _FakePage:
+            def on(self, event, fn):
+                pass
+
+        class _FakeContext:
+            def __init__(self):
+                self.pages = [_FakePage()]
+
+        s = pg.PropertyGuruScraper(_FakeContext())
+        fetched = []
+
+        def fake_url_page(url, page_num):
+            fetched.append(page_num)
+            items = _listings(20)
+            for idx, item in enumerate(items):
+                item.id = f"{page_num}-{idx}"
+            return ScrapedPage(page_number=page_num, total_results=200,
+                               total_pages=10, listings=items)
+
+        s._scrape_url_page = fake_url_page
+        s._propagate_coordinates = lambda listings: None
+        out = s.scrape_from_url("https://www.propertyguru.com.sg/property-for-sale", max_pages=2)
+        assert fetched == [1, 2]
+        assert len(out) == 40
+
 
 class TestFallbackIsLoud:
     def test_a_fallback_strategy_warns(self, caplog):

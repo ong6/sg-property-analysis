@@ -157,6 +157,11 @@ def save_profile(profile: dict) -> str:
 # --------------------------------------------------------------------------- #
 def rebuild_index() -> dict:
     _ensure_dir()
+    with _path_lock(INDEX_FILE + ".lock", timeout=30):
+        return _rebuild_index_unlocked()
+
+
+def _rebuild_index_unlocked() -> dict:
     index: dict[str, Any] = {"updated_at": _today(), "condos": {}}
     for fname in os.listdir(PROFILE_DIR):
         if not fname.endswith(".json") or fname == "index.json":
@@ -173,7 +178,7 @@ def rebuild_index() -> dict:
             "layout_count": len(data.get("layouts") or []),
             "researched_at": data.get("researched_at"),
         }
-    tmp = INDEX_FILE + ".tmp"
+    tmp = f"{INDEX_FILE}.{os.getpid()}.tmp"
     with open(tmp, "w") as f:
         json.dump(index, f, indent=2, ensure_ascii=False)
     os.replace(tmp, INDEX_FILE)

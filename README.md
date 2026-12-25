@@ -63,7 +63,7 @@ PropertyGuru sits behind Cloudflare, which blocks headless background polls, so 
 scraping is opt-in: `python ui.py --poll --poll-no-headless` turns on the background
 auto-poll and the SCAN NOW button (`--poll-interval-mins`, `--poll-districts`,
 `--poll-beds` to tune). The normal way to refresh data is the standalone headed poller,
-`python poller.py` (`--loop` to keep cycling) — solve Cloudflare once in the Chrome window
+`python poller.py --no-headless` (`--loop` to keep cycling) — solve Cloudflare once in the Chrome window
 and the clearance cookie in `chrome-profile/` is reused.
 
 ### Standalone (no AI agent)
@@ -143,7 +143,7 @@ Most-used flags for `python invest.py`, grouped by purpose (`--help` for the ful
 price-changed listing → gate → AI-analyze only what clears the gate → digest →
 push the good finds to a notes store**. The algo grade is free and applied to
 everything; the AI agent is expensive, so it only runs on listings scoring
-`>= 650` (capped at 8 per scan, with a 30-day re-evaluation cooldown per condo +
+`>= 650` (capped at 12 per scan, with a 30-day re-evaluation cooldown per condo +
 bed count). Everything filtered out is still logged, with the reason.
 
 ```bash

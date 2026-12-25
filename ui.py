@@ -1024,8 +1024,13 @@ function renderFresh() {
 
   renderStats(rows);  // overview reflects the active filters, not just the full book
 
+  const fSortVal = r => fSortKey === "agent_rating"
+    ? (RATING_ORD[(r.agent_rating || "").toLowerCase()] ?? 0) || null
+    : r[fSortKey];
+
   rows.sort((a, c) => {
-    let x = a[fSortKey], y = c[fSortKey];
+    let x = fSortVal(a), y = fSortVal(c);
+    if (x == null && y == null) return 0;
     if (x == null) return 1; if (y == null) return -1;
     if (typeof x === "string") { x = x.toLowerCase(); y = String(y).toLowerCase(); }
     return (x < y ? -1 : x > y ? 1 : 0) * (fSortAsc ? 1 : -1);
@@ -1132,6 +1137,7 @@ function renderArena() {
     (!fo || r.on_frontier));
   rows.sort((a, b2) => {
     let x = aSortVal(a), y = aSortVal(b2);
+    if (x == null && y == null) return 0;
     if (x == null) return 1; if (y == null) return -1;
     if (typeof x === "string") { x = x.toLowerCase(); y = String(y).toLowerCase(); }
     return (x < y ? -1 : x > y ? 1 : 0) * (aSortAsc ? 1 : -1);

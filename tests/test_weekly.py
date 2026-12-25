@@ -136,6 +136,12 @@ class TestDeepScopeRotation:
         d, b = weekly.deep_scope({"history": [0] * 7})
         assert len(d) == 1 and len(b) == 1
 
+    def test_rotation_continues_past_52_history_cap(self):
+        # history is truncated to 52 entries; deep_cycle keeps rotation moving.
+        s52 = weekly.deep_scope({"history": [0] * 52, "deep_cycle": 52})
+        s53 = weekly.deep_scope({"history": [0] * 52, "deep_cycle": 53})
+        assert s52 != s53
+
 
 class TestSightingFreshness:
     """--full-book gates the whole book, which promotes never-re-verified stock.
@@ -433,9 +439,11 @@ class TestSelfUpdate:
 
     def _repos(self, tmp_path):
         origin, a, b = tmp_path / "origin.git", tmp_path / "a", tmp_path / "b"
-        self._git(tmp_path, "init", "--bare", "-b", "main", str(origin))
+        self._git(tmp_path, "init", "--bare", str(origin))
+        self._git(origin, "symbolic-ref", "HEAD", "refs/heads/main")
         for clone in (a, b):
             self._git(tmp_path, "clone", str(origin), str(clone))
+            self._git(clone, "symbolic-ref", "HEAD", "refs/heads/main")
             self._git(clone, "config", "user.email", "t@t")
             self._git(clone, "config", "user.name", "t")
         (a / "f.txt").write_text("1")
@@ -889,6 +897,24 @@ class TestDigest:
                 "psf": 1500, "district": "D15", "score_1000": 700, "slug": "a"}
         out = self._digest(shortlist=[cand], verdicts={"b": {"rating": "Buy"}})
         assert "No verdict saved" in out
+
+    def test_all_shortlisted_runs_failing_still_renders_no_verdict_saved(self):
+        cand = {"id": "a", "project_name": "A", "beds": 2, "price": 1e6,
+                "psf": 1500, "district": "D15", "score_1000": 700, "slug": "a"}
+        out = self._digest(shortlist=[cand], verdicts={}, dry_run=False)
+        assert "## AI verdicts" in out
+        assert "No verdict saved" in out
+
+    def test_read_verdict_handles_legacy_string_source(self, monkeypatch):
+        monkeypatch.setattr(
+            weekly.eval_memory, "load_condo",
+            lambda slug: {"history": [
+                {"evaluated_at": "2026-07-28", "rating": "Buy", "source": "manual"},
+            ]},
+        )
+        v = weekly.read_verdict(
+            {"slug": "a", "url": "https://pg/a"}, on_or_after="2026-07-27")
+        assert v is not None and v["rating"] == "Buy"
 
 
 class TestWeekGuard:

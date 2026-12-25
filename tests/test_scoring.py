@@ -436,3 +436,88 @@ class TestYoungResaleDiscount:
         s = self._scorer_with(built_year=2015)
         assert s.appreciation_source == "ura_resale_only"
         assert s.appreciation_adjustment == 0.0  # genuinely clean, no discount
+
+
+class TestNullFieldsAndOutputs:
+    def test_full_scorer_handles_explicit_none_strings(self):
+        scorer = FullScorer(ura_data={})
+        listing = {
+            "id": "null-1",
+            "title": None,
+            "project_name": None,
+            "district": None,
+            "price": 1_500_000,
+            "sqft": 800,
+            "psf": 1875,
+            "beds": 2,
+        }
+        scored = scorer.score(listing)
+        assert scored.price == 1_500_000
+        assert scored.mmr is not None
+
+    def test_raw_output_preserves_zero_rate_and_from_db_single_mode(self):
+        from scoring.raw_output import generate_raw_analysis
+
+        scorer = FullScorer(ura_data={})
+        scored = scorer.score({
+            "id": "zero-1",
+            "title": "Zero Rate Condo",
+            "project_name": "Zero Rate Condo",
+            "district": "D19",
+            "price": 1_500_000,
+            "sqft": 800,
+            "psf": 1875,
+            "beds": 3,
+        })
+        scored.appreciation_rate = 0.0
+        raw = generate_raw_analysis([scored], {}, {"from_db": ["zero-1"], "beds": [3]})
+        assert raw["ai_review_instructions"]["mode"] == "single_listing"
+        entry = raw["listings"][0]
+        assert entry["factual_data"]["appreciation"]["annual_rate_pct"] == 0.0
+        assert "max_buy_price" in entry["agent_evaluation"]
+
+    def test_deduplicate_by_project_does_not_repeat_primary_url(self):
+        import invest
+
+        scorer = FullScorer(ura_data={})
+        base = {
+            "id": "dup-1", "title": "Dup Condo", "project_name": "Dup Condo",
+            "district": "D19", "price": 1_500_000, "sqft": 800, "psf": 1875,
+            "beds": 3, "url": "https://pg/dup-1",
+        }
+        s1 = scorer.score(dict(base))
+        s2 = scorer.score(dict(base))
+        deduped = invest.deduplicate_by_project([s1, s2])
+        assert len(deduped) == 1
+        assert deduped[0].additional_urls == []
+
+    def test_csv_export_escapes_quotes_commas_and_newlines(self):
+        import csv
+        import io
+        from utils.markdown import generate_csv_export
+
+        scorer = FullScorer(ura_data={})
+        s = scorer.score({
+            "id": "csv-1",
+            "title": 'The "Grand", Residence\nUnit',
+            "project_name": 'The "Grand", Residence',
+            "district": "D19",
+            "price": 1_500_000,
+            "sqft": 800,
+            "psf": 1875,
+            "beds": 3,
+            "tenure": '99-year, "leasehold"',
+            "url": "https://pg/csv-1",
+        })
+        out = generate_csv_export([s])
+        rows = list(csv.reader(io.StringIO(out)))
+        assert len(rows) == 2
+        assert rows[1][1] == 'The "Grand", Residence\nUnit'
+        assert rows[1][20] == '99-year, "leasehold"'
+
+    def test_negotiation_ignores_zero_psf_comps(self):
+        import negotiation
+
+        # 3 comps with zero psf must return None instead of ZeroDivisionError
+        prints = [(2026 * 12 + 1, 900.0, 0.0, 1_500_000.0)] * 5
+        assert negotiation._premium_as_of(prints, 2026 * 12 + 3, 900.0, 1_500_000.0) is None

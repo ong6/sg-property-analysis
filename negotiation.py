@@ -107,7 +107,7 @@ def _load_resale_prints() -> dict[str, list[tuple[int, float, float, float]]]:
                     price = _num(r["Transacted Price ($)"])
                 except (KeyError, ValueError):
                     continue
-                if sqft > 0 and price > 0:
+                if sqft > 0 and price > 0 and psf > 0:
                     prints.setdefault(_norm(r["Project Name"]), []).append(
                         (mi, sqft, psf, price))
     return prints
@@ -127,7 +127,10 @@ def _premium_as_of(project_prints: list, mi: int, sqft: float, ask: float) -> fl
              if mi - COMP_MONTHS <= m < mi and abs(a - sqft) / sqft <= COMP_SIZE_TOL]
     if len(comps) < COMP_MIN_PRINTS:
         return None
-    return (ask / sqft / statistics.median(comps) - 1) * 100
+    med = statistics.median(comps)
+    if med <= 0:
+        return None
+    return (ask / sqft / med - 1) * 100
 
 
 def match_sales(listings: dict, prints: dict) -> list[dict]:

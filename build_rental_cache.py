@@ -62,12 +62,16 @@ def load_contracts():
     rows = []
     # current-slice files only (no date-range suffix)
     for p in sorted(glob.glob(str(DATA_DIR / "ura_rental_D[0-9][0-9].csv"))):
+        fh = open(p, encoding="utf-8")
         try:
-            fh = open(p, encoding="utf-8")
-            fh.read(1 << 20)
+            fh.read()
             fh.seek(0)
         except UnicodeDecodeError:
+            fh.close()
             fh = open(p, encoding="windows-1252")
+        except Exception:
+            fh.close()
+            raise
         with fh:
             for r in csv.DictReader(fh):
                 t = _parse_month(r.get("Lease Commencement Date"))

@@ -394,7 +394,7 @@ price-drop badges, min-score / recency / district / beds filters, same-unit
 dedupe ×N badge, Score/Val/Liv/Ovr axis chips); arena table is the second tab
 (`#arena`). **Live scraping is OFF by default** — PropertyGuru is behind
 Cloudflare, which blocks headless background polls, so the UI never scrapes on
-its own. Refresh data with the standalone headed poller: `python poller.py`
+its own. Refresh data with the standalone headed poller: `python poller.py --no-headless`
 (one cycle) or `--loop` (solve Cloudflare once in the Chrome window; the
 clearance cookie is reused), state in `data/poll_state.json`. To opt the
 in-UI scraping back in (auto-poll + SCAN NOW): `python ui.py --poll

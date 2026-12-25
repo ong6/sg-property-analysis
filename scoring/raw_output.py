@@ -83,7 +83,7 @@ def _build_factual_data(listing: ScoredListing) -> dict:
 
     # --- Capital appreciation data ---
     appreciation: dict[str, Any] = {
-        "annual_rate_pct": round(listing.appreciation_rate * 100, 2) if listing.appreciation_rate else None,
+        "annual_rate_pct": round(listing.appreciation_rate * 100, 2) if listing.appreciation_rate is not None else None,
         "data_source": listing.appreciation_source,
         "needs_further_research": listing.needs_ai_appreciation,
     }
@@ -388,6 +388,7 @@ def _listing_to_raw(
         "summary": None,
         "rating": None,
         "rating_rationale": None,
+        "max_buy_price": None,
         "red_flags": [],
         "catalysts": [],
         "rental_assessment": None,
@@ -445,7 +446,7 @@ def generate_raw_analysis(
     #   market_scan   -> many candidates across districts: per-listing Buy/Neutral/Avoid.
     if condo_name or has_variants:
         mode = "development"
-    elif has_url and len(scored) == 1:
+    elif (has_url or config.get("from_db")) and len(scored) == 1:
         mode = "single_listing"
     else:
         mode = "market_scan"

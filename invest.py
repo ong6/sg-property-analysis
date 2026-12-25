@@ -744,7 +744,7 @@ def deduplicate_by_project(scored: list[ScoredListing]) -> list[ScoredListing]:
                 listing.additional_urls = listing.additional_urls + merged
                 result[result.index(primary)] = listing
                 seen[key] = listing
-            elif listing.url and listing.url not in primary.additional_urls:
+            elif listing.url and listing.url != primary.url and listing.url not in primary.additional_urls:
                 # Append this listing's URL to the primary entry
                 primary.additional_urls.append(listing.url)
 
@@ -1192,7 +1192,9 @@ Examples:
 
         db = listings_db.load_db()
         records = list(db["listings"].values())
-        usable = [r for r in records if r.get("price") and r.get("sqft") and r.get("psf")]
+        usable_items = [(k, r) for k, r in db["listings"].items()
+                        if r.get("price") and r.get("sqft") and r.get("psf")]
+        usable = [r for _, r in usable_items]
         print(f"\nScoring {len(usable)}/{len(records)} usable listings for the MMR backlog...", file=sys.stderr)
 
         from scoring import lenses
@@ -1200,24 +1202,34 @@ Examples:
         ura = load_ura_cache()
         scorer = FullScorer(ura_data=ura, cohort_stats=build_cohort_stats(usable))
         today = datetime.now().strftime("%Y-%m-%d")
+        version = config.score_version()
         scored_vals = []
         errors = 0
         # Lens entries merge key-by-key AFTER the flat fields (an un-run lens's
-        # stored score must survive), keyed by object identity because DB
-        # records have no other stable handle inside this loop.
-        lens_entries: dict[int, dict] = {}
-        for r in usable:
+        # stored score must survive). Track only keys that scored cleanly so
+        # failed records never overwrite the DB or pollute mmr_history.csv.
+        scored_fields: dict[str, dict] = {}
+        lens_entries: dict[str, dict] = {}
+        scored_records: list[dict] = []
+        for key, r in usable_items:
             try:
                 s = scorer.score(r)
             except Exception:
                 errors += 1
                 continue
-            r["mmr"] = s.mmr
-            r["score_1000"] = s.score_1000
-            r["scored_at"] = today
-            r["score_version"] = config.score_version()
-            r.update(s.three_score_fields())  # valuation / livability / overalls
-            lens_entries[id(r)] = lenses.score_record(s, r, today=today)
+            fields = {
+                "mmr": s.mmr,
+                "score_1000": s.score_1000,
+                "scored_at": today,
+                "score_version": version,
+                **s.three_score_fields(),  # valuation / livability / overalls
+            }
+            r.update(fields)
+            scored_fields[key] = fields
+            entries = lenses.score_record(s, r, today=today)
+            if entries:
+                lens_entries[key] = entries
+            scored_records.append(r)
             if s.score_1000 is not None:
                 scored_vals.append(s.score_1000)
 
@@ -1225,15 +1237,23 @@ Examples:
         # second pass: merge every lens score first, then read the books off
         # the merged records, then rank only the entries THIS run produced
         # (older vintages keep the rank they earned against their own book).
-        for r in usable:
-            lenses.merge_lens_scores(r, lens_entries.get(id(r)))
+        for key, r in usable_items:
+            lenses.merge_lens_scores(r, lens_entries.get(key))
         lens_books = lenses.book_scores(usable)
-        for r in usable:
-            for name, e in (lens_entries.get(id(r)) or {}).items():
+        for entries in lens_entries.values():
+            for name, e in entries.items():
                 e["rank_norm"] = lenses.rank_norm(e["score"], lens_books.get(name) or [])
 
-        listings_db.save_db(db)
-        path = listings_db.export_sheet(db=db)
+        with listings_db._db_lock():
+            fresh_db = listings_db.load_db()
+            store = fresh_db["listings"]
+            for key, fields in scored_fields.items():
+                rec = store.get(key)
+                if rec is not None:
+                    rec.update(fields)
+                    lenses.merge_lens_scores(rec, lens_entries.get(key))
+            listings_db.save_db(fresh_db)
+            path = listings_db.export_sheet(db=fresh_db)
 
         # Append to the MMR history CSV — scores over time accumulate so the
         # sheet always shows latest while history preserves every run. The
@@ -1247,12 +1267,12 @@ Examples:
                 if write_header:
                     writer.writerow(["scored_at", "id", "project_name", "district", "beds",
                                      "price", "psf", "mmr", "score_1000", "score_version"])
-                for r in usable:
+                for r in scored_records:
                     if r.get("mmr") is None:
                         continue
                     writer.writerow([today, r.get("id"), r.get("project_name"), r.get("district"),
                                      r.get("beds"), r.get("price"), r.get("psf"),
-                                     r.get("mmr"), r.get("score_1000"), config.score_version()])
+                                     r.get("mmr"), r.get("score_1000"), version])
 
         # Per-lens history — its OWN file with a `lens` column. Never rows in
         # mmr_history.csv above: calibrate_forward.py cohorts off that file and
@@ -1263,8 +1283,8 @@ Examples:
              "beds": r.get("beds"), "price": r.get("price"), "psf": r.get("psf"),
              "score": e["score"], "rank_norm": e.get("rank_norm"),
              "lens_version": e["version"]}
-            for r in usable
-            for name, e in (lens_entries.get(id(r)) or {}).items()])
+            for key, r in usable_items
+            for name, e in (lens_entries.get(key) or {}).items()])
 
         if scored_vals:
             scored_vals.sort()
@@ -1662,6 +1682,8 @@ Examples:
                 except (TypeError, ValueError):
                     agent_rate_pct = None
                 if agent_rate_pct is not None:
+                    prev_source = (cap_fd.get("data_source") or cap_fd.get("source")
+                                   or listing.appreciation_source)
                     listing.appreciation_rate = agent_rate_pct / 100
                     listing.appreciation_source = "agent_override"
 
@@ -1700,7 +1722,6 @@ Examples:
                         listing.appreciation_source,
                     )
                     prev_rate_pct = cap_fd.get("annual_rate_pct")
-                    prev_source = cap_fd.get("source") or listing.appreciation_source
                     try:
                         prev_rate_points = (
                             FullScorer.score_appreciation_rate_points(float(prev_rate_pct), prev_source)
@@ -1887,7 +1908,7 @@ Examples:
             print("No listings found", file=sys.stderr)
             return
 
-        safe_condo = "_".join(args.condo.lower().split())
+        safe_condo = _run_slug(args.condo) or "condo"
         run_dir = next_run_dir(slug=safe_condo)
         listings_file = run_dir / f"listings_{safe_condo}.json"
         with open(listings_file, "w") as f:

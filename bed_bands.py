@@ -74,10 +74,20 @@ def _sqft_mid(text: str):
 def build() -> dict:
     """Learn each project's bedroom→size bands from every rental CSV."""
     samples: dict[tuple[str, int], list[float]] = {}
-    for path in sorted(glob.glob(os.path.join(DATA_DIR, "ura_rental_D*.csv"))):
+    for path in sorted(glob.glob(os.path.join(DATA_DIR, "ura_rental_D[0-9][0-9].csv"))):
         try:
-            with open(path, newline="") as f:
-                for row in csv.DictReader(f):
+            fh = open(path, encoding="utf-8", newline="")
+            try:
+                fh.read()
+                fh.seek(0)
+            except UnicodeDecodeError:
+                fh.close()
+                fh = open(path, encoding="windows-1252", newline="")
+            except Exception:
+                fh.close()
+                raise
+            with fh:
+                for row in csv.DictReader(fh):
                     proj = normalize(row.get("Project Name"))
                     beds = row.get("No of Bedroom")
                     sqft = _sqft_mid(row.get("Floor Area (SQFT)"))

@@ -182,3 +182,26 @@ class TestGateIntegration:
             raise OSError("bands gone")
         monkeypatch.setattr(bed_bands, "load", boom)
         assert weekly._bed_mismatch("Waterview", 3, 926) is None
+
+
+class TestBuildCsvFiltering:
+    def test_ignores_dated_slices_and_reads_windows_1252(self, monkeypatch, tmp_path):
+        header = "Project Name,No of Bedroom,Floor Area (SQFT)\n"
+        # Current-slice file with a Windows-1252 accented project name (ENCHANTÉ)
+        cur = tmp_path / "ura_rental_D11.csv"
+        cur.write_bytes(
+            (header + "ENCHANTÉ,2,700 to 800\n" * 4).encode("windows-1252")
+        )
+        # Historical dated slice that must be ignored to prevent double-counting
+        old = tmp_path / "ura_rental_D11_202301_202406.csv"
+        old.write_text(
+            header + "HISTORICAL ONLY,3,1100 to 1200\n" * 10, encoding="utf-8"
+        )
+        monkeypatch.setattr(bed_bands, "DATA_DIR", str(tmp_path))
+        monkeypatch.setattr(bed_bands, "BANDS_FILE", str(tmp_path / "bed_bands.json"))
+
+        out = bed_bands.build()
+        projects = out["projects"]
+        assert "enchant" in projects
+        assert projects["enchant"]["2"]["contracts"] == 4
+        assert "historical only" not in projects

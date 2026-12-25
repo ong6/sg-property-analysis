@@ -384,7 +384,8 @@ def deep_scope(state: dict) -> tuple[list, list]:
     no scope is favoured.
     """
     scopes = [([d], [b]) for d in SCAN_DISTRICTS for b in SCAN_BEDS]
-    n = len(state.get("history") or [])
+    cycle = state.get("deep_cycle")
+    n = cycle if isinstance(cycle, int) else len(state.get("history") or [])
     return scopes[n % len(scopes)]
 
 
@@ -1114,6 +1115,8 @@ def run_agent(cand: dict, timeout_s: int = AI_TIMEOUT_S) -> dict:
                 break
             time.sleep(2)
     finally:
+        if proc.poll() is None:
+            _kill_group(proc)
         logf.close()
     return result
 
@@ -1418,7 +1421,8 @@ def read_verdict(cand: dict, on_or_after: str) -> dict | None:
         return None
     url = cand.get("url")
     for entry in reversed(fresh):
-        if url and (entry.get("source") or {}).get("url") == url:
+        src = entry.get("source")
+        if url and isinstance(src, dict) and src.get("url") == url:
             return entry
     return fresh[-1]
 
@@ -1564,7 +1568,7 @@ def build_digest(day: str, poll_state: dict, shortlist: list[dict],
           f"{'0 analyzed (dry run)' if dry_run else f'{len(verdicts)} analyzed'}",
           ""]
 
-    if verdicts:
+    if verdicts or (shortlist and not dry_run):
         L += ["## AI verdicts", ""]
         for cand in shortlist:
             v = verdicts.get(cand["id"])
@@ -2115,6 +2119,11 @@ def main() -> int:
     closed = bool(poll_state.get("ok")) and not args.dry_run
     if closed and not args.no_store_push:
         stamp_scan_note(day)
+
+    prev_cycle = state.get("deep_cycle")
+    if not isinstance(prev_cycle, int):
+        prev_cycle = len(state.get("history") or [])
+    state["deep_cycle"] = prev_cycle + 1
 
     state.setdefault("history", []).append({
         "date": day, "week": week, "poll_ok": bool(poll_state.get("ok")),

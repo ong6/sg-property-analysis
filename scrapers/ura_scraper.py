@@ -521,18 +521,8 @@ class URAScraper:
         """Get or create Playwright browser."""
         if self._browser is None:
             try:
-                from playwright.sync_api import sync_playwright
+                from patchright.sync_api import sync_playwright
             except ImportError:
-                print("Installing playwright...", file=sys.stderr)
-                import subprocess
-                subprocess.check_call(
-                    [sys.executable, "-m", "pip", "install", "playwright"],
-                    stdout=subprocess.DEVNULL,
-                )
-                subprocess.check_call(
-                    [sys.executable, "-m", "playwright", "install", "chromium"],
-                    stdout=subprocess.DEVNULL,
-                )
                 from playwright.sync_api import sync_playwright
 
             self._playwright = sync_playwright().start()

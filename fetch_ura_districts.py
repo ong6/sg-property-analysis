@@ -332,7 +332,10 @@ Examples:
         return
 
     # Launch browser and fetch
-    from playwright.sync_api import sync_playwright
+    try:
+        from patchright.sync_api import sync_playwright
+    except ImportError:
+        from playwright.sync_api import sync_playwright
 
     DATA_DIR.mkdir(exist_ok=True)
 

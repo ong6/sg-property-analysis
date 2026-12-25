@@ -60,12 +60,13 @@ def collect(since: str) -> list[dict]:
                 continue
             if str(h.get("evaluated_at") or "") < since:
                 continue
-            url = (h.get("source") or {}).get("url")
+            src = h.get("source")
+            url = src.get("url") if isinstance(src, dict) else None
             rec = by_url.get(url, {})
             as_of = h.get("as_of") if isinstance(h.get("as_of"), dict) else {}
             price = rec.get("price") or as_of.get("price")
             beds = rec.get("beds") or as_of.get("beds")
-            district = rec.get("district")
+            district = rec.get("district") or data.get("district")
             rs = cache.get(realsmart.normalize(data.get("condo") or "")) or {}
             out.append({
                 "condo": data.get("condo"),
@@ -82,7 +83,7 @@ def collect(since: str) -> list[dict]:
                 # gate is any-lens now, so "the algo likes it" is per-lens).
                 "surfaced_by": weekly.lens_endorsements(rec) if rec else [],
                 "url": url,
-                "mandate": weekly.mandate_for(price, beds, district),
+                "mandate": weekly.mandate_for(price, beds, district or ""),
                 "realscore": rs.get("realscore"),
                 "pct_profitable": rs.get("pct_profitable"),
                 "resale_txns": rs.get("resale_txns"),

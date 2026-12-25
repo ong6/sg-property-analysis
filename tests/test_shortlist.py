@@ -66,6 +66,41 @@ class TestCollectKey:
         )
         assert [r["rating"] for r in rows] == ["Avoid"]
 
+    def test_legacy_string_source_does_not_crash(self, monkeypatch, tmp_path):
+        rows = self._collect(
+            monkeypatch, tmp_path,
+            [{"evaluated_at": "2026-07-29", "rating": "Neutral",
+              "source": "legacy-string",
+              "as_of": {"price": 1_500_000, "beds": 3, "sqft": 1100}}],
+            {},
+        )
+        assert len(rows) == 1
+        assert rows[0]["url"] is None
+        # Missing district must fail closed (not bypass OCR region filter).
+        assert rows[0]["mandate"] is None
+
+    def test_falls_back_to_eval_district_and_blocks_out_of_region(
+        self, monkeypatch, tmp_path
+    ):
+        evals = tmp_path / "evaluations"
+        evals.mkdir(exist_ok=True)
+        (evals / "west-n.json").write_text(json.dumps({
+            "condo": "West-N", "slug": "west-n", "district": "D05",
+            "history": [{
+                "evaluated_at": "2026-07-29", "rating": "Buy",
+                "source": {"url": "https://pg/delisted"},
+                "as_of": {"price": 1_630_000, "beds": 3, "sqft": 1050},
+            }],
+        }))
+        monkeypatch.setattr(shortlist, "BASE", str(tmp_path))
+        monkeypatch.setattr(shortlist.rc, "load_cache", lambda: {})
+        monkeypatch.setattr(shortlist.listings_db, "load_db",
+                            lambda: {"listings": {}})
+        rows = shortlist.collect("2026-07-01")
+        assert len(rows) == 1
+        assert rows[0]["district"] == "D05"
+        assert rows[0]["mandate"] is None
+
 
 class TestRanking:
     """Verdict first, then exit record — never the algo score first."""

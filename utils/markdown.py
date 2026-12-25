@@ -1,5 +1,7 @@
 """Markdown report generation for scored listings."""
 
+import csv
+import io
 from datetime import datetime
 from typing import Optional
 
@@ -450,7 +452,8 @@ def save_report(
 
 def generate_csv_export(listings: list[ScoredListing]) -> str:
     """Generate CSV export of scored listings (v2.1)."""
-    lines = []
+    buf = io.StringIO()
+    writer = csv.writer(buf, lineterminator="\n")
 
     headers = [
         "Rank", "Title", "Price", "PSF", "Sqft", "Beds", "District",
@@ -462,7 +465,7 @@ def generate_csv_export(listings: list[ScoredListing]) -> str:
         "Future MRT", "Govt Zones",
         "URL", "Additional URLs"
     ]
-    lines.append(",".join(headers))
+    writer.writerow(headers)
 
     for i, l in enumerate(listings, 1):
         future_mrt = ""
@@ -476,7 +479,7 @@ def generate_csv_export(listings: list[ScoredListing]) -> str:
 
         row = [
             str(i),
-            f'"{l.title}"',
+            l.title or "",
             str(l.price),
             str(l.psf or ""),
             str(l.sqft or ""),
@@ -491,19 +494,19 @@ def generate_csv_export(listings: list[ScoredListing]) -> str:
             "Yes" if l.has_ura_data else "No",
             str(int(l.estimated_monthly_rent)) if l.estimated_monthly_rent else "",
             f"{l.estimated_gross_yield:.2f}" if l.estimated_gross_yield else "",
-            f"{l.appreciation_rate * 100:.2f}" if l.appreciation_rate else "",
+            f"{l.appreciation_rate * 100:.2f}" if l.appreciation_rate is not None else "",
             l.appreciation_source,
             f"{l.roi_5yr.annualized_roi:.2f}" if l.roi_5yr else "",
             f"{l.roi_7yr.annualized_roi:.2f}" if l.roi_7yr else "",
-            f'"{l.tenure}"' if l.tenure else "",
+            l.tenure or "",
             str(l.built_year or ""),
             str(l.remaining_lease) if l.remaining_lease and l.remaining_lease < 999 else "",
             str(l.mrt_distance_m or ""),
-            f'"{future_mrt}"',
-            f'"{govt_zones}"',
-            l.url,
-            f'"{" | ".join(l.additional_urls)}"' if l.additional_urls else "",
+            future_mrt,
+            govt_zones,
+            l.url or "",
+            " | ".join(l.additional_urls) if l.additional_urls else "",
         ]
-        lines.append(",".join(row))
+        writer.writerow(row)
 
-    return "\n".join(lines)
+    return buf.getvalue().rstrip("\n")
