@@ -466,6 +466,374 @@ def extract_ld_json_fields(ld_json) -> dict:
     return {k: v for k, v in fields.items() if v not in (None, "", [])}
 
 
+_META_SQFT_RE = re.compile(
+    r"^([\d,]+(?:\.\d+)?)\s*sqft(?:\s+floor\s+area|\s+area)?$", re.IGNORECASE)
+_META_PSF_RE = re.compile(
+    r"^S\$\s*([\d,]+(?:\.\d+)?)\s*psf\b", re.IGNORECASE)
+_META_TOP_YEAR_RE = re.compile(
+    r"^(?:TOP|Built|Completed)\s+in\s+(?:[A-Za-z]+\s+)?(\d{4})$", re.IGNORECASE)
+_META_PROP_TYPE_RE = re.compile(
+    r"^([A-Za-z][A-Za-z\s/-]+?)\s+for\s+sale$", re.IGNORECASE)
+_META_LISTED_RE = re.compile(r"^Listed\s+on\s+(.+)$", re.IGNORECASE)
+_META_LISTING_ID_RE = re.compile(r"^Listing\s+ID\s*[-:]\s*(\d+)$", re.IGNORECASE)
+_META_TENURE_RE = re.compile(
+    r"^(Freehold|\d+\s*-?\s*year\s+lease(?:hold)?)$", re.IGNORECASE)
+_SGD_PRICE_RE = re.compile(r"S\$\s*([\d,]+(?:\.\d+)?)")
+_SGD_LINE_PRICE_RE = re.compile(r"^S\$\s*([\d,]+)$")
+
+
+def _extract_price_int(value) -> int:
+    """Parse an asking price from a number, string, or PG price dict."""
+    if isinstance(value, bool) or value is None:
+        return 0
+    if isinstance(value, (int, float)):
+        return int(round(value)) if value > 0 else 0
+    if isinstance(value, str):
+        m = _SGD_PRICE_RE.search(value)
+        raw = m.group(1) if m else value
+        num = _safe_float(raw.replace(",", ""))
+        return int(round(num)) if num and num > 0 else 0
+    if isinstance(value, dict):
+        for key in ("value", "amount", "price", "numericValue"):
+            parsed = _extract_price_int(value.get(key))
+            if parsed > 0:
+                return parsed
+        p_min = _extract_price_int(value.get("min"))
+        p_max = _extract_price_int(value.get("max"))
+        if p_min and p_max:
+            return int(round((p_min + p_max) / 2))
+        if p_min or p_max:
+            return p_min or p_max
+        for key in ("pretty", "text", "label", "localeStringValue", "formatted"):
+            parsed = _extract_price_int(value.get(key))
+            if parsed > 0:
+                return parsed
+    return 0
+
+
+def _localized_text(value) -> str | None:
+    """Extract text from a string, {en: ...}, or coded text dict."""
+    if isinstance(value, str):
+        return value.strip() or None
+    if isinstance(value, dict):
+        en = value.get("en")
+        if isinstance(en, str) and en.strip():
+            return en.strip()
+        return _coded_text(value)
+    return None
+
+
+def _parse_detail_metatable_extras(lines) -> dict:
+    """Parse listing attributes (sqft, psf, built_year, type, tenure, date, id)
+    from PropertyGuru's detail metatable or plain page lines."""
+    out: dict = {}
+    for raw in lines or []:
+        if not isinstance(raw, str):
+            continue
+        line = raw.strip().strip("·•").strip()
+        if not line or len(line) > 120:
+            continue
+        if "sqft" not in out:
+            m = _META_SQFT_RE.match(line)
+            if m:
+                val = _safe_float(m.group(1).replace(",", ""))
+                if val and val > 0:
+                    out["sqft"] = val
+                continue
+        if "psf" not in out:
+            m = _META_PSF_RE.match(line)
+            if m:
+                val = _safe_float(m.group(1).replace(",", ""))
+                if val and val > 0:
+                    out["psf"] = val
+                continue
+        if "built_year" not in out:
+            m = _META_TOP_YEAR_RE.match(line)
+            if m:
+                out["built_year"] = int(m.group(1))
+                continue
+        if "property_type" not in out:
+            m = _META_PROP_TYPE_RE.match(line)
+            if m:
+                out["property_type"] = m.group(1).strip()
+                continue
+        if "listing_date" not in out:
+            m = _META_LISTED_RE.match(line)
+            if m:
+                out["listing_date"] = m.group(1).strip()
+                continue
+        if "id" not in out:
+            m = _META_LISTING_ID_RE.match(line)
+            if m:
+                out["id"] = m.group(1)
+                continue
+        if "tenure" not in out:
+            m = _META_TENURE_RE.match(line)
+            if m:
+                out["tenure"] = m.group(1).strip()
+                continue
+        if "price" not in out:
+            m = _SGD_LINE_PRICE_RE.match(line)
+            if m:
+                p = _safe_int(m.group(1).replace(",", ""))
+                if p and p >= 50_000:
+                    out["price"] = p
+    return out
+
+
+def _extract_ld_json_listing(ld_json) -> dict:
+    """Extract full listing fields (price, url, sqft, beds, tenure, geo) from ld+json."""
+    out = extract_ld_json_fields(ld_json)
+    docs = ld_json if isinstance(ld_json, list) else [ld_json]
+    nodes: list = []
+    for doc in docs:
+        if not isinstance(doc, dict):
+            continue
+        graph = doc.get("@graph")
+        if isinstance(graph, list):
+            nodes.extend(g for g in graph if isinstance(g, dict))
+        else:
+            nodes.append(doc)
+
+    for g in nodes:
+        gtype = g.get("@type")
+        types = {gtype} if isinstance(gtype, str) else set(gtype or [])
+        if types & {"RealEstateListing", "WebPage", "Apartment", "Residence", "Product"}:
+            if isinstance(g.get("url"), str) and g["url"].strip():
+                out.setdefault("url", g["url"].strip())
+        if types & {"RealEstateListing", "Apartment", "Residence"}:
+            if isinstance(g.get("name"), str) and g["name"].strip():
+                out.setdefault("title", g["name"].strip())
+        if "price" not in out:
+            offers = g.get("offers")
+            if isinstance(offers, dict):
+                p = _extract_price_int(offers.get("price"))
+                if p > 0:
+                    out["price"] = p
+        if "price" not in out and isinstance(g.get("name"), str):
+            m = re.search(r"\bat\s+S\$\s*([\d,]+)", g["name"], re.IGNORECASE)
+            if m:
+                p = _safe_int(m.group(1).replace(",", ""))
+                if p and p >= 50_000:
+                    out["price"] = p
+        if "sqft" not in out and isinstance(g.get("floorSize"), dict):
+            fs = g["floorSize"]
+            val = _safe_float(fs.get("value"))
+            if val and val > 0:
+                unit = str(fs.get("unitText") or fs.get("unitCode") or "").lower()
+                if "sqm" in unit or "mtk" in unit or "m2" in unit:
+                    val = round(val * 10.7639, 1)
+                out["sqft"] = val
+        if "beds" not in out and g.get("numberOfBedrooms") is not None:
+            beds = _safe_int(g.get("numberOfBedrooms"))
+            if beds is not None:
+                out["beds"] = beds
+        if "baths" not in out and g.get("numberOfBathroomsTotal") is not None:
+            baths = _safe_int(g.get("numberOfBathroomsTotal"))
+            if baths is not None:
+                out["baths"] = baths
+        for prop in (g.get("additionalProperty") or []):
+            if not isinstance(prop, dict):
+                continue
+            name = str(prop.get("name") or "").strip().lower()
+            value = prop.get("value")
+            if name == "tenure" and isinstance(value, str) and value.strip():
+                out.setdefault("tenure", value.strip())
+    return out
+
+
+def _is_complete_detail_listing(listing: Listing | None) -> bool:
+    """True when a parsed detail listing carries real listing data, not an empty stub."""
+    if not listing:
+        return False
+    has_identity = bool((listing.title or "").strip() or (listing.project_name or "").strip())
+    has_numbers = bool((listing.price and listing.price > 0) or (listing.sqft and listing.sqft > 0))
+    return has_identity and has_numbers
+
+
+def parse_detail_listing(
+    next_data=None,
+    ld_json=None,
+    url: str = "",
+    page_text: str = "",
+) -> PGListing | None:
+    """Build a complete PGListing from a modern PropertyGuru detail page.
+
+    Modern PG detail pages reduced `props.pageProps.pageData.data.listingData`
+    to a 5-key stub (`{listingId, propertyName, developer, districtCode, tenure}`)
+    and moved title, beds, baths, address, geo, metatable specs, and project meta
+    into `listingDetail` + `detailsData`, while asking price and canonical URL
+    also appear in `ld+json` and page text. This merges all layers and refuses to
+    emit an empty stub.
+    """
+    node = detail_data_node(next_data)
+    detail = _dig(node, "listingDetail") or {}
+    stub = _dig(node, "listingData") or {}
+    if not isinstance(detail, dict):
+        detail = {}
+    if not isinstance(stub, dict):
+        stub = {}
+    project_meta = _dig(detail, "project", "metaByType", "verified") or {}
+    if not isinstance(project_meta, dict):
+        project_meta = {}
+
+    enrich = extract_detail_fields(node)
+    meta_items = _dig(node, "detailsData", "metatable", "items") or []
+    meta_lines = [it.get("value") for it in meta_items if isinstance(it, dict)]
+    meta = _parse_detail_metatable_extras(meta_lines)
+    ld_info = _extract_ld_json_listing(ld_json)
+
+    text_lines = page_text.splitlines() if page_text else []
+    text_spec = parse_detail_spec_lines(text_lines) if text_lines else {}
+    text_meta = _parse_detail_metatable_extras(text_lines) if text_lines else {}
+
+    _fill_blanks(enrich, {k: v for k, v in ld_info.items() if k in _DETAIL_ENRICH_FIELDS})
+    _fill_blanks(enrich, text_spec)
+    _fill_blanks(meta, text_meta)
+
+    resolved_url = (url or "").strip() or ld_info.get("url") or ""
+    if not resolved_url and isinstance(next_data, dict):
+        slug = _dig(next_data, "query", "slug")
+        if isinstance(slug, list) and slug and isinstance(slug[0], str):
+            resolved_url = f"{PROPERTYGURU_BASE_URL}/listing/{slug[0]}"
+        elif isinstance(slug, str) and slug.strip():
+            resolved_url = f"{PROPERTYGURU_BASE_URL}/listing/{slug.strip()}"
+    if resolved_url and not resolved_url.startswith("http"):
+        resolved_url = f"{PROPERTYGURU_BASE_URL}{resolved_url}"
+
+    listing_id = str(
+        detail.get("id")
+        or stub.get("listingId")
+        or stub.get("id")
+        or meta.get("id")
+        or ""
+    ).strip()
+    if not listing_id and resolved_url:
+        m = re.search(r"(\d{6,})", resolved_url)
+        if m:
+            listing_id = m.group(1)
+
+    title = (
+        _localized_text(detail.get("title"))
+        or _localized_text(stub.get("localizedTitle"))
+        or _localized_text(stub.get("title"))
+        or _localized_text(stub.get("propertyName"))
+        or _localized_text(project_meta.get("name"))
+        or ld_info.get("title")
+        or ""
+    )
+    project_name = (
+        _localized_text(project_meta.get("name"))
+        or _localized_text(stub.get("propertyName"))
+        or _localized_text(detail.get("propertyName"))
+        or (title or None)
+    )
+
+    sqft = (
+        _safe_float(detail.get("floorArea"))
+        or _safe_float(_dig(detail, "unitDetails", "floorArea"))
+        or _safe_float(stub.get("floorArea"))
+        or meta.get("sqft")
+        or ld_info.get("sqft")
+    )
+    psf = (
+        _safe_float(detail.get("psf") or detail.get("pricePerSqft"))
+        or _safe_float(stub.get("psf") or stub.get("pricePerSqft"))
+        or meta.get("psf")
+    )
+
+    price = 0
+    for cand in (
+        detail.get("price"),
+        _dig(node, "priceData"),
+        _dig(node, "priceOverview", "price"),
+        _dig(node, "priceOverview"),
+        _dig(node, "priceSummary"),
+        stub.get("price"),
+        ld_info.get("price"),
+        meta.get("price"),
+    ):
+        price = _extract_price_int(cand)
+        if price > 0:
+            break
+    if price == 0 and sqft and sqft > 0 and psf and psf > 0:
+        price = int(round(sqft * psf))
+    if psf is None and price > 0 and sqft and sqft > 0:
+        psf = round(price / sqft, 2)
+
+    config_node = _dig(detail, "unitDetails", "configuration") or {}
+    beds = _safe_int(_dig(config_node, "bedrooms", "value"))
+    if beds is None:
+        beds = _safe_int(_first_present(stub, "bedrooms", "beds"))
+    if beds is None:
+        beds = ld_info.get("beds")
+
+    baths = _safe_int(_dig(config_node, "bathrooms", "value"))
+    if baths is None:
+        baths = _safe_int(_first_present(stub, "bathrooms", "baths"))
+    if baths is None:
+        baths = ld_info.get("baths")
+
+    address = (
+        _dig(detail, "location", "address", "formatted")
+        or _dig(detail, "location", "address", "streetAddress")
+        or stub.get("fullAddress")
+        or None
+    )
+    district_raw = (
+        stub.get("districtCode")
+        or _dig(detail, "location", "district", "code")
+        or _dig(detail, "location", "districtCode")
+        or _dig(stub, "additionalData", "districtCode")
+        or ""
+    )
+    district = normalize_district(district_raw) or (district_raw or None)
+
+    tenure = (
+        _coded_text(project_meta.get("tenure"))
+        or ld_info.get("tenure")
+        or meta.get("tenure")
+        or _coded_text(stub.get("tenure"))
+    )
+    built_year = _safe_int(project_meta.get("completionYear")) or meta.get("built_year")
+    property_type = _coded_text(detail.get("propertyType")) or meta.get("property_type")
+    listing_date = meta.get("listing_date")
+
+    if not listing_id and not title:
+        return None
+    if not listing_id:
+        listing_id = _stable_listing_id(url=resolved_url, title=title,
+                                        address=address or "", sqft=sqft or 0)
+
+    listing = PGListing(
+        id=listing_id,
+        title=title,
+        price=int(price),
+        url=resolved_url,
+        address=address,
+        district=district,
+        beds=beds,
+        baths=baths,
+        sqft=sqft,
+        psf=psf,
+        property_type=property_type,
+        tenure=tenure,
+        floor_level=enrich.get("floor_level"),
+        furnishing=enrich.get("furnishing"),
+        facing=enrich.get("facing"),
+        built_year=built_year,
+        latitude=enrich.get("latitude"),
+        longitude=enrich.get("longitude"),
+        project_name=project_name,
+        developer=enrich.get("developer"),
+        total_units=enrich.get("total_units"),
+        facilities=enrich.get("facilities") or [],
+        listing_date=listing_date,
+    )
+    listing.extraction_strategy = "detail_json"
+    return listing if _is_complete_detail_listing(listing) else None
+
+
 def classify_pg_url(url: str) -> tuple[str, str | None]:
     """Classify a PropertyGuru URL.
 
@@ -1183,7 +1551,27 @@ class PropertyGuruScraper:
         except Exception as e:
             logger.debug("Detail __NEXT_DATA__ read failed: %s", e)
 
-        if isinstance(raw, dict):
+        ld_json = None
+        try:
+            ld_json = self._page.evaluate("""
+                () => {
+                    const out = [];
+                    for (const s of document.querySelectorAll('script[type="application/ld+json"]')) {
+                        try { out.push(JSON.parse(s.textContent)); } catch(e) {}
+                    }
+                    return out;
+                }
+            """)
+        except Exception as e:
+            logger.debug("Detail ld+json read failed: %s", e)
+
+        node = detail_data_node(raw)
+        has_modern_detail = isinstance(node.get("listingDetail"), dict) and bool(node.get("listingDetail"))
+
+        # Legacy full-listingData pages (no modern listingDetail node) keep full
+        # _parse_single_listing fidelity (mrt, badges, agent, etc.) while still
+        # refusing bare 5-key stubs.
+        if isinstance(raw, dict) and not has_modern_detail:
             props = raw.get("props", {}).get("pageProps", {})
             page_data = props.get("pageData", props)
             candidate = (
@@ -1191,23 +1579,43 @@ class PropertyGuruScraper:
                 or props.get("listingData")
                 or props.get("data")
             )
-            # Sometimes wrapped one level deeper as {"listingData": {...}}
             if isinstance(candidate, dict) and isinstance(candidate.get("listingData"), dict):
                 candidate = candidate["listingData"]
             if isinstance(candidate, dict):
-                listing = self._parse_single_listing(candidate)
-                if listing:
-                    listing.extraction_strategy = "detail_json"
-                    return listing
+                legacy = self._parse_single_listing(candidate)
+                if _is_complete_detail_listing(legacy):
+                    if not legacy.url and url:
+                        legacy.url = url
+                    self._apply_enrichment(legacy, extract_detail_fields(node))
+                    legacy.extraction_strategy = "detail_json"
+                    return legacy
+
+        # Modern detail-page parser (`listingDetail` + `detailsData` + `ld+json`).
+        listing = parse_detail_listing(raw, ld_json=ld_json, url=url)
+        if not listing or listing.price <= 0:
+            page_text = ""
+            try:
+                page_text = self._page.evaluate("() => document.body.innerText") or ""
+            except Exception as e:
+                logger.debug("Detail DOM text read failed: %s", e)
+            if page_text:
+                listing = parse_detail_listing(raw, ld_json=ld_json, url=url,
+                                               page_text=page_text) or listing
+        if _is_complete_detail_listing(listing):
+            return listing
+
+        if isinstance(raw, dict):
             # Fallback: recursively hunt for a listing object anywhere in the blob.
             sp = self._search_for_listings(raw, page_num=1)
-            if sp and sp.listings:
+            if sp and sp.listings and _is_complete_detail_listing(sp.listings[0]):
+                if not sp.listings[0].url and url:
+                    sp.listings[0].url = url
                 sp.listings[0].extraction_strategy = "detail_json"
                 return sp.listings[0]
 
         # Last resort: run the full multi-strategy page extraction.
         result = self._extract_page_data(1)
-        if result and result.listings:
+        if result and result.listings and _is_complete_detail_listing(result.listings[0]):
             return result.listings[0]
         return None
 

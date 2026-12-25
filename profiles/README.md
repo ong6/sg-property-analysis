@@ -26,6 +26,6 @@ python invest.py --list-profiles             # all researched developments
 python invest.py --save-profile path.json    # store a researched profile
 ```
 At evaluation time the analyze/scan flows auto-join a listing to its stack/layout
-(by sqft + beds + facing) and surface it as `factual_data.stack_profile`.
+(by sqft + beds + facing) and surface it as top-level `stack_profile` on each listing entry.
 
 Schema: see the module docstring in `profile_memory.py` (`PROFILE_TEMPLATE`).

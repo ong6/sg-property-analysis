@@ -66,7 +66,7 @@ power; model explains <10% of forward variance, so calibrate confidence.
    - Recent transactions: is THIS unit's PSF fair vs the development?
      `factual_data.psf_premium_vs_ura_median_pct` is signed — premium or discount
    - This unit's floor/facing/stack vs the development's best. Read
-     `factual_data.stack_profile` (the matched stack/layout, facings, known
+     top-level `stack_profile` on the listing entry (the matched stack/layout, facings, known
      issues). **If it shows `status: not_researched`, run `/research-development
      "<condo>"` first** (one condo, cheap) — then the join has real stack data.
      Weight low-confidence matches lightly.

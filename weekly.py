@@ -1525,7 +1525,12 @@ def build_digest(day: str, poll_state: dict, shortlist: list[dict],
     n_changed = len(poll_state.get("changed_listings") or [])
     L = [f"# Weekly scan — {day} ({iso_week(datetime.strptime(day, '%Y-%m-%d'))})", ""]
 
-    if poll_state.get("ok"):
+    if poll_state.get("skipped") and not poll_state.get("reused"):
+        if poll_state.get("full_book"):
+            L.append("**Poll** · skipped (`--full-book`) — graded every active listing in the DB")
+        else:
+            L.append("**Poll** · skipped (`--no-poll`) — graded what was already in the DB")
+    elif poll_state.get("ok"):
         L.append(
             f"**Poll** · D{','.join(str(d) for d in poll_state.get('districts', []))} · "
             f"{','.join(str(b) for b in poll_state.get('beds', []))}BR · "
@@ -1534,8 +1539,6 @@ def build_digest(day: str, poll_state: dict, shortlist: list[dict],
             f"{poll_state.get('price_changes', 0)} price changes, "
             f"{poll_state.get('enriched', 0)} detail-enriched "
             f"({poll_state.get('duration_s', 0)}s)")
-    elif poll_state.get("skipped"):
-        L.append("**Poll** · skipped (`--no-poll`) — graded what was already in the DB")
     else:
         L.append(f"> ⚠️ **Poll FAILED** — `{poll_state.get('error')}`. "
                  "Everything below is from the DB as it stands; the week was NOT "
@@ -1982,7 +1985,12 @@ def main() -> int:
                   " — scoring on the older prints", file=sys.stderr)
 
     # 1. Poll
-    if args.no_poll:
+    if args.full_book:
+        # --full-book skips browser preflight, URA refresh and pre-gate enrich,
+        # and gates every active listing already in listings_db.
+        poll_state = {"ok": True, "skipped": True, "full_book": True,
+                      "new_listings": [], "changed_listings": []}
+    elif args.no_poll:
         # Reuse the LAST poll's own results rather than re-deriving from the DB
         # — that keeps price-changed listings (which a first_seen scan can't
         # recover, their first_seen is old) and costs PropertyGuru nothing.

@@ -23,6 +23,7 @@ from scrapers.propertyguru import (
     detail_data_node,
     extract_detail_fields,
     extract_ld_json_fields,
+    parse_detail_listing,
     parse_detail_spec_lines,
 )
 
@@ -341,3 +342,131 @@ def test_poller_treats_empty_collections_as_blank():
     assert poller._is_blank(["Pool"]) is False
     assert poller._is_blank("High Floor") is False
     assert poller._is_blank(1.36561) is False
+
+
+# ---------------------------------------------------------------------------
+# Full detail-page listing parse (invest.py --url / _scrape_detail_as_listing)
+# ---------------------------------------------------------------------------
+
+class _FakeDetailNavPage(_FakePage):
+    """Extends _FakePage with goto() and content() for _scrape_detail_as_listing()."""
+
+    def __init__(self, next_data=None, ld_json=None, body_text="", fail=()):
+        super().__init__(next_data=next_data, ld_json=ld_json,
+                         body_text=body_text, fail=fail)
+        self.visited = []
+
+    def goto(self, url, **kwargs):
+        self.visited.append(url)
+
+    def content(self):
+        return "<html><body>Affinity At Serangoon</body></html>"
+
+
+class TestParseDetailListing:
+    def test_real_modern_fixtures_build_complete_listing(self):
+        listing = parse_detail_listing(
+            _next_data(),
+            ld_json=[_fixture("pg_detail_ld_json.json")],
+            url="https://www.propertyguru.com.sg/listing/for-sale-affinity-at-serangoon-500200706",
+        )
+        assert listing is not None
+        assert listing.id == "500200706"
+        assert listing.title == "Affinity At Serangoon"
+        assert listing.project_name == "Affinity At Serangoon"
+        assert listing.price == 1_380_000
+        assert listing.sqft == 732.0
+        assert listing.psf == 1885.25
+        assert listing.beds == 2
+        assert listing.baths == 2
+        assert listing.district == "D19"
+        assert listing.address == "18 Serangoon North Avenue 1"
+        assert listing.tenure == "99-year Leasehold"
+        assert listing.floor_level == "Middle Floor"
+        assert listing.furnishing == "Unfurnished"
+        assert listing.developer == "Oxley Holdings Limited"
+        assert listing.total_units == 1052
+        assert listing.built_year == 2024
+        assert listing.property_type == "Condominium"
+        assert listing.listing_date == "27 Jul 2026"
+        assert (listing.latitude, listing.longitude) == (1.36561, 103.87259)
+        assert "24 hours security" in listing.facilities
+        assert listing.url.endswith("for-sale-affinity-at-serangoon-500200706")
+        assert listing.extraction_strategy == "detail_json"
+
+    def test_price_falls_back_to_dom_line_or_sqft_times_psf(self):
+        # Without ld+json, DOM price line supplies the exact asking price.
+        listing = parse_detail_listing(
+            _next_data(),
+            ld_json=[],
+            page_text="Affinity At Serangoon\nS$ 1,380,000\n",
+        )
+        assert listing is not None
+        assert listing.price == 1_380_000
+
+        # Without ld+json or DOM price, metatable sqft * psf prevents price=0.
+        est = parse_detail_listing(_next_data(), ld_json=[])
+        assert est is not None
+        assert est.price == round(732.0 * 1885.25)
+
+    def test_five_key_stub_alone_returns_none(self):
+        stub_only = {
+            "props": {"pageProps": {"pageData": {"data": {
+                "listingData": {
+                    "listingId": "500200706",
+                    "propertyName": "Affinity At Serangoon",
+                    "developer": "Oxley Holdings Limited",
+                    "districtCode": "D19",
+                    "tenure": "L99",
+                },
+            }}}},
+        }
+        assert parse_detail_listing(stub_only, ld_json=[]) is None
+
+    def test_scrape_detail_as_listing_handles_modern_page_not_empty_stub(self, monkeypatch):
+        import scrapers.propertyguru as pg
+        monkeypatch.setattr(pg, "wait_for_cloudflare", lambda *a, **k: True)
+
+        page = _FakeDetailNavPage(
+            next_data=_next_data(),
+            ld_json=[_fixture("pg_detail_ld_json.json")],
+        )
+        scraper = _scraper_with(page)
+        scraper._context = type("Ctx", (), {"pages": [page]})()
+        url = "https://www.propertyguru.com.sg/listing/for-sale-affinity-at-serangoon-500200706"
+        listing = scraper._scrape_detail_as_listing(url)
+        assert listing is not None
+        assert listing.price == 1_380_000
+        assert listing.sqft == 732.0
+        assert listing.beds == 2
+        assert listing.district == "D19"
+        assert listing.floor_level == "Middle Floor"
+
+    def test_scrape_detail_as_listing_preserves_legacy_full_listing_data(self, monkeypatch):
+        import scrapers.propertyguru as pg
+        monkeypatch.setattr(pg, "wait_for_cloudflare", lambda *a, **k: True)
+
+        legacy_raw = {
+            "props": {"pageProps": {"listingData": {
+                "id": "999001",
+                "localizedTitle": "Legacy Condo",
+                "price": {"value": 1_750_000},
+                "floorArea": 1023,
+                "bedrooms": 3,
+                "bathrooms": 2,
+                "additionalData": {"districtCode": "D18"},
+                "mrt": {"nearbyText": "5 min walk to Tampines MRT"},
+                "postedOn": {"text": "Jan 10, 2026"},
+            }}},
+        }
+        page = _FakeDetailNavPage(next_data=legacy_raw, ld_json=[])
+        scraper = _scraper_with(page)
+        scraper._context = type("Ctx", (), {"pages": [page]})()
+        url = "https://www.propertyguru.com.sg/listing/legacy-condo-999001"
+        listing = scraper._scrape_detail_as_listing(url)
+        assert listing is not None
+        assert listing.id == "999001"
+        assert listing.price == 1_750_000
+        assert listing.sqft == 1023.0
+        assert listing.mrt_info == "5 min walk to Tampines MRT"
+        assert listing.url == url

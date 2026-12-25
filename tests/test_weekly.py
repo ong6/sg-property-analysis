@@ -1277,3 +1277,81 @@ class TestCheckEnvironment:
         monkeypatch.setattr(realsmart, "refresh_slugs", lambda: calls.append(1) or 5)
         assert weekly.check_environment(False, False) == []
         assert calls == [1]
+
+
+class TestFullBookSkipPoll:
+    """--full-book skips browser preflight, URA refresh, polling and enrich,
+    gating every non-stale listing already in listings_db."""
+
+    def test_full_book_skips_poll_and_gates_active_db(self, monkeypatch, tmp_path):
+        import sys as _sys
+        import poller
+        import listings_db
+
+        digest_file = tmp_path / "digest.md"
+        saved_state = {}
+        active_rec = _rec("a1", project_name="The Tapestry", score=720, status="active",
+                          price=1_600_000, beds=3, district="D18",
+                          url="https://www.propertyguru.com.sg/listing/a1")
+        stale_rec = _rec("s1", project_name="Old Condo", score=800, status="stale",
+                         price=1_500_000, beds=3, district="D18",
+                         url="https://www.propertyguru.com.sg/listing/s1")
+
+        monkeypatch.setattr(_sys, "argv", [
+            "weekly.py", "--full-book", "--dry-run", "--force", "--no-update", "--no-store-push",
+        ])
+        monkeypatch.setattr(weekly, "keep_awake", lambda: None)
+        monkeypatch.setattr(weekly, "load_state", lambda: {"history": []})
+        monkeypatch.setattr(weekly, "save_state", lambda st: saved_state.update(st))
+        monkeypatch.setattr(weekly, "check_environment",
+                            lambda need_browser, need_agents: (
+                                (_ for _ in ()).throw(AssertionError("browser preflight requested"))
+                                if need_browser else []
+                            ))
+        monkeypatch.setattr(weekly, "refresh_ura",
+                            lambda *a, **k: (_ for _ in ()).throw(AssertionError("URA refresh called")))
+        monkeypatch.setattr(poller, "run_poll",
+                            lambda *a, **k: (_ for _ in ()).throw(AssertionError("run_poll called")))
+        monkeypatch.setattr(weekly, "pre_gate_enrich",
+                            lambda *a, **k: (_ for _ in ()).throw(AssertionError("pre_gate_enrich called")))
+        monkeypatch.setattr(listings_db, "load_db",
+                            lambda: {"listings": {"a1": active_rec, "s1": stale_rec}})
+        monkeypatch.setattr(weekly, "_eval_cooldown_index", lambda *a, **k: {})
+        monkeypatch.setattr(weekly, "_unit_memory_index", lambda *a, **k: {})
+        monkeypatch.setattr(weekly, "_known_projects", lambda: set())
+        monkeypatch.setattr(weekly, "write_digest",
+                            lambda day, text: (digest_file.write_text(text), str(digest_file))[1])
+
+        rc = weekly.main()
+        assert rc == 0
+        digest = digest_file.read_text()
+        assert "skipped (`--full-book`)" in digest
+        assert "The Tapestry" in digest
+        assert "Old Condo" not in digest
+        assert saved_state["history"][-1]["candidates"] == 1
+
+    def test_build_digest_renders_skipped_poll_lines(self):
+        fb = weekly.build_digest(
+            "2026-12-25",
+            {"ok": True, "skipped": True, "full_book": True,
+             "new_listings": [], "changed_listings": []},
+            [], [], {}, 650, 12, True, [],
+        )
+        assert "**Poll** · skipped (`--full-book`)" in fb
+
+        np_ = weekly.build_digest(
+            "2026-12-25",
+            {"ok": True, "skipped": True,
+             "new_listings": [], "changed_listings": []},
+            [], [], {}, 650, 12, True, [],
+        )
+        assert "**Poll** · skipped (`--no-poll`)" in np_
+
+        reused = weekly.build_digest(
+            "2026-12-25",
+            {"ok": True, "skipped": True, "reused": True,
+             "districts": [19], "beds": [3], "scraped": 40, "added": 5,
+             "new_listings": [], "changed_listings": []},
+            [], [], {}, 650, 12, True, [],
+        )
+        assert "40 scraped" in reused

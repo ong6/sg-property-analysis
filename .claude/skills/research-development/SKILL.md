@@ -60,7 +60,7 @@ The cardinal rule: **never invent a stack or a facing.** An absent stack means
 
 ## How it gets used
 analyze-listing / market-scan auto-match each listing to a stack/layout by sqft
-(+ beds, + facing/floor when enriched) and surface it as
-`factual_data.stack_profile` — so "this is the west-facing road-noise stack"
+(+ beds, + facing/floor when enriched) and surface it as top-level
+`stack_profile` on the listing entry — so "this is the west-facing road-noise stack"
 becomes a fact the evaluator sees. Low-confidence matches are informative, not
 authoritative; weight them by the `confidence` you set here.

@@ -47,7 +47,7 @@ power; model explains <10% of forward variance, so calibrate confidence.
      mention in `agent_methodology_notes` if coverage looked thin
    - Web search per project: reviews, issues, transactions; area trends and
      upcoming supply once per district
-   - **Stack profiles**: `factual_data.stack_profile` carries the matched
+   - **Stack profiles**: top-level `stack_profile` on each listing carries the matched
      stack/facing/known-issues. Only `status: not_researched` for a **genuine
      contender** (one you'd rate Buy/Neutral) is worth a `/research-development`
      pass — don't research every candidate in a broad scan.

@@ -468,7 +468,7 @@ python invest.py --eval-stats           # rating/confidence calibration audit
 **`profiles/` (git-tracked)** — a development's *physical facts* (stacks,
 facings, views, layouts, site plan) — researched once, reused. Stable (not
 price-dependent). Listings auto-join to a stack/layout at eval time
-(`factual_data.stack_profile`). Never invent a stack; absent =
+(`stack_profile` at the top level of each listing entry). Never invent a stack; absent =
 not-yet-researched. Populate on-demand via `/research-development`.
 ```bash
 python invest.py --profile "<condo>"    # show stacks/facings/layouts (fuzzy)
